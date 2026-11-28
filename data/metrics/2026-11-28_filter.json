@@ -1,0 +1,16 @@
+{
+  "total_raw": 380,
+  "dup_title": 203,
+  "no_date": 0,
+  "too_old": 154,
+  "gate1_fail": 3,
+  "gate2_fail": 5,
+  "passed": 15,
+  "gate2_samples": [
+    "Delta Electronics at SPS 2026 - Engineer Live",
+    "[Podcast] AI Native: rewiring how we decide",
+    "The Next Generation of Experts: Building on 190 Years of Innovation",
+    "Mitsubishi Electric Corp (MIE1.DU) Seasonal returns chart - Yahoo Finance UK",
+    "KKR completes $2.55bn sale of Circor Aerospace to Parker Hannifin - PEI Private Equity"
+  ]
+}

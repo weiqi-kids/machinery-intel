@@ -1,5 +1,87 @@
 [
   {
+    "id": "delta-2026-11-28-001",
+    "date": "2026-11-28",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why Delta Electronics Stock Is A Key AI Data Center Play Outside China - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE9jblFWXzRoc25kZTlrQkxtcEc1UXVPd3g1VEVkejJuZU5Lam1VRnpveUNzWHpDcC1QSXBMa1VSUmJPV0wzNTRkTF9BZjd1bU9jUzB0WE9LaEVwXzdhaHhzNDBrVnJNY2ZnUk5LX3",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE9jblFWXzRoc25kZTlrQkxtcEc1UXVPd3g1VEVkejJuZU5Lam1VRnpveUNzWHpDcC1QSXBMa1VSUmJPV0wzNTRkTF9BZjd1bU9jUzB0WE9LaEVwXzdhaHhzNDBrVnJNY2ZnUk5LX3U4UU9lVk82cG5ELVBwamdBdjdyMFZJcmdKc2RVZHNNS2dON1hCbThfT3VBNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-11-28-002",
+    "date": "2026-11-28",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Corporation $PH Stock Position Reduced by Goldman Sachs Group Inc. - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlkwN1NCNGdsdzU3YjZtb3hjTFhHa3VXRlVSSnl6WFRJTXdKandXYkVvbWt1SU40ZnhRTXBVOEY4dDFjV2JmcUtSbzkwUThFQTdpQzdIT1ViTWpNd1hQU3o2VlFwc0pINmZzWWtKVm",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlkwN1NCNGdsdzU3YjZtb3hjTFhHa3VXRlVSSnl6WFRJTXdKandXYkVvbWt1SU40ZnhRTXBVOEY4dDFjV2JmcUtSbzkwUThFQTdpQzdIT1ViTWpNd1hQU3o2VlFwc0pINmZzWWtKVmZxX1lCU2xLOE0zYVNvRFpGUzAzSkh4WnJyQW85azZNTUp1Njc5NjVNSGZzeGRpcGlickVEeEJCM3JURm40NWdFUnlwaFRXRnhHT25jdGlMb0Zfd25zemQ0VzZNbzNuaGNQQjFqcDJpQlM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-28-003",
+    "date": "2026-11-28",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar’s Dealer Network and Aftermarket Services Business Model - MarkHub24",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjBuMDN3Q2ZwTUFzQlh0cFJlbFp4eEJsYmpDMDh5SG5LOGl2Nm5wSndaazQzY1Fzb0VMYUlFN3NQemllTFNlT3RtUHNMX0RTbUE4alRQMm1OQ2RybHJoaWZNT1NjR215a2lRUVg3NU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjBuMDN3Q2ZwTUFzQlh0cFJlbFp4eEJsYmpDMDh5SG5LOGl2Nm5wSndaazQzY1Fzb0VMYUlFN3NQemllTFNlT3RtUHNMX0RTbUE4alRQMm1OQ2RybHJoaWZNT1NjR215a2lRUVg3NUlhdXhweHZkWXdIZEpocUZuUzVxQmVfWlZDbnFraEVoY2F3WkRyREo3UlI4aW9oUHJ4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-28-004",
+    "date": "2026-11-28",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Soars 10% in a Week as Jensen Huang’s Return Revives the AI Trade. Is It Still a Buy? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOTh2Ujg0SEJoNm15VGF4Z1VUQ2duVl84dFljc0VVUFFsUlotQzJ1UUNWTFJWam5tbWFLYTdqRE5hMi1ULXplOGx1SkZUZVNkVXdDVkktTEZwckdOQWVnQmx3UVpHYm5ENHhYc1BCRn",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOTh2Ujg0SEJoNm15VGF4Z1VUQ2duVl84dFljc0VVUFFsUlotQzJ1UUNWTFJWam5tbWFLYTdqRE5hMi1ULXplOGx1SkZUZVNkVXdDVkktTEZwckdOQWVnQmx3UVpHYm5ENHhYc1BCRnVtcTYyeVQtUEM5WEdFS28tQmR4SkpocTdGdFhTeVd6clpVMHNhVzJWbXIyeWJmWXphbDcyMDhHc2VNNHZBT1FwTTVCUkZsTThiZVBWMDRFYUVqdVh6Z0ZqLUdFQmJubXk1Y25FN0ljcGF0MzNaVGFnVTNhUHZER2hyNzhzdmU5QXpiQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "abb-2026-11-27-001",
     "date": "2026-11-27",
     "companies": [
@@ -319,6 +401,67 @@
     ]
   },
   {
+    "id": "caterpillar-2026-11-27-017",
+    "date": "2026-11-27",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar (CAT) Stock May Be 44% Below Fair Value Despite AI Sell Off - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVhuVVNxTTJLZGZPYW9rR3pNbHQ2YWdKMGtVN1h5cU5YajY5UU43TFJvMkNieThfc3RDSjFZNWltcldBS2tuVnRsUzdPUGprTDJES2ZCcHNfT2FPZXN1ZmhQR0o0MHlmQ3lTQW1sWk",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVhuVVNxTTJLZGZPYW9rR3pNbHQ2YWdKMGtVN1h5cU5YajY5UU43TFJvMkNieThfc3RDSjFZNWltcldBS2tuVnRsUzdPUGprTDJES2ZCcHNfT2FPZXN1ZmhQR0o0MHlmQ3lTQW1sWkxIZTFMc050c0RvUU5mbEJWUDVLZU5FOVVwOXBGcjRrcEplbFBxWFZnMQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-27-018",
+    "date": "2026-11-27",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Dow Jones Top Gainers: Amazon, Caterpillar, Cisco Lead Today's US Session - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnNXdThUXzRUM1hvZGIzVDc4Vl9sWUQtV0FhX1RnSy01QmJkT1J0MEo2T0xxNjVfWDRIb1ljcm9sODEzV2JBZzNHaG5oZUJnbzF6d3d1ZWpzZTg2R3VsOEE4NGRiOEgxeU9RdU1Jc2",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnNXdThUXzRUM1hvZGIzVDc4Vl9sWUQtV0FhX1RnSy01QmJkT1J0MEo2T0xxNjVfWDRIb1ljcm9sODEzV2JBZzNHaG5oZUJnbzF6d3d1ZWpzZTg2R3VsOEE4NGRiOEgxeU9RdU1Jc2JNZEItdXB2MGRkMHRLXzRtVkh2VjRMYTEtdkF6c3V0TFBESGx5aTFsNmF2VU1Xc3lWM3NVUVRDQVR5a2VQRnYyUXYtNVZJOGtWcWUxSHF3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-27-019",
+    "date": "2026-11-27",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "machine_tool_orders",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "How Record Backlog Will Impact Caterpillar Stock Investors - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmRscXJoSlI0WGtUaS0tUFdJR0thN19VaXNtSVg4NzlKT0dySTdtWmo1TloybnVTdkRWVVpiMUs2WlpRaE82MTBNdHdiM1BvM3pvZ1FDQzJiazJHN1JobllvemVsYUp2TE1rN0VSVT",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmRscXJoSlI0WGtUaS0tUFdJR0thN19VaXNtSVg4NzlKT0dySTdtWmo1TloybnVTdkRWVVpiMUs2WlpRaE82MTBNdHdiM1BvM3pvZ1FDQzJiazJHN1JobllvemVsYUp2TE1rN0VSVTBrVno3TmNsNjhnZEc4S0hkQXZWTmo5RGU0ZlVfVWEyUENCZkZscU95emp3NU9fSkJ2allRN1NNdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "delta-2026-11-26-001",
     "date": "2026-11-26",
     "companies": [
@@ -521,6 +664,69 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNM0MtUkxYd2ZyRWMxeEVsaEVtWTkzNXd3NEJJV1dhZDZNNk00cU5MMXFWalljc3M3d3VYbi0ySEZLM01xck9yRTFYNXU3czI5SHh3TnUyb0lPMW13YW1HbVlJOG1rM3pudWlJZExiaUMtYXo3YlAxd1c2QmlDZHVhZmhoNEpRTUNIVWZ1aEdrMEFEWkFjMkRvWlZmRGRXeGU0V0lkNmhrQnlpbFRJZlBTazFyWlBFUjI5eXdtVS1VLUFGNHBhLXo2WEtrZHp6R2YteHk3elhGS1J1UWZvczNFVDVpb3FDNURSSnF0SlJvbEtHOE5PeHhn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-11-26-011",
+    "date": "2026-11-26",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Illinois Tool Works (ITW) Q2 2026 Earnings Call Transcript - Fortune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9DWlp5N3NBYU1FZm1TcWZPeUptZFRrYlVrUGplUFFMV2VXRk1wdHltZU9laXhzRldWdWx2Wk55MldkSXJVYXlnM1BJWTZrUzZCaVlrUFBtbWdhb3kwREVoLVVjR1AyaWd6YmlSSGdXck",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DWlp5N3NBYU1FZm1TcWZPeUptZFRrYlVrUGplUFFMV2VXRk1wdHltZU9laXhzRldWdWx2Wk55MldkSXJVYXlnM1BJWTZrUzZCaVlrUFBtbWdhb3kwREVoLVVjR1AyaWd6YmlSSGdXckE1d2s?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-26-012",
+    "date": "2026-11-26",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bronstein, Gewirtz & Grossman, LLC Is Investigating Caterpillar Inc. (CAT) And Encourages Shareholders to Connect - The National Law Review",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1lLTHNuRTN4ekRNS3NpWTRnSjhEaER4LS03eVdoZGpoYWxnZ3pyeTllM2JhMG5iRXF5NFUyTklFcDc2WjBBZl80QUN4MDUxSnlXLVhCNzVLbElWbzBpTXQ2UzYxd3ozanNka2pUZF",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1lLTHNuRTN4ekRNS3NpWTRnSjhEaER4LS03eVdoZGpoYWxnZ3pyeTllM2JhMG5iRXF5NFUyTklFcDc2WjBBZl80QUN4MDUxSnlXLVhCNzVLbElWbzBpTXQ2UzYxd3ozanNka2pUZFFnSVVLdnYzWXhWMWpzZVQzTUtYY183RzdVVU5NOGZjR25IdnJPNzhYWVlLVzdRZ0NudDZuaG9fOUVKTklzdkFV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-26-013",
+    "date": "2026-11-26",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "machine_tool_orders",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar's $78 Billion Backlog, Explained - AOL.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxObkZScm11elVHS1NPRHBMSExLeFY4UmVNYkxFQ2FhVXU0MUlGWjVtMkZYYkNfM0xrRjhVaDBobjc3d1hnWmcxV2VQbzJzNm9McjRiaU5tSzdRVHlTLW1wRGxRNmxqYV9XUGQxVV9acD",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObkZScm11elVHS1NPRHBMSExLeFY4UmVNYkxFQ2FhVXU0MUlGWjVtMkZYYkNfM0xrRjhVaDBobjc3d1hnWmcxV2VQbzJzNm9McjRiaU5tSzdRVHlTLW1wRGxRNmxqYV9XUGQxVV9acDdtQ1RqQXhvakpUYUtmRFNUcVc0cnh3RUExeE1HNUFn?oc=5",
         "type": "rss"
       }
     ]
@@ -928,6 +1134,47 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUk1ncE81aHFrSUZ4UXNpT1pLc180OHRCNW9TbnpvWEsyb21UVzJ2dkU3QUctWmw1NHNXajF4TTZuMnRHRHBHbVV0UFNLbE9URG1uTXhiZlRybjZBNnJIWndQd09vS0o2RVViWEFQTEJzZWNDaDZiOUVobktmNFg5SGtKUGNzbnh1VjdQakRuWlgxVl95VVd1OExYZkIwWnJidWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "delta-2026-11-25-021",
+    "date": "2026-11-25",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics Highlights Its Future-Ready AI Containerized Data Center, Industrial Automation and Energy Infrastructure Solutions at IIEE Expo 2026 in the Philippines - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWhvMmxLcEZYVEZKS2tvbXJDenQ4b1A3eUpYU2tGeWdNaWJnS3hBT0NHOWhVbElScmk5bzloWlNtWTRKXzhtRGtGX1AyV0NtS2pDNlVZRUJja2p2N3lWbFRCVDFDLWdiMFRNdGU0SE",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWhvMmxLcEZYVEZKS2tvbXJDenQ4b1A3eUpYU2tGeWdNaWJnS3hBT0NHOWhVbElScmk5bzloWlNtWTRKXzhtRGtGX1AyV0NtS2pDNlVZRUJja2p2N3lWbFRCVDFDLWdiMFRNdGU0SEZtUGFRNWZ6NFR0Z3pjYUVKWVc5a2VtYTI3OGgwdzRYNi1NTFpFMTFCdGdRQzhneWJRemMyUUpBcV8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-11-25-022",
+    "date": "2026-11-25",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Completes CIRCOR Aerospace Acquisition to Boost Portfolio - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGQ0LTg2NFdKTjVac0RCbklwa0U1dDROVTBYRGpLalpGZEtwVWdJLTEwTk1SWV84ckU5QXhGVUFBT2o1Vks0bk9GU1NmV2V2LVVJb09aUnFVaTdoa1NXcUc1VERtSzJqNXhjcmpuUH",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGQ0LTg2NFdKTjVac0RCbklwa0U1dDROVTBYRGpLalpGZEtwVWdJLTEwTk1SWV84ckU5QXhGVUFBT2o1Vks0bk9GU1NmV2V2LVVJb09aUnFVaTdoa1NXcUc1VERtSzJqNXhjcmpuUHh3eUFNUWs5dThWanFBakEyRUQxMUNQZmVJbzQ3bXNjZ0Y4d25XcDFYVkJldXhvam5JWWc0Mlc4YVExdHc?oc=5",
         "type": "rss"
       }
     ]
@@ -1710,6 +1957,48 @@
     ]
   },
   {
+    "id": "fanuc-2026-11-24-040",
+    "date": "2026-11-24",
+    "companies": [
+      "fanuc"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FANUC America - Advanced Manufacturing",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWpueFdoUEp5d2p2QWE4bGdKV3JDMFJ4V2hyODMzbW9rRVZYNThxLW5Gem5QSWtCU0J4VjhUakRTazBLaDM4Zjh0ZHJIWjVFdlFBc2ktSEozaGpOODhxS3ZoeE9GSmVoZFc1Y29WNm",
+    "sources": [
+      {
+        "name": "fanuc",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWpueFdoUEp5d2p2QWE4bGdKV3JDMFJ4V2hyODMzbW9rRVZYNThxLW5Gem5QSWtCU0J4VjhUakRTazBLaDM4Zjh0ZHJIWjVFdlFBc2ktSEozaGpOODhxS3ZoeE9GSmVoZFc1Y29WNmpRWjBKWUo1c0hwaFFoMEYzdkpqZTRDMGJJaGZIZmdFV1N0WHY4UTh4RmJUYklLX05aWjZ2NUtKVnpURnhkaVd4NmN4ek0xZ254VERjWWJRUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-11-24-041",
+    "date": "2026-11-24",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Invests $259.5M in U.S. Manufacturing Facilities - megaproject.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNQlFUZnJ5MnFxWThndzVXYUhQWVgyTFB6bmF1OXZqLUtkcnFRbmdqUjkwR0N3dkRoNTBTWXdaRnhsRjVyMEpMRDZOQkhPWklSMG56U3ZBRjF3U1dySGUtck9MZmVkc2FoVWxJRkRiR0",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQlFUZnJ5MnFxWThndzVXYUhQWVgyTFB6bmF1OXZqLUtkcnFRbmdqUjkwR0N3dkRoNTBTWXdaRnhsRjVyMEpMRDZOQkhPWklSMG56U3ZBRjF3U1dySGUtck9MZmVkc2FoVWxJRkRiR0tidHl2QWt0NUV1RnJQM09ZSnpRdElWRzNjTEg4b2dvNWpadzlsOExXMXNaY1NDTmxaN0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "delta-2026-11-23-001",
     "date": "2026-11-23",
     "companies": [
@@ -2067,6 +2356,27 @@
       {
         "name": "mitsubishi_electric",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkcTNYdktONzRrMXJnQnFPTlppSU9IV1J2c1JlYkVhRDJCMVlkRzZuMjhlVEROdVV4OEUxeWw5UllaMnJEMGJsXy1wclRMak9SdDhvMUZybVlDUVlaSkdZUlVvOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-23-019",
+    "date": "2026-11-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New Millikin Alumni Match Gives Caterpillar Donors Opportunity to Triple Their Impact - Millikin University",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2c3Q2I3WlNzazVjUGhENmRrU3hrZ3pUcm9EVDlaZzZxQkRrc3Z4YzZISGRidU50b3BYREs3bHhlWmZabEtOa3dZeHlkVjkySXE0YVNMZDI3UGgtdDlveFFOY1lnSmVvbHRndnFISU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2c3Q2I3WlNzazVjUGhENmRrU3hrZ3pUcm9EVDlaZzZxQkRrc3Z4YzZISGRidU50b3BYREs3bHhlWmZabEtOa3dZeHlkVjkySXE0YVNMZDI3UGgtdDlveFFOY1lnSmVvbHRndnFISU1oelU0c0dadVN6ZDIzZjMtVVNwcUNab2xhVU1kbHlrUWpfY21qMGE4ZzdzdUd1bHRWblJyRm91UTduR1ZuM2VkOHVJSElnSWst?oc=5",
         "type": "rss"
       }
     ]
