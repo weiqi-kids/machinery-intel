@@ -1,5 +1,391 @@
 [
   {
+    "id": "mitsubishi_electric-2026-12-02-001",
+    "date": "2026-12-02",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Robot Designed by Japan’s Mitsubishi Electric Corp. Earns World Record for Puzzle Cube Solving Speed - The Japan News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5iNXlRa3B5MGxlaF9NU2NTUDBKME5FUXRheFJ2NGcyZ1diUlhfUFZ5RUplX0hESE5uZmozQWFUNXBPamJTRGIwNGk5cXdGbzMzcV9uUUhwQ1JnZXAxc1VJOWtkSzJDM1FaUnFCQXBWVV",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iNXlRa3B5MGxlaF9NU2NTUDBKME5FUXRheFJ2NGcyZ1diUlhfUFZ5RUplX0hESE5uZmozQWFUNXBPamJTRGIwNGk5cXdGbzMzcV9uUUhwQ1JnZXAxc1VJOWtkSzJDM1FaUnFCQXBWVVpnazBQaTRnXw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-02-002",
+    "date": "2026-12-02",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Fifty-Year New Hampshire Forest Survey Links Rising Rainfall to Caterpillar Decline - Bioengineer.org",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnNMejY0aEpJOFp5bDU5SW5mTE96d0Q5RVJucnBYaXBvNTY4bE9RaXFaT003VWdTY1ppNXR1cVRVVWVfXzBLZHNONTdjRWtBdlZ1a2x4Mi10aEtMMnRtNjF5a0Uyd2Q3b1RtSlhkUm",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnNMejY0aEpJOFp5bDU5SW5mTE96d0Q5RVJucnBYaXBvNTY4bE9RaXFaT003VWdTY1ppNXR1cVRVVWVfXzBLZHNONTdjRWtBdlZ1a2x4Mi10aEtMMnRtNjF5a0Uyd2Q3b1RtSlhkUmhQcHIyRWhxajdlTjlaZUVxTFZ1SXNoNWV1VVNvcUZaaklqUnpDUE9QMi1reTZianRnUm1ITUt0SXlLQlRl?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-02-003",
+    "date": "2026-12-02",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parasitic fungi are threatening caterpillars in New Hampshire - Popular Science",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPN0NYcEwzQ0xkTHlOQTVBRUVLN0tuRXNDaXhlUVBrdERSRmhTQS1KcVdXMk03VWlsaEFmUl9BeVoxWFZZQlFiWGZBMUhNalp1ajBwb0NtOU82NS02S0xEVlhEUksweUtLdXEwa0lYOU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN0NYcEwzQ0xkTHlOQTVBRUVLN0tuRXNDaXhlUVBrdERSRmhTQS1KcVdXMk03VWlsaEFmUl9BeVoxWFZZQlFiWGZBMUhNalp1ajBwb0NtOU82NS02S0xEVlhEUksweUtLdXEwa0lYOUZEOG9YUE5MYjJWUENjSmVLVXFoZ1FYSWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-02-004",
+    "date": "2026-12-02",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar’s 2-Gigawatt Data Center Order Brings a 2027 Execution Test - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVN2aW8wbldaRXJNNEZNVHlNWHFqU0VNRXVzV1I5YmZJNUxQckVhY19XazdDaUN5MXhTY2NGclhhd0R4SHAtdjJtRk5rdEQ3OHBRU3VadTg5WWxRZGVBVlg0ZzlfY3FRN0JOU3JaOG",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVN2aW8wbldaRXJNNEZNVHlNWHFqU0VNRXVzV1I5YmZJNUxQckVhY19XazdDaUN5MXhTY2NGclhhd0R4SHAtdjJtRk5rdEQ3OHBRU3VadTg5WWxRZGVBVlg0ZzlfY3FRN0JOU3JaOGlTSXlpbTVMc2VhSUF4eUpVWXBtU1dKOFpLRWVDcGJpUWZfRnh6czdEdnhVc2gxWUk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hiwin-2026-12-01-001",
+    "date": "2026-12-01",
+    "companies": [
+      "hiwin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Hiwin establishes Malaysia subsidiary amid SEA semiconductor growth - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hmblI0bTd0cTJWVWE4UDZxR1hsQUVDTHNzZzBJdGlqcjI2TDNVNlBWVjNwYWRNbUFYVHZhUzh3ZGlDd3lIMThKT3NGdVBiQVRwNFNjWmp5Y0U0SVRhbWFMVWFXeF9zaXdUQWVmaV",
+    "sources": [
+      {
+        "name": "hiwin",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hmblI0bTd0cTJWVWE4UDZxR1hsQUVDTHNzZzBJdGlqcjI2TDNVNlBWVjNwYWRNbUFYVHZhUzh3ZGlDd3lIMThKT3NGdVBiQVRwNFNjWmp5Y0U0SVRhbWFMVWFXeF9zaXdUQWVmaVlocVhfVVZ4T0pyVVQta3JoaDMySW43MTFScjFBalhlNlJqaGx5MXNwQjlvN0N0Z2d0eVJPbW1R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hiwin-2026-12-01-002",
+    "date": "2026-12-01",
+    "companies": [
+      "hiwin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Taiwan's Hiwin expands into Malaysia's semiconductor hub - Taiwan News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE50X21jSWVvRGUzd0g5RHBwS0xDRlROWnZoTWk2eng1TDVfdVM2LUVlNURRMUVfSG9GbVhlOHYwakpmbTFONlk3Ymp2ZnU4RTFlZWZsX3BEQWY?oc=5\" target=\"_blank\">Taiwan's",
+    "sources": [
+      {
+        "name": "hiwin",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50X21jSWVvRGUzd0g5RHBwS0xDRlROWnZoTWk2eng1TDVfdVM2LUVlNURRMUVfSG9GbVhlOHYwakpmbTFONlk3Ymp2ZnU4RTFlZWZsX3BEQWY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-01-003",
+    "date": "2026-12-01",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "PLD Space CFO on Mitsubishi Electric Deal ‘Clear Sign’ Industry in Good Place - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNdkQ4NTZQT2QzbFN3VC16MExVbUxnbmxhNktHVGY1RlZnMnBNSzhyQkd6bkFRVy1sNGFEY3N4QWpmZzdXazhOVHNXUXBXSlJsT002dVRKVnU4R3V1b1RkTUl2RHZMTi1HbEFxNmFSNm",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdkQ4NTZQT2QzbFN3VC16MExVbUxnbmxhNktHVGY1RlZnMnBNSzhyQkd6bkFRVy1sNGFEY3N4QWpmZzdXazhOVHNXUXBXSlJsT002dVRKVnU4R3V1b1RkTUl2RHZMTi1HbEFxNmFSNmZsWjFFMFdpc0hpYnhUc25CUkljSFQ0YTA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-01-004",
+    "date": "2026-12-01",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "PLD Space CFO on Mitsubishi Electric deal ‘clear sign’ industry in good place - qz.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVBjaEtiODYyWFB6MXhvaEcyUmJYVFdJRzBzUnZlVGFqdTY5aGcxUW5wbUtnUWhndDRnWUdPTFphRUh2U2Q0aWItSVU4ckUtYzg1RmxNbWxTblR2Tk02OG5jWnVIQXpucEVsQ2pwdk",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVBjaEtiODYyWFB6MXhvaEcyUmJYVFdJRzBzUnZlVGFqdTY5aGcxUW5wbUtnUWhndDRnWUdPTFphRUh2U2Q0aWItSVU4ckUtYzg1RmxNbWxTblR2Tk02OG5jWnVIQXpucEVsQ2pwdk5LVzhWcG5WUDdmUFFvRmxUdFl0a3E0YjVhMU5JbGg0dU1ud2gw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-01-005",
+    "date": "2026-12-01",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Mitsubishi Electric Reclaims GUINNESS WORLD RECORDS Title for Fastest Robot to Solve Puzzle Cube - StreetInsider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2Z0eXl4SHhDQ09JajYtWXc3bkk5UE9vV3pXYWI4MEFZNzJidWd4UnpjOUl3OFZVNmxHdFNQZ204TEZlczFsVFg1YUNUQjhOWENxZ19oWEphaG9VWXVtV0RhXy1WRHRkSjctaXNla2",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2Z0eXl4SHhDQ09JajYtWXc3bkk5UE9vV3pXYWI4MEFZNzJidWd4UnpjOUl3OFZVNmxHdFNQZ204TEZlczFsVFg1YUNUQjhOWENxZ19oWEphaG9VWXVtV0RhXy1WRHRkSjctaXNla2tPVzE0RmFNYnUwdEFPY1VnMzNqZVVIUkR4VEs4M3Q5RURQQUwyaWRkcXNsVWRVcU5mRU9LNjVTS01ReHBwWk05alA4NU1pMUk4ZmlfYmUxaWhSQmRBeFNfajliWi1QN1RsemMwb2I3T0FPZVhad3REck9YWVZUdXVUQnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-006",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Mitsubishi Reclaims World Record for Fastest Robot to Solve Puzzle Cube - Design and Development Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDJ4eEVOUFQzTFhtcTVvRDdqdG5KeUNtM1VTRHl4Z0pzY3A2VktlSVBXdmF1UHN4ZWZ1TjdCWGJjVlQ4T09YVE56d0FaZGwxWkUtRlp3c1JZaXZLazExdVhZRmxOVE9GT1dNWGVPVk",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDJ4eEVOUFQzTFhtcTVvRDdqdG5KeUNtM1VTRHl4Z0pzY3A2VktlSVBXdmF1UHN4ZWZ1TjdCWGJjVlQ4T09YVE56d0FaZGwxWkUtRlp3c1JZaXZLazExdVhZRmxOVE9GT1dNWGVPVkFlZ01rdWVVQ1FrSHJ1VGhIYjJDTTE0LS1KX0Q5VWxQdGNyRWVncVQzNG9oZTlCS3NCX2xvTFppWkFGZmZDZURsNkcwNmhjV2pLSk1DanJqMTIwWWRYb0pmRA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-01-007",
+    "date": "2026-12-01",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "positive",
+    "title": "Parker Hannifin at UBS conference: growth, margins and M&A By Investing.com - Investing.com Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFd2Y0JaNWZZV2dZaDBFanhOYTBNNXZ0TXRyMzJBRmkxamJKRWYyVWN5VTlFNnhOWmRtTmNQU0EwOTg3d0p3MWY0SUFleGt3bVUta1NGeXRwQlRDZ294bGZRS2gyak5MMTlGZFpXTm",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFd2Y0JaNWZZV2dZaDBFanhOYTBNNXZ0TXRyMzJBRmkxamJKRWYyVWN5VTlFNnhOWmRtTmNQU0EwOTg3d0p3MWY0SUFleGt3bVUta1NGeXRwQlRDZ294bGZRS2gyak5MMTlGZFpXTmhzcW56NzI1Wjg5cm1lc05yZ01oaWtIa0FOQkVXcjhwWW5MM1VOdXZLWTFpUVdtelE3eWxPdlUzNlc2Rko2blg5cDdQY3docWs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-01-008",
+    "date": "2026-12-01",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Corporation $PH Stock Position Lessened by Zimmer Partners LP - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxONExkZ2NPekxqX1BlbnUwbFdPM0FGTzY4Z2x5aEQ0UmkzclhtR3hzeHBIRmlXTXM4WlNrSy12dmIzcTFtVGwtaE5qbHZjSGFmWnk2alRGLTM0NE5IZk1TLWFsYXpDdTlCM0F5VV9wMF",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONExkZ2NPekxqX1BlbnUwbFdPM0FGTzY4Z2x5aEQ0UmkzclhtR3hzeHBIRmlXTXM4WlNrSy12dmIzcTFtVGwtaE5qbHZjSGFmWnk2alRGLTM0NE5IZk1TLWFsYXpDdTlCM0F5VV9wMFNSdWgtNkhxZVhIUkFLMll6Y2ppWGZzdzJicXB1bHhacjBaVGlHQ3VLWS1kVnlzdXBiY1A0WGRWLUFZRWtCcjVRaWJFLXB4WmNGNzFvSEFVQTJOTkxBM190VjBnZFZtaTRuM3A0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-01-009",
+    "date": "2026-12-01",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Corp Stock (PH) Moved Up by 3.07% on Dec 1: Key Drivers Unveiled - TradingKey",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGZxSjF3ZG94OF9ELWQ2TEpYR2h3a09JTnRQdG5WMUF5RF8zNW01ZVl1TmZpSzE4SE00T19CR3hFX1J4ZE1EN2hRSU03SjNhb091NmE2R3FHOWtvOFA1anVCbmttQ1NnUVFqcm5sc2",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGZxSjF3ZG94OF9ELWQ2TEpYR2h3a09JTnRQdG5WMUF5RF8zNW01ZVl1TmZpSzE4SE00T19CR3hFX1J4ZE1EN2hRSU03SjNhb091NmE2R3FHOWtvOFA1anVCbmttQ1NnUVFqcm5sc20wNHRnU0l3aFNOMEQ4YVNxSHBtQm9lbVZF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-01-010",
+    "date": "2026-12-01",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Caterpillar: An AI Slowdown Can Be Good For Backup Power Businesses (NYSE:CAT) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPN01rMk84cVowdnBiQVZ4bnJpcEx1b0xTNmRzVE9rUWFIZXhXYnN0cGk0QUJVZWJBcTF5NWNELW9HcnIwckxlQWdqcVFwdFlmSHdjOUxCTVI1OHFGaHBUVUZkbmY1aHFYRGtNQm96WW",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN01rMk84cVowdnBiQVZ4bnJpcEx1b0xTNmRzVE9rUWFIZXhXYnN0cGk0QUJVZWJBcTF5NWNELW9HcnIwckxlQWdqcVFwdFlmSHdjOUxCTVI1OHFGaHBUVUZkbmY1aHFYRGtNQm96WW1kQWZ5Rl9remR2ay12Y2RzM1ZFNktpNEx1Z1ZwU0pfWktBYTJiVXF6eWVTS1FKWVppMWpiUmZtUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-01-011",
+    "date": "2026-12-01",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is Cheaper Caterpillar Riskier Than Pricey Deere? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBCUExyQzByN2tYYl8wZk95NDJUZXQ5RC1IMUJveXNRSzdXX0hDLUpvT1ZicUMzckFKVUNCWlVXN0dPeFFEQjMtR3V5OTEwTU5GMHN3REVGa094eHhiZ1VMTTNoempMWTEtS0FMUF",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBCUExyQzByN2tYYl8wZk95NDJUZXQ5RC1IMUJveXNRSzdXX0hDLUpvT1ZicUMzckFKVUNCWlVXN0dPeFFEQjMtR3V5OTEwTU5GMHN3REVGa094eHhiZ1VMTTNoempMWTEtS0FMUFBYeGVWWE0tN0pGZmFHYkkyVU8yMjY2a0F6cVBPbVVEQ09OMTRleEk4aDJUaS1qYnFIT19XelcxZEQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-01-012",
+    "date": "2026-12-01",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar Declines 37% in the Past 6 Months: How to Play the Stock? - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJqZ1NadXkxTi1MampSUFZYQlV4R09PenY2LTlWRW1kTWdDb1BHQUp2ZF9EbnpiVDhWaG9ZYjk3UDBMalE1aVlHTWVuYWhnLUhTQ043Z2VKMURyX0NCUXctUVJsOXREWi14SEd3ek",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJqZ1NadXkxTi1MampSUFZYQlV4R09PenY2LTlWRW1kTWdDb1BHQUp2ZF9EbnpiVDhWaG9ZYjk3UDBMalE1aVlHTWVuYWhnLUhTQ043Z2VKMURyX0NCUXctUVJsOXREWi14SEd3ek0taUlzcDFrYU92TEs5NmdIaVlyUVF5Q0dmSEM5cXZjdnEyRWlvRWQwMlpURWJMdldpdS1NejZsbEowTTg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-01-013",
+    "date": "2026-12-01",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar Declines 37% in the Past 6 Months: How to Play the Stock? - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQRmhQbXk1S3l3X2lKN0FUZUNXYkFCZkZWOWpJNjl3VzROYXlGdFA3MEx0UlMybFl5dk1vZTJ6RzhvVjlBbjVoU3EwTGgtYVMzcHF1YmZOY28wRXZHajlmU29fcERKSnEtSDAwYUhUQ0",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRmhQbXk1S3l3X2lKN0FUZUNXYkFCZkZWOWpJNjl3VzROYXlGdFA3MEx0UlMybFl5dk1vZTJ6RzhvVjlBbjVoU3EwTGgtYVMzcHF1YmZOY28wRXZHajlmU29fcERKSnEtSDAwYUhUQ0JTSkZOYTU2aVllT2lKWmZycU1pWW9FSzdBeXJoVGs4SXRJZTBVbEJtUUpqbHRGbDB0M19XVExYZXNsMlBwUzFGNDctcVI5RC12aFFKT3hVSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-01-014",
+    "date": "2026-12-01",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar stock rating reaffirmed by JPMorgan at $1,000 target amid selloff - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajAzUV8xZWsyUENCZ1RmSXNWdVNDdl9ESTVORl9YQmljVzhscXExNURXN0JOWV9UM00xc3JXYS12NjF3NG1jcVhpMWtucGhfUDl6WWNFODMzc1hFR3hZSUVpSzM1VVFtQzVOQUlNeG",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajAzUV8xZWsyUENCZ1RmSXNWdVNDdl9ESTVORl9YQmljVzhscXExNURXN0JOWV9UM00xc3JXYS12NjF3NG1jcVhpMWtucGhfUDl6WWNFODMzc1hFR3hZSUVpSzM1VVFtQzVOQUlNeGxaSk1TUnNCSDItXzlUN2tFeHl0dkRMeFZ4cXZ6Y09haGRNSW1JUlZ3RmpJRi1vRVlGVkdPR3NjdmpMQU93bnJPM2VqVklYNjhYc01uQjFCbGRvWnRPTmxuMno2TE9mTV9B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-015",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "New Eaton Motor Analytics Software Helps Predict Motor and Pump Issues Up to 30% Earlier and Improve Energy Efficiency",
+    "summary": "<p>Eaton&#8217;s Motor Analytics software helps industrial organisations identify common motor and pump issues months before they lead to failure. Designed for industries such as mining, oil and gas, ",
+    "sources": [
+      {
+        "name": "plant_engineering",
+        "url": "https://www.plantengineering.com/new-eaton-motor-analytics-software-helps-predict-motor-and-pump-issues-up-to-30-earlier-and-improve-energy-efficiency/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "delta-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -364,6 +750,167 @@
     ]
   },
   {
+    "id": "delta-2026-11-30-019",
+    "date": "2026-11-30",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics, Inc. (2308.TW) latest stock news and headlines – Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRU3BJa0d6OE5qY1lPMjBpTHluS01Nbjd1U0VIMDVkVW1ZTEhiMFRtYkI3bVNJZzVDS0dtV1V0TkxZZlg4TXRkNVIwSDlMb3hPeU1MMmFxZjktakNh?oc=5\" target=\"_blank\">Del",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRU3BJa0d6OE5qY1lPMjBpTHluS01Nbjd1U0VIMDVkVW1ZTEhiMFRtYkI3bVNJZzVDS0dtV1V0TkxZZlg4TXRkNVIwSDlMb3hPeU1MMmFxZjktakNh?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-020",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Compass Wire Cloth describes screening for reusable shot peening media - Cutting Tool Engineering",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMW94TmRwVzZmMWkxc29STkxQSUZmUjF1OC0yd0JMRVNHeWM3RWM4aEhIXzNmWlJLSVpIVTBjYk5jSnZUYS0yb3JHM2tzdUx6VG85VHhhVHV0YnlpcXRZLXlQNTg1TU9iSU5XME82Xz",
+    "sources": [
+      {
+        "name": "amada",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMW94TmRwVzZmMWkxc29STkxQSUZmUjF1OC0yd0JMRVNHeWM3RWM4aEhIXzNmWlJLSVpIVTBjYk5jSnZUYS0yb3JHM2tzdUx6VG85VHhhVHV0YnlpcXRZLXlQNTg1TU9iSU5XME82XzlUT1ZYbnRjR2NISC0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-11-30-021",
+    "date": "2026-11-30",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "If You Invested $1000 In Parker Hannifin Stock 5 Years Ago, You Would Have This Much Today - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeXJzVktNZGJlT003MVladnZNUk1fMUpaVUxKVlNEazlFeFVLWjQxZkxveDNsT0dtbEVkOTdDcm94ODRwRzFQT0dLYm5RWmJuaGhBYlB0ZFhxc05nNTd1aF81T2NNY1V6VWo1enVKcm",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeXJzVktNZGJlT003MVladnZNUk1fMUpaVUxKVlNEazlFeFVLWjQxZkxveDNsT0dtbEVkOTdDcm94ODRwRzFQT0dLYm5RWmJuaGhBYlB0ZFhxc05nNTd1aF81T2NNY1V6VWo1enVKcmVHRW1ESjlDXy1PSFduVS04YklaV0dkUkNqNHZ0ZGh3SFpMU0llMGdUOTcxN0xxelJQLS1uR1NWMTJFNG1VOThVQmU0Z3lhSS1obTR4UXgxS3NZTnc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-11-30-022",
+    "date": "2026-11-30",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Parker Hannifin 5-year return: $1,000 investment grows to $3,063 - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjEwYnlhSFg5LWtXUnh5Qks3TlFIRUtBMXBMMzZvWTkxd1pPMGo0M1B0TGVCTXRNRU5UY015Rk1xMDJfTlhZQXRaejdPcWd6dEJuVUZfaEZBUVdwbXFaUU9ISEQ0VFRsMGowanlTS3",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjEwYnlhSFg5LWtXUnh5Qks3TlFIRUtBMXBMMzZvWTkxd1pPMGo0M1B0TGVCTXRNRU5UY015Rk1xMDJfTlhZQXRaejdPcWd6dEJuVUZfaEZBUVdwbXFaUU9ISEQ0VFRsMGowanlTS3g2cS1xUVgyNWxYamtJNzlTTFkxMnRuTy1ieEI3VmdWVFlnWUIyRUd4OEFDM1JUYWlNMDQ3X1FtZHBWQXdRLWhjOEp6ZDlOdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-023",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Stock: Is CAT Underperforming the Industrials Sector? - Barchart.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVpHMzMyazV5VFZ0M2RjMzI0RWwwbXlRZ1JyYzFja2NsRnFKUVJiZTJ3bFlOSU16eENWSGZrS2JfUm55d3dDRmhKOXpReDQ4YWtPcVdwVWVvM1YtX1hNV296b3JRMThxZXUyR193M0",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVpHMzMyazV5VFZ0M2RjMzI0RWwwbXlRZ1JyYzFja2NsRnFKUVJiZTJ3bFlOSU16eENWSGZrS2JfUm55d3dDRmhKOXpReDQ4YWtPcVdwVWVvM1YtX1hNV296b3JRMThxZXUyR193M0FlX2t2RV9vOEVYdkxVdlRqZ3FuUDROLTJNSjhMUlFyMzJOOGNnaDRCWFlFNFdlVHpkQ0drS0RnYjk3SHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-024",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar buys 500 acres for $100M ahead of major N.C. expansion - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPOHM0XzkzazFmdFViNzFteHptOFNzYk8zdGhqZ2Rjc2l3X1BXUHBycEE5dkxMNnVfaTYwQjVzUW04S1djbjIyLWJVY2RTWHN1cE1Db2R5cXdLZnhSVFBDWjYxMG9ieVJOUzVyYmg4Rz",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOHM0XzkzazFmdFViNzFteHptOFNzYk8zdGhqZ2Rjc2l3X1BXUHBycEE5dkxMNnVfaTYwQjVzUW04S1djbjIyLWJVY2RTWHN1cE1Db2R5cXdLZnhSVFBDWjYxMG9ieVJOUzVyYmg4RzBhU1V3ZkhWR2d3Nl9sRVFDWGZlaFZNZFYwS0VMU29oM3dKSnpOWF9XeXJtTGRyeE15WGwtRnZlSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-025",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Dow Jones Top Gainers: Alphabet, Boeing, Caterpillar and Goldman Sachs Lead Today's Session - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ213LXU0N0dIa25JOFUtWmlxbndseXVuVUIzQ0l0UFFLYmxFSTZ0WmdnWXBZZ0kybXRLNXhPNTE2VldZM1dIZ08xcEIxNGp3Wk1zdUttaUg4TUNqdEdNUHRTVExjdk82R1RseTIyby",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ213LXU0N0dIa25JOFUtWmlxbndseXVuVUIzQ0l0UFFLYmxFSTZ0WmdnWXBZZ0kybXRLNXhPNTE2VldZM1dIZ08xcEIxNGp3Wk1zdUttaUg4TUNqdEdNUHRTVExjdk82R1RseTIyby0tN3ljZWZFNndZdC1hdlYtMUVsaHA2OEYzbzFoWW9FVkhTT2RuQ3NMdmFxSVY4M293blM2MW1QdXJfb1lzd3VJT0ZqdGs1bHdTaTA4amsxVXdVbGN5ZGlTRUJIRm5jQTdEMmYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-026",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Inks Land Deal for Sanford Factory Expansion - Connect CRE",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTl6T1BmVkdhNzVpZWE2bzF5UTRpSmY4bVVfU1BVT0JZX0ZIWm90SnhGeHZLbUcxeDFFVk1hUTJ3ZVpSYkZpNmJjMXhSNDl2VjBTaEcwUkJBdzd6ZHg2UGd4S1UtRG1mSDB1WVhGYV",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTl6T1BmVkdhNzVpZWE2bzF5UTRpSmY4bVVfU1BVT0JZX0ZIWm90SnhGeHZLbUcxeDFFVk1hUTJ3ZVpSYkZpNmJjMXhSNDl2VjBTaEcwUkJBdzd6ZHg2UGd4S1UtRG1mSDB1WVhGYVBTTTNybktmTjlnQnZMcTZfMVVvUTBZX2JrdGRXMkFPc3FKRjRKOXpr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "mitsubishi_electric-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [
@@ -463,6 +1010,24 @@
       {
         "name": "google_news_machine_tools",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa3k1REtNMUtHbGNZS1RwTGNya1g3WU42MDZzZUZ4ZF92Ql8zSFpFY1hIc1J3TzFaTVhJcXA1T2p4MlpBY3NWTWpuQ3hnQ2FMaHpBdEhlRGdlRi15V2E5Sk9iT1paS3R6TEVBRTJyZTVJenBRUUliZkl6Y3FobnNjNlhVSWN3WWRI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-29-006",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi’s electric SUV offensive begins - Fleet EV News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1Zenp6UXZobU80cHBUUk1fdmhHNzlRR2JiLU12WGJQcHdoN3RZNk11OHVnXzU1TkZYZ3Qxc080RVVYN3doN2R4TUpaRlAweWpIOUxNUElETHRYSm1KQWYzUkxueTZWZXVpNzBrZGkzV1",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Zenp6UXZobU80cHBUUk1fdmhHNzlRR2JiLU12WGJQcHdoN3RZNk11OHVnXzU1TkZYZ3Qxc080RVVYN3doN2R4TUpaRlAweWpIOUxNUElETHRYSm1KQWYzUkxueTZWZXVpNzBrZGkzV1k0NjRSNWlwdw?oc=5",
         "type": "rss"
       }
     ]
@@ -1770,6 +2335,26 @@
       {
         "name": "delta",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxVFQyZUdlRDVIUzZ5NElYVTJQZG9XdUtpdG42U29pbmhBT0hlbFBPSXlJSl9ycEN1VU9saVJKRFJaN1BQN0NRMWFIcGZ2SUd4VkJTNlRhWWRocWl0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "makino-2026-11-25-025",
+    "date": "2026-11-25",
+    "companies": [
+      "makino"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Makino Asia Marks 50 Years of Innovating in Singapore for Asia and the World - Singapore Economic Development Board (EDB)",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQcTBuWDgzUDV0Qi1fcWtYcTJNYXZRcUQyVFBEQjMtWGVYUl80MDZFbGNrd2JSbjdSMVZ3dmtGd25QTDhCaGszZjF5ZkJPSmNLaFpqTnNSWTNrcmNRUzdMMjZHM0RWTHlXeEJzUGpReU",
+    "sources": [
+      {
+        "name": "makino",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcTBuWDgzUDV0Qi1fcWtYcTJNYXZRcUQyVFBEQjMtWGVYUl80MDZFbGNrd2JSbjdSMVZ3dmtGd25QTDhCaGszZjF5ZkJPSmNLaFpqTnNSWTNrcmNRUzdMMjZHM0RWTHlXeEJzUGpReUpMUEZma29fdlVkRUVBR1ZDRE5CQWZseVNmbUY3TFI1QUhzQXBReHVZYWtOOXhKeFlXZy1VRDJRcTlLZklJTU5WdHo4RzI2akg0Y29VOQ?oc=5",
         "type": "rss"
       }
     ]

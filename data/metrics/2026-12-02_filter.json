@@ -1,0 +1,13 @@
+{
+  "total_raw": 383,
+  "dup_title": 190,
+  "no_date": 0,
+  "too_old": 161,
+  "gate1_fail": 1,
+  "gate2_fail": 2,
+  "passed": 29,
+  "gate2_samples": [
+    "Hiwin Sets Up Grandchild Company in Penang, AI Chip Testing Equipment to Ship in 2027 Targeting Sout",
+    "Immersion cooling vs. direct-to-chip cooling: Which is best for AI data centers?"
+  ]
+}
