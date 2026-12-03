@@ -1,0 +1,16 @@
+{
+  "total_raw": 365,
+  "dup_title": 195,
+  "no_date": 0,
+  "too_old": 121,
+  "gate1_fail": 1,
+  "gate2_fail": 5,
+  "passed": 43,
+  "gate2_samples": [
+    "Hiwin Sets Up Grandchild Company in Penang, AI Chip Testing Equipment to Ship in 2027 Targeting Sout",
+    "F-Gas 2027: Preparing the transition of your electrical enclosure cooling units",
+    "A new chapter: How my career continued beyond retirement",
+    "Dmg Mori Co Ltd (0MO.HM) valuation measures and financial statistics - Yahoo Finance UK",
+    "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong? - TIKR.com"
+  ]
+}

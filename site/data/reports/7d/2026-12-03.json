@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-03",
+  "date_range": {
+    "start": "2026-11-27",
+    "end": "2026-12-03"
+  },
+  "generated_at": "2026-12-03T09:38:11.050227Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "schneider-2026-12-02-008",
+      "date": "2026-12-02",
+      "title": "Schneider Electric and Delta Electronics partner to accelerate next-generation motion technology - GlobeNewswire",
+      "importance_score": 0.95
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "delta",
+      "company_b": "schneider",
+      "co_mention_count": 3,
+      "rank": 2
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "automation_capex": {
+      "this_week": 13,
+      "last_week": 14,
+      "week_over_week_change": "-7%",
+      "sentiment_this_week": 0.15
+    },
+    "industry_general": {
+      "this_week": 34,
+      "last_week": 50,
+      "week_over_week_change": "-32%",
+      "sentiment_this_week": 0.04
+    },
+    "earnings": {
+      "this_week": 34,
+      "last_week": 36,
+      "week_over_week_change": "-6%",
+      "sentiment_this_week": 0.13
+    },
+    "machine_tool_orders": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 1.0
+    },
+    "guidance": {
+      "this_week": 2,
+      "last_week": 1,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.25
+    },
+    "reshoring_supply_chain": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.5
+    }
+  },
+  "company_7d_summary": {
+    "abb": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "mitsubishi_electric": {
+      "event_count": 11,
+      "sentiment_avg": 0.09,
+      "rank": 2
+    },
+    "dmg_mori": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 7
+    },
+    "amada": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "caterpillar": {
+      "event_count": 21,
+      "sentiment_avg": 0.09,
+      "rank": 1
+    },
+    "delta": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "parker_hannifin": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "itw": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 9
+    },
+    "airtac": {
+      "event_count": 2,
+      "sentiment_avg": -0.25,
+      "rank": 5
+    },
+    "schneider": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 120,
+        "last": 143,
+        "change_pct": -16.1
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-27",
+      "event_count": 28,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 8,
+      "sentiment_avg": 0.19
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 28,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 22,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 20,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 8,
+      "sentiment_avg": -0.06
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-27 ~ 2026-12-03）共 120 則事件，重點為「Schneider Electric and Delta Electronics partne...」。AirTAC International情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "AirTAC International",
+        "reason": "本週情緒偏負面（-0.2），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Mitsubishi Electric",
+        "reason": "本週出現 11 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "CAT",
+        "reason": "本週出現 21 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

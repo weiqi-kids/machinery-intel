@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:38:10.922389Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "schneider-2026-12-03-004",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Delta Electronics, Delta Inks R&D Partnership with Schneider Electric to Advance Next-Generation Motion Control Technology - Process and Control Today",
+      "companies": [
+        "schneider",
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTEhySEtVelJSRUc3VGZ4TnpRVDhaUU1ZRkZ6LTBjMW9oemNKT1dOLUpfaVNyRzFjbll1bEwxbzRSblVIZVVBNzFqR0YwcFNyQVc3MV8xeE5kMVMzc2R5Mlhsdnd0cGNRTWE5NS1CZ3BncFN4X0FGNFFhcGJSYVFwY0NPMjNZY3IzMkdoS1RoeFdKZnRuNmN3Q3BZb2E4TGMtN1I1RUg0RnJINWg0d1Z4a045Y3VIZmp4cXJIRkRxTThhRGJZd3NYX1ByMU5abmZkNHExRUlVMVA4QXo4RlJzYURR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "airtac-2026-12-03-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Airtac Reports November Consolidated Revenue Growth - The Globe and Mail",
+      "companies": [
+        "airtac"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQblp1S0hwQnNYOGM1RG1BQlQtNFd6Tzg5aUhza1BsTXBTU3h1NVpJMU1MRHpOR3lNNi1pVGg2b0xhSUduMC0wRGRwRlNET0k0OFcyZk1vaTg3SnBIODZvMVF3NHN2aWJpWWM1UWlGYjFJLXFNUFJlN3dqWk5wd3FRc2JwRWY1MW5ycUt1X0hUNlA1ZFZ6ZEozeTFlemxkT29HOVRDWDU3N1pWaWVRbXo1cVQybjJ5SjZiMVJyZ0FvdU5ZaW9EcUx2Ulhkdkk?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "airtac-2026-12-03-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Taiwan's Airtac-KY Tops NT$40 Billion in First 11 Months, Sees Pneumatic Demand Strong Through 2027 - finance.biggo.com",
+      "companies": [
+        "airtac"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zUWVrVzJ0akE2VDkxTkRsd2RmV0Q5Q20zdC1Qb1UxTGhJbjdlQ1B6Z2dOQ1lUZDgzU0hmbXk2TmhFQWIyWHowbWxyWGdMcUJLQVYtUWpUbVp1VjZmX1JaTmVSSEUtVmVMd2I0MFJPMk4wRW1ZNEE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "delta-2026-12-03-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "SET Index Sees Strong Upward Momentum Amid DELTA-Bank Buying Interest - kaohoon international",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tN3pTbVlBYUlZSTZ3QTI5a0VoMzNMdGNaSF9WTkJ6ZmVxM0xxelNVMS0zdWNEalpEUFpQTW4zbk9hcDJJcUQ4Wl9zSTFuLTMxNFpLU0NsakJ4dkE1Z1AybA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "mitsubishi_electric-2026-12-03-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric Named to CDP’s Climate and Water “A List” for the 9th Time and 4th Consecutive Year - Business Wire",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTndQNjBlT05kbzBZcHprNmNWd3RVQ3BkT1JXZEktdGtSNVo3Qk9MMmEyWEJJTnFNY2kwdDMzWjRvcnFpLXRzNVJ5WnBzS09TZGZrYjhVQnJHb0I4Ti1TOEUtbEpqV3dGaHBTM0NvUWY0c3hUS0R4dV9vUlVQSjRCcEtqMXIxMXdJQW9vX1NLaDJ5STVyeEtjblZ6a2F2dGRWa1l3WUZSNUFRQThjSVRESUE3N29GczNMcjJrbXlLdHJZcWk3cERqSjdmTjFsR3dXQnlpb0ozTC1lUEpsbnpfOEIwWkxmVnJqZm1halRB?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "automation_capex": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 7,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "mitsubishi_electric",
+        "count": 4
+      },
+      {
+        "id": "airtac",
+        "count": 2
+      },
+      {
+        "id": "delta",
+        "count": 2
+      },
+      {
+        "id": "schneider",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 8
+      },
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "automation_capex",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 365,
+    "dup_title": 195,
+    "too_old": 121,
+    "gate1_blocked": 1,
+    "gate2_blocked": 5,
+    "passed": 43,
+    "pass_rate": "25.3%",
+    "gate2_block_rate": "2.9%",
+    "gate2_samples": [
+      "Hiwin Sets Up Grandchild Company in Penang, AI Chip Testing Equipment to Ship in 2027 Targeting Sout",
+      "F-Gas 2027: Preparing the transition of your electrical enclosure cooling units",
+      "A new chapter: How my career continued beyond retirement",
+      "Dmg Mori Co Ltd (0MO.HM) valuation measures and financial statistics - Yahoo Finance UK",
+      "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong? - TIKR.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為Mitsubishi Electric、AirTAC International、Delta Electronics相關動態：「Delta Electronics, Delta Inks R&D Partnership with Schnei...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Delta Electronics, Delta Inks R&D Partnership with Schneider Electric to Adva...（自動化資本支出、財報、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Airtac Reports November Consolidated Revenue Growth - The Globe and Mail（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
