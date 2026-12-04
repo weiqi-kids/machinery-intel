@@ -1,0 +1,15 @@
+{
+  "total_raw": 375,
+  "dup_title": 183,
+  "no_date": 0,
+  "too_old": 153,
+  "gate1_fail": 2,
+  "gate2_fail": 4,
+  "passed": 33,
+  "gate2_samples": [
+    "Hiwin Sets Up Grandchild Company in Penang, AI Chip Testing Equipment to Ship in 2027 Targeting Sout",
+    "Illinois Tool Works Inc (ILT.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong? - TIKR.com",
+    "From Highways to AI Data Centers: Why Caterpillar Made the Dec. 1 Cut - Investing.com"
+  ]
+}

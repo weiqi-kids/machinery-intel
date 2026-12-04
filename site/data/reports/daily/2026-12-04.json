@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:33:22.188282Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mitsubishi_electric-2026-12-04-004",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Articulated Robot Market Forecast to Grow from $11.8 Billion (2025) to $22.1 Billion by 2034, Profiling ABB, FANUC, Mitsubishi Electric, Yaskawa & Other Key Players - Supply Chain Digital",
+      "companies": [
+        "mitsubishi_electric",
+        "abb",
+        "fanuc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "reshoring_supply_chain",
+        "earnings",
+        "guidance",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xemNzMUQxYVlmV3dnZmpwYU9PeVJnRHhyX0dWbGFJeU02YU41czE4dDItTEpqUE1OeVhFaWpwUVJ4c005YmRyY1Qzbk9oMXQ3NXFXeHhEOXRWc0l0elpZSGh3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "parker_hannifin-2026-12-04-008",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Parker-Hannifin (NYSE:PH) Kicks Off Its Year With Record Sales and a Raised Outlook - Kalkine Media",
+      "companies": [
+        "parker_hannifin"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "guidance"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGh2QUlvS1hfbmlwMEhpNmdzMndpMWNSZThVWUQ4RkhNT09MdFkwQWcwdm5TRjdJc04xaGVYWkZXb0lnSlFIeW1yV3g0OVJHcFdjekFKNll3ZV9QbFhZQzVuNDhyOUVUbTJ5QTJZRjUxS0Y1Vk1renNqVXN6WmRoZXlPb3p0TC1oVTRsTS04enJqVGIyX0xMUUdrVTVvTHdNNFVxcE1VYVUwN29WUklNWjBxbzlsb3FsRmdVNHI1c1ZrTW51?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "mitsubishi_electric-2026-12-04-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric (TSE:6503) Launches High Frequency GaN Amplifiers For Radar Systems - Yahoo Finance",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXVVeV95bDBWNzBkdmgxcXhrS2txSEQzN1NwcGRZQWNIY2xjazFJcE9OZUZrbkJrTzFZd2t6WW12WGwxUDVROENkbmVMejFOQ1ZnUWVyXzJYcWRNV3dZWWhNbS1qdTJSZ0IzdlhEdjU0SlBJTHZ3WDZrenlEWmRZNFlySWxjWnlhUVlEV0RMRmxPV3NlcVM4a19Sb0FYbmM?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "mitsubishi_electric-2026-12-04-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric (TSE:6503) Stock Could Be 23% Overvalued After AI Warehouse Automation News - Yahoo Finance",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2pMUFc1ZG1SdEVmS0JmYmN4NVZRZTAybEpFby0waTZDaFBKRFNYQnNkTUhuQ1drQUJqNldlZURIMlpjR0c3OUdhMEJ4R0dhaTNGSGdrZUc1bF9qMG55aGJDcVplOGk4cjVyWW1Hd3lNZFg1S3FpSEMyVE5VRmtRWHdMTmhJc09YckpjTVo4aUlSMVFnemZPZVBvN3VDS2tk?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "caterpillar-2026-12-04-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar shares have been cut in half. Jefferies says buy the dip - CNBC",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNUptZ1U0SkZRc0FwbHVkZVpiVDNnWU1yQ3dRQVFYV1RkckdRT1lqaERET1JZd1lsSHJPQVhpSTRxRHZBamhfaDdRSmJqX2dXaHpOWi1LbXNJRG13VkRmbHdYMWFWczhjN3JvMkdIekRBY2doOEFhSGIxS2hIN1dIbE1Wa0JWbktKQXBMR3JpOW1XNmdPeXdGQ2pKemxPNFgzUFV5Mi1GMA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "automation_capex": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.11,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "reshoring_supply_chain": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "delta",
+      "to": "schneider",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "automation_capex"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 8,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "mitsubishi_electric",
+        "count": 3
+      },
+      {
+        "id": "caterpillar",
+        "count": 3
+      },
+      {
+        "id": "schneider",
+        "count": 2
+      },
+      {
+        "id": "delta",
+        "count": 2
+      },
+      {
+        "id": "parker_hannifin",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 9
+      },
+      {
+        "id": "earnings",
+        "count": 6
+      },
+      {
+        "id": "automation_capex",
+        "count": 4
+      },
+      {
+        "id": "guidance",
+        "count": 2
+      },
+      {
+        "id": "reshoring_supply_chain",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 375,
+    "dup_title": 183,
+    "too_old": 153,
+    "gate1_blocked": 2,
+    "gate2_blocked": 4,
+    "passed": 33,
+    "pass_rate": "17.2%",
+    "gate2_block_rate": "2.1%",
+    "gate2_samples": [
+      "Hiwin Sets Up Grandchild Company in Penang, AI Chip Testing Equipment to Ship in 2027 Targeting Sout",
+      "Illinois Tool Works Inc (ILT.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Could Caterpillar Actually Climb 69%? Or Is J.P. Morgan Totally Wrong? - TIKR.com",
+      "From Highways to AI Data Centers: Why Caterpillar Made the Dec. 1 Cut - Investing.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為Mitsubishi Electric、CAT、Schneider Electric相關動態：「Articulated Robot Market Forecast to Grow from $11.8 Bill...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Articulated Robot Market Forecast to Grow from $11.8 Billion (2025) to $22.1 ...（自動化資本支出、回流與供應鏈、財報、展望、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Parker-Hannifin (NYSE:PH) Kicks Off Its Year With Record Sales and a Raised O...（財報、展望）",
+        "level": "red"
+      },
+      {
+        "text": "回流與供應鏈話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

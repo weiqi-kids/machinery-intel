@@ -1,5 +1,240 @@
 [
   {
+    "id": "schneider-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [
+      "schneider",
+      "delta"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Schneider Electric and Delta Electronics Partner to Develop Next-Generation Motion Control Technology - ARC Advisory",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnc4THBtRkUzS0ExTnFjX1AtemRHeTV4aFVVVkFPeWZHMG84c0NST0NERUhTdjIzZkVldE55SlJ1NVp0dDZ0c0kxOVJZTng4TGp5LVlfa0JLTlZkZHhoSUF0QUdSWF9KaGE1cnJ6cU",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnc4THBtRkUzS0ExTnFjX1AtemRHeTV4aFVVVkFPeWZHMG84c0NST0NERUhTdjIzZkVldE55SlJ1NVp0dDZ0c0kxOVJZTng4TGp5LVlfa0JLTlZkZHhoSUF0QUdSWF9KaGE1cnJ6cUFKdWVUMDJyaEgyRFB6QVl4Z2xQTUxtNFdIZlVtbHpNTVZMbVFsaVhoY1FWNC10SktHeWpaMWg1R0FVZS1NRUNMUElMVEZKbEZwOG5WUWRvUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "schneider-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [
+      "schneider",
+      "delta"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Schneider Electric And Delta Electronics Team Up On Servo Drive Development - Electronics For You BUSINESS",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGFZaHltQlFZT1otYVJQU1k5ckJiS0NUVUh5aFZacHd4VGE4ZVZUcjhIeXVsTmVDcm56VlpzQnpRQzdPRnNZV1lKd3RrRlVoemtIWlhMQlk4ekJRdzh5RmtUNTZfNm5ieGYtUkY0Zn",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGFZaHltQlFZT1otYVJQU1k5ckJiS0NUVUh5aFZacHd4VGE4ZVZUcjhIeXVsTmVDcm56VlpzQnpRQzdPRnNZV1lKd3RrRlVoemtIWlhMQlk4ekJRdzh5RmtUNTZfNm5ieGYtUkY0ZnNZYzVhMldCMXFjNlBsN3hYSDlkQW9oRDlFc1Zic3V1N2JwWU9Pa0VSN3ItRVlFRG1vU3F3ZG5WNXY5VVBUZG9JdEJKWHRyMlJScWFudE44Z1hQdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric (TSE:6503) Launches High Frequency GaN Amplifiers For Radar Systems - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXVVeV95bDBWNzBkdmgxcXhrS2txSEQzN1NwcGRZQWNIY2xjazFJcE9OZUZrbkJrTzFZd2t6WW12WGwxUDVROENkbmVMejFOQ1ZnUWVyXzJYcWRNV3dZWWhNbS1qdTJSZ0IzdlhEdj",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXVVeV95bDBWNzBkdmgxcXhrS2txSEQzN1NwcGRZQWNIY2xjazFJcE9OZUZrbkJrTzFZd2t6WW12WGwxUDVROENkbmVMejFOQ1ZnUWVyXzJYcWRNV3dZWWhNbS1qdTJSZ0IzdlhEdjU0SlBJTHZ3WDZrenlEWmRZNFlySWxjWnlhUVlEV0RMRmxPV3NlcVM4a19Sb0FYbmM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [
+      "mitsubishi_electric",
+      "abb",
+      "fanuc"
+    ],
+    "topics": [
+      "automation_capex",
+      "reshoring_supply_chain",
+      "earnings",
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Articulated Robot Market Forecast to Grow from $11.8 Billion (2025) to $22.1 Billion by 2034, Profiling ABB, FANUC, Mitsubishi Electric, Yaskawa & Other Key Players - Supply Chain Digital",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xemNzMUQxYVlmV3dnZmpwYU9PeVJnRHhyX0dWbGFJeU02YU41czE4dDItTEpqUE1OeVhFaWpwUVJ4c005YmRyY1Qzbk9oMXQ3NXFXeHhEOXRWc0l0elpZSGh3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xemNzMUQxYVlmV3dnZmpwYU9PeVJnRHhyX0dWbGFJeU02YU41czE4dDItTEpqUE1OeVhFaWpwUVJ4c005YmRyY1Qzbk9oMXQ3NXFXeHhEOXRWc0l0elpZSGh3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric (TSE:6503) Stock Could Be 23% Overvalued After AI Warehouse Automation News - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2pMUFc1ZG1SdEVmS0JmYmN4NVZRZTAybEpFby0waTZDaFBKRFNYQnNkTUhuQ1drQUJqNldlZURIMlpjR0c3OUdhMEJ4R0dhaTNGSGdrZUc1bF9qMG55aGJDcVplOGk4cjVyWW1Hd3",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2pMUFc1ZG1SdEVmS0JmYmN4NVZRZTAybEpFby0waTZDaFBKRFNYQnNkTUhuQ1drQUJqNldlZURIMlpjR0c3OUdhMEJ4R0dhaTNGSGdrZUc1bF9qMG55aGJDcVplOGk4cjVyWW1Hd3lNZFg1S3FpSEMyVE5VRmtRWHdMTmhJc09YckpjTVo4aUlSMVFnemZPZVBvN3VDS2tk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Is Illinois Tool Works Stock Outperforming the Dow? - Barchart.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjM3RXk3THBSM2M3S1RHbldWX29kQi02VWtuV0NGZi1CaXhSM19SUUJkQzVhNFVXVDlNLTYyX3lHT2gyVnZna0FRUHRobk9QS0FQT2w4UHRCcDFYM3p2U0lxNHRFUk9FMVIwWS1rek",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjM3RXk3THBSM2M3S1RHbldWX29kQi02VWtuV0NGZi1CaXhSM19SUUJkQzVhNFVXVDlNLTYyX3lHT2gyVnZna0FRUHRobk9QS0FQT2w4UHRCcDFYM3p2U0lxNHRFUk9FMVIwWS1reklDSFdmQU5QTEh1OTZBZW5rWUpPUkZ0VHhacU1rZTlvaTJ0Wm11SVFIX3hn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Is Parker-Hannifin's Stock Performance Compared to Other Industrial Stocks? - Barchart.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQcnRUQkt4UU5uU1R6QndUa0lRcHFGT1ZBeEtxaTUxSlk4VzlzdEJRYTliNjMzZ0h1Z1R2VDNCMHptdDFsMVN3U2t6SkJsVDduZTdsdHEzR1lOWW40Tk1kSXVJdGR3c1NmdFMxWnpuRT",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcnRUQkt4UU5uU1R6QndUa0lRcHFGT1ZBeEtxaTUxSlk4VzlzdEJRYTliNjMzZ0h1Z1R2VDNCMHptdDFsMVN3U2t6SkJsVDduZTdsdHEzR1lOWW40Tk1kSXVJdGR3c1NmdFMxWnpuRTNqNkFHQW9JemdlQl9wUHh2T0lxUmtfb3BJWTlabV9lNTBSX2R1cWtFZHhLZFhMUmxDOGE0dzNKYWw5N2tCZ3J1bmF1QTlQNnhTNU9wNVhESQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "positive",
+    "title": "Parker-Hannifin (NYSE:PH) Kicks Off Its Year With Record Sales and a Raised Outlook - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGh2QUlvS1hfbmlwMEhpNmdzMndpMWNSZThVWUQ4RkhNT09MdFkwQWcwdm5TRjdJc04xaGVYWkZXb0lnSlFIeW1yV3g0OVJHcFdjekFKNll3ZV9QbFhZQzVuNDhyOUVUbTJ5QTJZRj",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGh2QUlvS1hfbmlwMEhpNmdzMndpMWNSZThVWUQ4RkhNT09MdFkwQWcwdm5TRjdJc04xaGVYWkZXb0lnSlFIeW1yV3g0OVJHcFdjekFKNll3ZV9QbFhZQzVuNDhyOUVUbTJ5QTJZRjUxS0Y1Vk1renNqVXN6WmRoZXlPb3p0TC1oVTRsTS04enJqVGIyX0xMUUdrVTVvTHdNNFVxcE1VYVUwN29WUklNWjBxbzlsb3FsRmdVNHI1c1ZrTW51?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar shares have been cut in half. Jefferies says buy the dip - CNBC",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPNUptZ1U0SkZRc0FwbHVkZVpiVDNnWU1yQ3dRQVFYV1RkckdRT1lqaERET1JZd1lsSHJPQVhpSTRxRHZBamhfaDdRSmJqX2dXaHpOWi1LbXNJRG13VkRmbHdYMWFWczhjN3JvMkdIek",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNUptZ1U0SkZRc0FwbHVkZVpiVDNnWU1yQ3dRQVFYV1RkckdRT1lqaERET1JZd1lsSHJPQVhpSTRxRHZBamhfaDdRSmJqX2dXaHpOWi1LbXNJRG13VkRmbHdYMWFWczhjN3JvMkdIekRBY2doOEFhSGIxS2hIN1dIbE1Wa0JWbktKQXBMR3JpOW1XNmdPeXdGQ2pKemxPNFgzUFV5Mi1GMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar populations are declining across New England. Scientists say climate change is to blame - Vermont Public",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOWQ5MHdoY0xvQWUybldiQzZ0M1ViNWR1U1djSVZad3Fad1V4bFFFNWJ2ZzFXVjVBdlVRRTE2cjhpX0RpSXVVUFZVSm9NMUt5V19rMnVvbFRKeUV0d2JtTVBMNGJFbjl2UTBjT2NuRU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOWQ5MHdoY0xvQWUybldiQzZ0M1ViNWR1U1djSVZad3Fad1V4bFFFNWJ2ZzFXVjVBdlVRRTE2cjhpX0RpSXVVUFZVSm9NMUt5V19rMnVvbFRKeUV0d2JtTVBMNGJFbjl2UTBjT2NuRUwtQXBLZnl2V0VZdFg1aWs4bEVJUkp4cnB1Um5icGZRSkRSRXQ0S0dPdkIzTmdwRTBXcDdRUjBGdWlyeTRrQVY3UlBTdnhCNlVLLUltamMxV3B6MzFUTUdsZWx1WmRUMXUyT3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Can AI Demand Strengthen Caterpillar's Power & Energy Growth? - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUV4bU91WnpPSlF3ZzJqc2FnM2loVUxaeTFmNDA1b3ZaWkJ4UDR5OVNVMWEtWW11c1FXVVZFSGF5a05iU2VKdE1MUW9qZ29UNW5aV05DRWczdUhTMXplNWFGRUpkZ0gtaFpvU21TMl",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUV4bU91WnpPSlF3ZzJqc2FnM2loVUxaeTFmNDA1b3ZaWkJ4UDR5OVNVMWEtWW11c1FXVVZFSGF5a05iU2VKdE1MUW9qZ29UNW5aV05DRWczdUhTMXplNWFGRUpkZ0gtaFpvU21TMlRPM093clluUlF6VHRFQ3pfOFF5RDNpdENQRlk1UWFmZmg4MkU3UGdzSDk2cktRUTNXQnBzOUoxZGZBelRucjlGWE1MOTM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "airtac-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -163,6 +398,248 @@
       {
         "name": "mitsubishi_electric",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2xJVHlrMnh1Q1UzUUpBdFpldWJRRXg4eVExbDhVUlV5elRFZUt1UWtmckFOS19tcmxmUTFOcC1ncW1PckdPWmlVMDFyb1JDVVBZR2hiTDVWWGhOUVlvam9QWlNyaGhkUEI5VHc1MHUzZ1lIbHBRWWI2T0NYeFZmOGh1QkxNTGtmMEFQZi1hb05WdEc0X1c4c1RFR29ncjJmNlJzaDN3MkVsSzFDMkNMelhFdVBtUFg5bnRoUktrbFFveVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "schneider-2026-12-03-009",
+    "date": "2026-12-03",
+    "companies": [
+      "schneider",
+      "delta"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan's Delta Electronics Surges to NT$1,235 Limit-Up; JPMorgan Sets NT$2,150 Target on Schneider Partnership - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9yUUgtN1Z6YmE0MF8xTWdNbVFaejNJU2RxcTQ3REtrNmN1eFl5V0pIWUotU2lwWFg3LXhtRFVmRzlwS1pPQmt6Mm5OaC13bEpyaC1ZRlF3VkVGRmtjR2I3YVZCYUN5eWhNYU5qdjRncE",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yUUgtN1Z6YmE0MF8xTWdNbVFaejNJU2RxcTQ3REtrNmN1eFl5V0pIWUotU2lwWFg3LXhtRFVmRzlwS1pPQmt6Mm5OaC13bEpyaC1ZRlF3VkVGRmtjR2I3YVZCYUN5eWhNYU5qdjRncEVPZ1lnRkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-03-010",
+    "date": "2026-12-03",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Building Solutions to Launch a New Building-Robot Integration Service in Asian Markets - JCN Newswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRTlnQlNrdkxjSVNCaFRrLWFKQnRtdmhGc3ZPcWVYOUNmcS1TTkxDNXY0c0VlY1ZhVmlBSVVLemNaWkJndzNDbXJqV0FYZm5tdDgxcmFtSkdXODc2M0xhZGhNaVB6eDNEUmhxVDhSRl",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRTlnQlNrdkxjSVNCaFRrLWFKQnRtdmhGc3ZPcWVYOUNmcS1TTkxDNXY0c0VlY1ZhVmlBSVVLemNaWkJndzNDbXJqV0FYZm5tdDgxcmFtSkdXODc2M0xhZGhNaVB6eDNEUmhxVDhSRlBNaVJPNnp4SlBMUW9jYTI0eW5kLTJtZEpjNUx6OEhrVUFGRGFZZTVoMmdoalhLeWpMMTFqU1Z1LXVfNUhTTk5BNjJBN2ZjeG9jUnNNRnZFX3F2R2lienRoVWo3bHd5Q3NWN19LMUduSi1EQTVGSy1wUHBRMXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-03-011",
+    "date": "2026-12-03",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Toast launches new Mitsubishi Electric Australia brand platform - Mi-3.com.au.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDBzX18tZzFMbVVsUHpXejZ1dDhEWktTZXhZWXdUUmpjX3JjMVdOS1cyUFZmMXh2N2p2LWlIZWV3UTV3QlVQSHoyc0Z0MmIxQlI0eUpWRW9YZ1hwMnBwa2tvRlV5dWRUNXpVYjlzaU",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDBzX18tZzFMbVVsUHpXejZ1dDhEWktTZXhZWXdUUmpjX3JjMVdOS1cyUFZmMXh2N2p2LWlIZWV3UTV3QlVQSHoyc0Z0MmIxQlI0eUpWRW9YZ1hwMnBwa2tvRlV5dWRUNXpVYjlzaUtjX1NnSDA4RzBBYmZ2b0c1TDZOdDUxNFN1TVJ6cTNsb3lpVV9pOXB3RzZrbm5MRUU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-12-03-012",
+    "date": "2026-12-03",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Illinois Tool Works Inc. (ITW) Stock forecasts - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJvSjJwNlJGczNkMHdJcFVDQVNTNUM0ZmVWNVkyYnpEd3lGX1BuNWRsN3BBQjhiaWtDTEF5Wkx1Snl5UTBiZ2JpS01sbHFJRzBuU2VEZ0ZXcGxmbjJzV2duYXBodnNQeDBrR3ZFRX",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJvSjJwNlJGczNkMHdJcFVDQVNTNUM0ZmVWNVkyYnpEd3lGX1BuNWRsN3BBQjhiaWtDTEF5Wkx1Snl5UTBiZ2JpS01sbHFJRzBuU2VEZ0ZXcGxmbjJzV2duYXBodnNQeDBrR3ZFRXo2Z2Jhb1lqQ083Rjk4MGoyTzM0ZU1XWjZwNG5hQkpBQzQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-03-013",
+    "date": "2026-12-03",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Corporation (PH) Presents at UBS Global Industrials and Transportation Conference 2026 - Slideshow - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMy1zc2V4b0s1a0ZBLXBobjZkeW9sLWNlR2hnWS1kSnRBeFUyVW5DRGVKUjdwQjZYS2ZDQ24xU1FCUVBEdTNFaVN3VXBXYnUyS3hkdnlkSHRYbWNaMkJza0tSalB5dVN3VW83NDhVMW",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMy1zc2V4b0s1a0ZBLXBobjZkeW9sLWNlR2hnWS1kSnRBeFUyVW5DRGVKUjdwQjZYS2ZDQ24xU1FCUVBEdTNFaVN3VXBXYnUyS3hkdnlkSHRYbWNaMkJza0tSalB5dVN3VW83NDhVMW1kckVFZWlUWmpNWkFzd3pUOUx1UF91UjZ4Zms3R1RCei1KVnd6QkMyaTdYeUhqc1JtRE5wR1FhOW9URWQ5a1Y5MXMwbmgzOHY2OXBXeGY5SDNYTVpBR3NRMkJWeGJTcm54YUNXajc2SzJLcU1nd3F1T3ZQaGI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-014",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Key Industrial Execs See ‘Really Broad-Based’ Growth Heading Into 2027 - IndustryWeek",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaVFyTXU5Y3ZZRi1BZGZVYzZnQjJEam9VM21paU90d1JYMzZTeXBmajdSd0hTdmJQdjJuLV96Y0NRdXd1THk4RTgyR2R6Q3JQaU5BbkVVM3dBOTRJRnNCQzdhdlpRdUQwaU1vdWxXRT",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaVFyTXU5Y3ZZRi1BZGZVYzZnQjJEam9VM21paU90d1JYMzZTeXBmajdSd0hTdmJQdjJuLV96Y0NRdXd1THk4RTgyR2R6Q3JQaU5BbkVVM3dBOTRJRnNCQzdhdlpRdUQwaU1vdWxXRTVIVG0xaWg3RHRUY0Q1VXUxeU5wd215MHNvWDZuUU5CZ1dzSUlDci1rRGJTdnQzOFVQN3JGRUFnODFtWmNLSEFPdFFJMWdYVVFtYmQySGtQLUstNjgyM3BKajB0Mk1DT3B0UTJ5Vm5xS1puRFk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-03-015",
+    "date": "2026-12-03",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "George Soros and 4 Other Big Funds Bought Parker-Hannifin Last Quarter, While 5 Sold. Who’s Right? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5HODY3amtENnJ5Q25IU1JMUEZNVmpIRm1IY3R2Um8zNzFvNFZvU0t5VjJaVjU0cjFZVDY1UDQ0STVXbFN2UFpoQjA4X0VyUEMtOXhtdUZFT0FwTXdLQXNvU2VOTjJucHRnRndSMm",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5HODY3amtENnJ5Q25IU1JMUEZNVmpIRm1IY3R2Um8zNzFvNFZvU0t5VjJaVjU0cjFZVDY1UDQ0STVXbFN2UFpoQjA4X0VyUEMtOXhtdUZFT0FwTXdLQXNvU2VOTjJucHRnRndSMmVZYWc0Wi1jb1YweHJVMGNpTXZtVVItdWJFT0JGOXZqRHhBa1VpZmhZSThHc2pTNFFzcVpJQWpreGJiSy1UaXJVaGxQMjB5RjZJYktjcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-016",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "4 Industrial Dividend Kings That Have Raised Payouts Through Every Recession - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2Z2aVJqeWNDdmpxcTRDTnhsQzd2QVlaV0RWdmdQY25lLXdOU19CaWpvTHZDRTd4TDlISVpBMmJqQ3g3VTJmLWt4NXVyV1hPWV9JdHRjOC1QYzM0NlhBSG9jR1k4U0c1aXJ1ZWZvR3",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2Z2aVJqeWNDdmpxcTRDTnhsQzd2QVlaV0RWdmdQY25lLXdOU19CaWpvTHZDRTd4TDlISVpBMmJqQ3g3VTJmLWt4NXVyV1hPWV9JdHRjOC1QYzM0NlhBSG9jR1k4U0c1aXJ1ZWZvR3dNMExZaDFUUEd3UXAxc0ZITHRvdmV1ZTVhSTJZMVZobEdaRHhnYm1BOTJneWVaYlB1bXhjOEg2ZHhpaXAycWFHZ1Z5eEtZeUh2S2VxVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-03-017",
+    "date": "2026-12-03",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjBZXy01U0pDR3pXaFZ5bnRhbVpBbTRQSkxHY05vZENZLTZHZ05pd2EyRnRJUWlRSUVCWHZMNlh6U2FUbWpGZ3pzTG43dXFRS0hVcDRRT2tDYXZHOG1jTDlIc0Juc09VSlkzTmhmLV",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjBZXy01U0pDR3pXaFZ5bnRhbVpBbTRQSkxHY05vZENZLTZHZ05pd2EyRnRJUWlRSUVCWHZMNlh6U2FUbWpGZ3pzTG43dXFRS0hVcDRRT2tDYXZHOG1jTDlIc0Juc09VSlkzTmhmLVphdEZuWUtGR09IMGthSXpnTE9vclJQYlV3MlpZRi1uMXFfUEV3emxCZHlfZ09qaExLaDdoVGxIeGZHLWM2bG9qUW1jM0c1YkdlRXhNWU9IRnJCa1lTQmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-03-018",
+    "date": "2026-12-03",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "News | Caterpillar buys North Carolina land for proposed $1 billion manufacturing plant - CoStar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3M4bnNTTFMxRjVBY1lhSjFrVXJDc25ja0dNU19uRXl2VXdfalh6aWlqX3BJckhjNDRDRld5SHdzUkgxdnJGMzByMmE3Ymt0SkstUHFaNlR6Z1FjUWFsenhJNU9VU3pyY3RMdWVaWU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3M4bnNTTFMxRjVBY1lhSjFrVXJDc25ja0dNU19uRXl2VXdfalh6aWlqX3BJckhjNDRDRld5SHdzUkgxdnJGMzByMmE3Ymt0SkstUHFaNlR6Z1FjUWFsenhJNU9VU3pyY3RMdWVaWUNhREZkZzRLanZaZExQMUt6MF9uUzh6X01vZzhSSVZRYnFMdjZIWWpteUFJR2thZWc0RGE0T216dFA3eGJnano1d2dxbE4tc1ZLT0VTUA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-03-019",
+    "date": "2026-12-03",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNUDVnNDhLRE1MYkNGMVFsbnpQalRhbVY0dTFPcm14NVc1N2k1bHg2QzYxVWNfektKZ0JGamNVU0lLUkR5UUJsZHhHd2g3OEo5Y013cGVtamN0TXZ4MWw0LUsxdDIyVl9hb29DTERpWH",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUDVnNDhLRE1MYkNGMVFsbnpQalRhbVY0dTFPcm14NVc1N2k1bHg2QzYxVWNfektKZ0JGamNVU0lLUkR5UUJsZHhHd2g3OEo5Y013cGVtamN0TXZ4MWw0LUsxdDIyVl9hb29DTERpWHJHMWJ0UEQtRVdpTkxCYlJNa3FyNkVyczU1SURtWXNqMlJ1amg4NXc0ZHpoY2Rfdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-020",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From AI-ready to ROI-ready: The hidden integration gaps in automation systems",
+    "summary": "<p>Modernizing legacy systems, improving data reliability and creating phased roadmaps aligned with operational goals can build a stronger foundation for both future AI initiatives and sustained busin",
+    "sources": [
+      {
+        "name": "plant_engineering",
+        "url": "https://www.plantengineering.com/from-ai-ready-to-roi-ready-the-hidden-integration-gaps-in-automation-systems/",
         "type": "rss"
       }
     ]
@@ -576,6 +1053,67 @@
       {
         "name": "plant_engineering",
         "url": "https://www.plantengineering.com/making-industrial-transformation-work-in-practice/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "schneider-2026-12-02-021",
+    "date": "2026-12-02",
+    "companies": [
+      "schneider"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "neutral",
+    "title": "HF-rated GFCI breakers: what they are and where to use them",
+    "summary": "<p>More of the biggest loads in a new home now run on power electronics, and ground fault protection is changing to keep pace. A high-frequency-rated GFCI breaker, or HF-rated GFCI breaker, is a Class",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/homes/2026/12/02/hf-rated-gfci-breakers/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-02-022",
+    "date": "2026-12-02",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Corp (MIE1.SG) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaUWZmbFNhNlRJVjczcjM3YzF3TW5wRXNqeDJoaGwtdUpaR2k5eEQ0aHhKOXlPQlpFcDgxdFZWUEc0a1cxbmRtbEJ5N1dHSHRIeVJXZERHdVNqNkFwYmpENktwN1Z2Zw?oc=5\" targe",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaUWZmbFNhNlRJVjczcjM3YzF3TW5wRXNqeDJoaGwtdUpaR2k5eEQ0aHhKOXlPQlpFcDgxdFZWUEc0a1cxbmRtbEJ5N1dHSHRIeVJXZERHdVNqNkFwYmpENktwN1Z2Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-12-02-023",
+    "date": "2026-12-02",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Illinois Tool Works (NYSE:ITW) Stock Forecast & Analyst Predictions - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXR5WDZiUkN6VDBVN3p3UVB3dUNRc0lqc0lvM3BsLXBqc3NCcnF1dk05M2JfVmtXRGx2NFd4TjlSRWZYVzBvYmVLWDRpMkM0dHJaTWcxZXA3WnpudEVHQUxwSGI3NktsdkIzelMxWW",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXR5WDZiUkN6VDBVN3p3UVB3dUNRc0lqc0lvM3BsLXBqc3NCcnF1dk05M2JfVmtXRGx2NFd4TjlSRWZYVzBvYmVLWDRpMkM0dHJaTWcxZXA3WnpudEVHQUxwSGI3NktsdkIzelMxWW5maVN4TVdZQXhVT19sYzllYU94WERhQTRm?oc=5",
         "type": "rss"
       }
     ]
@@ -1017,6 +1555,102 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWxrMHN1VUotYzZrZU5nem1vY0YyaVF1empQMy1rYTVualcySzdzWUlEZE1WM1dkamd4NVh0SkdRNkRxVWU5em9iU3dyN2lDOU5sRndqQkRjX0xremgyTEVhVzMwQ0tOTU5sdl8yWHk2R3VXbi1ZU29HRTZMZ2dNVTE0OEdodS12M3MxM28wUjZPZ3M2ZmxaT0s5M0plUVhiNWZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-023",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "How we can make semiconductor manufacturing more sustainable",
+    "summary": "<p>The semiconductor industry faces a major challenge: how do we keep up with growing chip demand without driving emissions even higher?&#160; Global semiconductor sales rose 25.6% last year and recen",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/energy-management-energy-efficiency/2026/12/01/how-we-can-make-semiconductor-manufacturing-more-sustainable/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-024",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eliminating the world’s most potent greenhouse gas from the grid",
+    "summary": "<p>The energy transition is accelerating: Electrification is spreading across transportation, buildings, and industry; renewables are scaling, with new solutions to ensure generated energy is ready wh",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/energy-management-energy-efficiency/2026/12/01/eliminating-the-worlds-most-potent-greenhouse-gas-from-the-grid/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-025",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How to structure data center cooling contracts for colocation",
+    "summary": "<p>When a colocation provider commits to supporting a tenant’s high-density racks with liquid-cooled servers, teams might discover they have different assumptions about who supplies the coolant distri",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/datacenter/2026/12/01/how-to-structure-data-center-cooling-contracts-for-colocation/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-01-026",
+    "date": "2026-12-01",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Parker Hannifin at UBS conference: growth, margins and M&A By Investing.com - Investing.com UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOUHN5VFptci1vdlpFeVhFakNEUnkyd1l6Wl9hQzYxZTBvaDlUSTh3REhYR2lyRVp4Y1F2eHlhUmRxQVpoVUNVR0pxb25ZZ0JvM203MU1HWG0tVlI1ejFVUE9vZkViWk1saEpuc3JCdm",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUHN5VFptci1vdlpFeVhFakNEUnkyd1l6Wl9hQzYxZTBvaDlUSTh3REhYR2lyRVp4Y1F2eHlhUmRxQVpoVUNVR0pxb25ZZ0JvM203MU1HWG0tVlI1ejFVUE9vZkViWk1saEpuc3JCdmlTdTZDWmQzTTJBS1dYbENtcGZwVU9qNm9ZZkJMakN5RHN0b09COTF5dHFXZU0wanE1SmlzYl93LURHM1Q2MkQzYWxtSHBQS1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-027",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "cnc_technology",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "KoreanBritish General Machinery - [Used] CNC Bending Machine NC B1630 - 다아라",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFZKSjM0UDdVa2xMVGJzMzN3dUtPNGJvX2NrRTJwWHZuR18xbkUxRTNfWndyeGlCeUhKOXNkckQtQXlUcFh0bWc5QjRxaDN2NDJQNzg0b3dxYVVudG11RDdGLV92MFNpRm93RzZrVH",
+    "sources": [
+      {
+        "name": "google_news_machine_tools",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFZKSjM0UDdVa2xMVGJzMzN3dUtPNGJvX2NrRTJwWHZuR18xbkUxRTNfWndyeGlCeUhKOXNkckQtQXlUcFh0bWc5QjRxaDN2NDJQNzg0b3dxYVVudG11RDdGLV92MFNpRm93RzZrVHkxbDBQeU9NblkzMDFpSlA4dld4UzRrb2Q5R3NjRktMekNtRHZmWnQxbC0yRmZBakRqY0hlanhXTmY?oc=5",
         "type": "rss"
       }
     ]
@@ -1582,6 +2216,42 @@
       {
         "name": "parker_hannifin",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnhKQUlDVkNaLXM2M1N5Y01vbmZGblh0U2ZGTFJLdFNZNVI4NDlNWnRsV1NCX1Z1QnBjX0Z2bWtKQXU3czROeU95NkN6Skc5RXlPMVdOVENMbE1CNEo0WG1vZmxQNDk4MWV2UjhIZVBORG85T0NOSF9uMnJibHE3dFcyaHZSUkZPX1lOUTAyeGpKT0t0ZUNjckJsMHJoYmIxLXdmaFlB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-029",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COP31: What changes for business without a political deal",
+    "summary": "<p>COP31 ended without an overall political agreement, leaving businesses with less certainty than they wanted. Turning climate ambition into investments that make companies more resilient and competi",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/energy-management-energy-efficiency/se-advisory-services/2026/11/30/cop31-business/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-030",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Electrification: Where to start for the greatest business value",
+    "summary": "<p>For Industrial operators, electrification is evolving from only an environmental decision to an investment decision about energy cost, capacity and competitiveness. The key question is where to sta",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/energy-management-energy-efficiency/2026/11/30/electrification-where-to-start-for-the-greatest-business-value/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
         "type": "rss"
       }
     ]
