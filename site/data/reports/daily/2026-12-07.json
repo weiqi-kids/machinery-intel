@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:12:35.234663Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "itw-2026-12-07-009",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Illinois Tool Works (NYSE:ITW) Pairs Record Earnings With A Fresh Dividend Raise - Kalkine Media",
+      "companies": [
+        "itw"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZG9IbkxXX0lLV0YycUU0dEJRTG8tTHJvTldLZ2loYlR5TzRwcU5jV3QxbmdNSk91QWZ2TnVTU2xpMm03OExsZlhIR1RENXYyb0V1cTF4b3d2bmkzMFpkMUhCTkw3ajAwY251QWlEQmZud3hJbDhyT05Gb1Q2UXJWZ25jRmxndWNyMGljQ0xPbElwZm9SdFhQWWpkWGY4QTR1WWpuSkZCYkk1VnV3akFHNXdfWlpoTmlCcU11RGtR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "caterpillar-2026-12-07-014",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Caterpillar Shares Decline Over Three Percent During Tuesday Trading : 기업주식정보 : JKN - 재경일보",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPQW5GZXRYcUQ1c2dqVGRsYXJkd25fTlE4dzM3Vm1lNzRfeFBGbGpkbkJYT1BjMTIzTXNyX3dXbXQtSHNUd0ticlgwTHZxNlFpNmt2eUNKdU5NVm5keTFKVGJB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "delta-2026-12-07-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Delta Electronics FY2026 Q3 Earnings Call: AI Data Center Revenue Share Tops 50%, Taiwan's Delta Electronics Posts 31% Q3 Revenue Growth, But Gross Margin Weighed Down by Inventory Provision - finance.biggo.com",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wZXE0Sy1KSTlQaDdkd3paZWI3Skc3ellrXzVsZE5vanBjbXBjU0VuOGVfWlIxOEQ5NnBpTGNlRDB0UkgyZENhanlwRThNYXdpZnlYVUNRcHJ5SzJ6Mml5LTNn?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "delta-2026-12-07-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Delta Electronics December 7, 2026 Earnings Call - finance.biggo.com",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb20ydGVTRWh0eXpydkdHaVMxWnlFTHlmSHlSUjlNOXRMWXp2azg0MXpJVEE1cTNuM0NWYWEtemJVLTFtR1NtRkFuTjRFdGM2MTY2SDFXVTlGY0VsT3R4bXFsVzVCWjRxSF9TVmRTTXMzdTUxRm1maUZScDl3c1dLeQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "mitsubishi_electric-2026-12-07-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Total liabilities of Mitsubishi Electric Corp. Unsponsored ADR – DUS:MIE - TradingView",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRjhoRUZuWTJncTJuZFAwTzJCT0QyQ1RSRHVsVjFVSG4wX1M2aEIwalhpdFJVdU1yN3llMzQ3ZHBVVTZZbjVHRXljcExCNlZCRWNlRkc0WkE3V1BFVXhFaV9lOWM5YUlWNHBVeHp1Zjc2VEVFYWh1ZzlpeS1jUEgtaHIwWDBTN2RCbFR2QVZCRTc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.15,
+      "sentiment_7d_avg": null
+    },
+    "automation_capex": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 11,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "itw",
+        "count": 3
+      },
+      {
+        "id": "caterpillar",
+        "count": 3
+      },
+      {
+        "id": "delta",
+        "count": 2
+      },
+      {
+        "id": "mitsubishi_electric",
+        "count": 2
+      },
+      {
+        "id": "dmg_mori",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 10
+      },
+      {
+        "id": "industry_general",
+        "count": 10
+      },
+      {
+        "id": "automation_capex",
+        "count": 4
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 396,
+    "dup_title": 236,
+    "too_old": 125,
+    "gate1_blocked": 3,
+    "gate2_blocked": 10,
+    "passed": 22,
+    "pass_rate": "13.8%",
+    "gate2_block_rate": "6.2%",
+    "gate2_samples": [
+      "Hiwin Sets Up Grandchild Company in Penang, AI Chip Testing Equipment to Ship in 2027 Targeting Sout",
+      "The People Who Shape Your Career: Connections from SWE and SHPE",
+      "Mitsubishi Electric Corp (MIE1.SG) Seasonal returns chart - Yahoo Finance Australia",
+      "Dmg Mori Co Ltd (0MO.HM) balance sheet - Yahoo Finance UK",
+      "Dmg Mori Co Ltd (0MO.HM) recent insider transactions - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為ITW、CAT、Delta Electronics相關動態：「Illinois Tool Works (NYSE:ITW) Pairs Record Earnings With...」。主要關注主題為財報、產業通用、自動化資本支出，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Illinois Tool Works (NYSE:ITW) Pairs Record Earnings With A Fresh Dividend Ra...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Caterpillar Shares Decline Over Three Percent During Tuesday Trading : 기업주식정보...（財報、產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
