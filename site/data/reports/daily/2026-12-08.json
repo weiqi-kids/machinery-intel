@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:55:30.981273Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hiwin-2026-12-08-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Taiwan's Hiwin Technologies Posts Record NT$2.902 Billion November Revenue, Second Straight Monthly Peak, With Order Visibility Stretching to Mid-2027 - BigGo Finance",
+      "companies": [
+        "hiwin"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lZUowLVBoNHN4M2FNajVLNUxwU2NjNTNYbG1tV2FQeVJlRkhqYW9yRUluaGZKQzVkNTgxNXZLb0VQc3pJYXRRMG8ySmNUekxDWUtBWW9KbHBCVEg4aFdpcDNXT0FRWEt3VkVFUzNSWUdCTlQtbEE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hiwin-2026-12-08-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Taiwan Stocks Slip Below Annual Line as Money Rotates; Robot-Themed Shares Buck the Trend, Hiwin and Hiwin Mikrosystem Post Record November Revenue - BigGo Finance",
+      "companies": [
+        "hiwin"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tZnBmYlhudDhmV0FkR3U5UHZIOHNLamVvY1hyTWdtVDlaTnNnZDdVUENtSzVhaVd0NVJadkp6NkR0XzBMVk9DQkJCdDRrSDkwWDdLbGYyckV0eFd4NlRSUW1rWU1JdU1wOWFKWlY3YzREa0Zvamc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "dmg_mori-2026-12-08-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "DMG Mori (TSE:6141) Stock Looks Fully Priced On Earnings - Yahoo Finance",
+      "companies": [
+        "dmg_mori"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNThQODQ3aWZYV2lNVFBGZzZMbU5hblNFX1Q3MUJSWnE4U1R2M3RHT2NYdXVfT3JCTEQyOU10LW5WS0c0WmFZSWw4bWY4LTNwMkxtY045YU5EeVZJSllMa2tMdWF1dWZEbExhLVllWTlqZGt6TU45NllSZUZld0hBTHljUk5lUWVSN1ZZYUxwWXdwZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "dmg_mori-2026-12-08-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "DMG MORI Announces Treasury-Share Disposition Under Restricted-Stock Plan - TipRanks",
+      "companies": [
+        "dmg_mori"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmJHMGZDU0ZnT1YwVzlqeXFaaHBJWms4OWM5NHFURUZwcXBYRFJ4R0psRlo5SmQwbWNyNVQzVFF6d3dibWQ4QndGR1JuS3c5SXlUQ0FJdTU1WjlpVUJBcFRyOTE3VTNuQUp1RVhvWVI4VDI3aUo2Y0JmZUdqdEk2ZWJFdVpvdkdKVl9HTnJfMGxDZVJlb1dqZU5JeE02ZGVBTE1vZlJNWVVWY2xaMHR0WGw0RmRFVnlkYUdKWTk5Qlc0QkU?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "itw-2026-12-08-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Illinois Tool Works Inc. (0J8W.IL) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "companies": [
+        "itw"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DRUtnLTFRY0VLZ0JRVjhKV0RaQ2FFdE1pekF6RjZjYVRlTVFwWWNHVDlhdFVMLTRERmlhZm0wLVhrb1NHUGx5Z3lTR2FYczdLblNGUG53MVE2Zm9JUlc3cXpvN2xxZw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "automation_capex": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "machine_tool_orders": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "cnc_technology": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 25,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 22,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "caterpillar",
+        "count": 9
+      },
+      {
+        "id": "mitsubishi_electric",
+        "count": 4
+      },
+      {
+        "id": "parker_hannifin",
+        "count": 4
+      },
+      {
+        "id": "hiwin",
+        "count": 2
+      },
+      {
+        "id": "dmg_mori",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 16
+      },
+      {
+        "id": "automation_capex",
+        "count": 15
+      },
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "machine_tool_orders",
+        "count": 1
+      },
+      {
+        "id": "cnc_technology",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 395,
+    "dup_title": 224,
+    "too_old": 130,
+    "gate1_blocked": 1,
+    "gate2_blocked": 6,
+    "passed": 34,
+    "pass_rate": "19.9%",
+    "gate2_block_rate": "3.5%",
+    "gate2_samples": [
+      "Delta Electronics (Thailand) Public Company Limited (NVAW.F) Seasonal returns chart - Yahoo Finance ",
+      "The People Who Shape Your Career: Connections from SWE and SHPE",
+      "Mitsubishi Electric Corp (MIE1.SG) Seasonal returns chart - Yahoo Finance Australia",
+      "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill",
+      "Wolfe Research upgrades Parker Hannifin to Outperform from Peer Perform - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 25 則事件，焦點為CAT、Mitsubishi Electric、Parker相關動態：「Taiwan's Hiwin Technologies Posts Record NT$2.902 Billion...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Taiwan's Hiwin Technologies Posts Record NT$2.902 Billion November Revenue, S...（財報、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Taiwan Stocks Slip Below Annual Line as Money Rotates; Robot-Themed Shares Bu...（財報、產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 395,
+  "dup_title": 224,
+  "no_date": 0,
+  "too_old": 130,
+  "gate1_fail": 1,
+  "gate2_fail": 6,
+  "passed": 34,
+  "gate2_samples": [
+    "Delta Electronics (Thailand) Public Company Limited (NVAW.F) Seasonal returns chart - Yahoo Finance ",
+    "The People Who Shape Your Career: Connections from SWE and SHPE",
+    "Mitsubishi Electric Corp (MIE1.SG) Seasonal returns chart - Yahoo Finance Australia",
+    "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill",
+    "Wolfe Research upgrades Parker Hannifin to Outperform from Peer Perform - TradingView"
+  ]
+}
