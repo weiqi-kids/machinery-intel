@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "total_events": 21,
+  "by_company": {
+    "airtac": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "delta": {
+      "count": 2,
+      "sentiment_avg": -0.5
+    },
+    "mitsubishi_electric": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "dmg_mori": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "okuma": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "parker_hannifin": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "caterpillar": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 14,
+      "sentiment_avg": -0.07
+    },
+    "industry_general": {
+      "count": 16,
+      "sentiment_avg": -0.06
+    },
+    "automation_capex": {
+      "count": 6,
+      "sentiment_avg": -0.08
+    },
+    "cnc_technology": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

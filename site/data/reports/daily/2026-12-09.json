@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:57:56.919938Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "delta-2026-12-09-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Taiwan's Delta Electronics Posts NT$71.959 Billion November Revenue, Second-Highest on Record, Holding Above NT$70 Billion for Second Straight Month - BigGo Finance",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOWdZei1CS08wZEViTnhfSVhWc2pFdUEySGRkNFNfeU1iM3l4ZXRja3Y2SU9zRGJ3TmF3dlJ4a0NIR0FRNzFCeXB2dGJxaWlfNi1hUkdaREJHaElhZVA0X2dUc2tuV2haOURRMHEyMEh4dEpJblE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "airtac-2026-12-09-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "AirTAC's January-November revenue tops NT$40B as orders outpace shipments - digitimes",
+      "companies": [
+        "airtac"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWNIc01rak4zNFNXTEJ4LXIyWlF0b1BXR3BWLWVpX1I0VVE3ZFR3X2gxNW1vVjVNQU0yQW5sVTRBWDRXb3R1NkNwMzVqdTJkN19GWDk1ZGRoNHZhVTlIT0g1djNBS3hRcnFRdW9tMG9hVkRhWG5LYVFPYUpiTXZGWnpZcGswWUs1b2pIRVhoWFYxUWJrdU5EcDR2R2Q?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "delta-2026-12-09-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Delta Electronics November Sales Jump 42% - marketscreener.com",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORUpiRW9VTzZBaHg5NXBQbHE0a0NuS1lkZ3U0WmJQOE0wQ2c4dVhvd2I1X2Z0Y3llMkh3Rm51NnIwZDlIakxqd3lESjRnT3h0S25FZ2x1OE5fNnhlWFBiX3paQjNWSG5xUXB2RXRKZEVKTkVCVDA0OGstb2NwM2hZbTFNWlJSWUdqQktvcDcteXZtbmVQdEZoWQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "mitsubishi_electric-2026-12-09-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric Trane HVAC US Celebrates Elite Diamond Contractors at the Company’s Contractor Community Summit 2026 - Rutland Herald",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUXlDeGhJem40WmtxMWdyS0M5bXcyUXE3UjA0d1c0eC1qZElXdXh3b0wycWpPcUJvNUFoblBZZWs1R0dnR1ZPM096dlNhNDMxNEYyNHZYcmg4Y2lsVUVCcnZaR0poVnAtY3F1dDhPWENSZDJBSDY1emxVNThHVDRmQ2FYOXNLUzJ5cGp5U2c0Ylh5Vmt2OXJzRmlIaEhvX2Q1TE9UV01qV05iWmtxSHhObFIwMmVCOFFIbGF2c3cweW5DVFRJVDEyT2lvNEVFcDFzeUJ4dEJUQjNpWGNLSFBNY2tkNGJuRTJ6RnVyckltNG9Gb1UyWnluTmdJUGI5T2NkdW1aV05oTi1KSGhXMmJtanYwVG1icXNMRlJrSXpCckxFSG9uM2RiSTRB?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "mitsubishi_electric-2026-12-09-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric to Boost Defense Radar Output with New Amagasaki Building, ¥22 Billion Investment Across 3 Sites - finance.biggo.com",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sWVpjcDExWkZEc0tXUkVhaWVZcWpEWEsxaFVkS2F1MHJyM3JoQ1RPQ0QzR2pNaU1FZ0ZWWlFPRWFuNXZTVlp4RjFWUFNEVWdBSWI0Q1VkdUllR0xxOFNoa3Yzd3otOUpCMUl4dFNTYUpTNjdoaXc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "automation_capex": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "cnc_technology": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 21,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 19,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "mitsubishi_electric",
+        "count": 5
+      },
+      {
+        "id": "caterpillar",
+        "count": 5
+      },
+      {
+        "id": "delta",
+        "count": 2
+      },
+      {
+        "id": "parker_hannifin",
+        "count": 2
+      },
+      {
+        "id": "airtac",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 16
+      },
+      {
+        "id": "earnings",
+        "count": 14
+      },
+      {
+        "id": "automation_capex",
+        "count": 6
+      },
+      {
+        "id": "cnc_technology",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 397,
+    "dup_title": 229,
+    "too_old": 131,
+    "gate1_blocked": 1,
+    "gate2_blocked": 7,
+    "passed": 29,
+    "pass_rate": "17.3%",
+    "gate2_block_rate": "4.2%",
+    "gate2_samples": [
+      "Delta Electronics (Thailand) Public Company Limited (NVAW.F) Seasonal returns chart - Yahoo Finance ",
+      "ABB and ANDRITZ collaborate on quality control and vision systems for the pulp, paper and nonwovens ",
+      "The People Who Shape Your Career: Connections from SWE and SHPE",
+      "Mitsubishi Electric Corp (MIE1.SG) Seasonal returns chart - Yahoo Finance Australia",
+      "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 21 則事件，焦點為Mitsubishi Electric、CAT、Delta Electronics相關動態：「Taiwan's Delta Electronics Posts NT$71.959 Billion Novemb...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Taiwan's Delta Electronics Posts NT$71.959 Billion November Revenue, Second-H...（財報、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "AirTAC's January-November revenue tops NT$40B as orders outpace shipments - d...（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

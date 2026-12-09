@@ -1,0 +1,16 @@
+{
+  "total_raw": 397,
+  "dup_title": 229,
+  "no_date": 0,
+  "too_old": 131,
+  "gate1_fail": 1,
+  "gate2_fail": 7,
+  "passed": 29,
+  "gate2_samples": [
+    "Delta Electronics (Thailand) Public Company Limited (NVAW.F) Seasonal returns chart - Yahoo Finance ",
+    "ABB and ANDRITZ collaborate on quality control and vision systems for the pulp, paper and nonwovens ",
+    "The People Who Shape Your Career: Connections from SWE and SHPE",
+    "Mitsubishi Electric Corp (MIE1.SG) Seasonal returns chart - Yahoo Finance Australia",
+    "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill"
+  ]
+}
