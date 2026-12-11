@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:54:06.519224Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 398,
+    "dup_title": 228,
+    "too_old": 132,
+    "gate1_blocked": 1,
+    "gate2_blocked": 7,
+    "passed": 30,
+    "pass_rate": "17.6%",
+    "gate2_block_rate": "4.1%",
+    "gate2_samples": [
+      "ABB and ANDRITZ collaborate on quality control and vision systems for the pulp, paper and nonwovens ",
+      "The People Who Shape Your Career: Connections from SWE and SHPE",
+      "Mitsubishi Electric US Expands Commitment to United States-Japan Collaboration with Washington, D.C.",
+      "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill",
+      "Wolfe Research upgrades Parker Hannifin to Outperform from Peer Perform - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-11 無工具機產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

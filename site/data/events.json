@@ -1,5 +1,561 @@
 [
   {
+    "id": "delta-2026-12-10-001",
+    "date": "2026-12-10",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics November revenue hits second-highest ever; liquid cooling tops 2025 full-year - digitimes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlByeElYaW9ldllXV2FXTXNuSUp5Skw0ay1icW9TYS1zR0hISjF4emxkVkpTVmZhS0hFbkZSZWZVVFJGdmhFNi1kZjlTWlQ1V3dVQ0s1V3lHLXdIbEN1R3pmRjZsVXdrbUVaUGtDYm",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlByeElYaW9ldllXV2FXTXNuSUp5Skw0ay1icW9TYS1zR0hISjF4emxkVkpTVmZhS0hFbkZSZWZVVFJGdmhFNi1kZjlTWlQ1V3dVQ0s1V3lHLXdIbEN1R3pmRjZsVXdrbUVaUGtDYmFJX2hyaUdxdE1mN2V1NjkxV1NtSFRXdlhnR1VpVzJseXJWYmFTRE5wVzdEdl8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "delta-2026-12-10-002",
+    "date": "2026-12-10",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Winning Secrets: Delta Electronics Thailand puts people at the heart of HR innovation - Human Resources Online",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlpVS3NUcDJVQ25zdEY2RWhGeW1oc1pTTFhSYklXak1OZUVpV0Y5bkMxVjRkS1BkaEh2VWs2UzJ2SnBfWEZWZ1dyLVVPX1FrZW4xNjVTd1Vjd040VjNzQUlHbWRoRXBISndEZm0yNm",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlpVS3NUcDJVQ25zdEY2RWhGeW1oc1pTTFhSYklXak1OZUVpV0Y5bkMxVjRkS1BkaEh2VWs2UzJ2SnBfWEZWZ1dyLVVPX1FrZW4xNjVTd1Vjd040VjNzQUlHbWRoRXBISndEZm0yNmFSeFJyRnVadWxLbXJ4WTJzbVJRMlVKZ29qSXJYeDFGcHZ0cVdDU29rbEVaUVJoUzd6VV9NTnF0MUZPTHJoem9ra1ZGMF84amFzdVFiYzln?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "abb-2026-12-10-003",
+    "date": "2026-12-10",
+    "companies": [
+      "abb"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Uzbekistan strikes major tech deal with Swiss giant ABB - Qazinform",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHNCYTJESURMVTA2RGZObUM2b3JSRXRjOUhpU3lIY1o1Z3dORzhwZWhNNXhEeXk3azYxUmlCT2hPM3JNUzhUYmFWdjFlcG9EaUJLWFF2VkNMakpwXzRHS1lLajRsQ2NLZFZzSDN0LW",
+    "sources": [
+      {
+        "name": "abb",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHNCYTJESURMVTA2RGZObUM2b3JSRXRjOUhpU3lIY1o1Z3dORzhwZWhNNXhEeXk3azYxUmlCT2hPM3JNUzhUYmFWdjFlcG9EaUJLWFF2VkNMakpwXzRHS1lLajRsQ2NLZFZzSDN0LWZRYXNqWl95VkU5TUkzTHBjaVpwblVRS195bXRyWGlHMHR0NFHSAZMBQVVfeXFMUFhzQmEyRElETFUwNkRmTm1DNm9yUkV0YzlIaVN5SGNaNWd3Tkc4cGVoTTV4RHl5N2s2MVJpQk9oTzNyTVM4VGJhVnYxZXBvRGlCS1hRdlZDTGpKcF80R0tZS2o0bENjS2RWc0gzdC1mUWFzalpfeVZFOU1JM0xwY2lacG5VUUtfeW10clhpRzB0dDRR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-10-004",
+    "date": "2026-12-10",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Trane HVAC US Brings Established e-Chiller Technology to the U.S. Market - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlYtclljcDVSUE5CZWJsV04xZzk4SnVuMEJ3ZEZ6NDlqWFh0R0lIV201cWotZzUzOTBmQWhnV1phVW9pU25rNnM2UG1iZmR2WmM1U0RFYXNKQnN0ZHNOa3VDRTU2LTkzUlJBSXZYLW",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlYtclljcDVSUE5CZWJsV04xZzk4SnVuMEJ3ZEZ6NDlqWFh0R0lIV201cWotZzUzOTBmQWhnV1phVW9pU25rNnM2UG1iZmR2WmM1U0RFYXNKQnN0ZHNOa3VDRTU2LTkzUlJBSXZYLW13NmZyMkFCQ245NldHTlBNTVg2ckFvLXgyNzFYSGNleTZrY2VMQVhJUzVn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-10-005",
+    "date": "2026-12-10",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Corp.develops water ‘antenna’ - Honolulu Star-Advertiser",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNRG82NHRXU3l0WEtoZ0xlV2JiYlE2Y2lRZl9pSFhhdXdnZVdWWTNYc2YybUt1bnlraVU4dGMwYm5CMGYtb0hWWkh0MkRwcHp1MTB4ZDh3YzZTRzE4Y1paLWRxclh0WnpJUFNPWnR1QW",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRG82NHRXU3l0WEtoZ0xlV2JiYlE2Y2lRZl9pSFhhdXdnZVdWWTNYc2YybUt1bnlraVU4dGMwYm5CMGYtb0hWWkh0MkRwcHp1MTB4ZDh3YzZTRzE4Y1paLWRxclh0WnpJUFNPWnR1QWNER0tRaFJLNDRFX0ZyeTJUOUhvQmNMM0dlTnpnaHZaaU5DdTkyWDlzSFJUTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-10-006",
+    "date": "2026-12-10",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric US Opens Washington, D.C. Office to Strengthen U.S.–Japan Collaboration - citybiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOV1RNaUZHVmpscUVqRlJGUWIzWVhWUi03QXpZVHpIN2Y1RG13R0JFUlVjR3E2RVFaVzg0dFhPUFNzR3Z5dVBiSzdMS1cwT1Z0bjhYbkd1cTZnMDN1UXN0SWhvS2lrd1BnUE9ET0FjZ3",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV1RNaUZHVmpscUVqRlJGUWIzWVhWUi03QXpZVHpIN2Y1RG13R0JFUlVjR3E2RVFaVzg0dFhPUFNzR3Z5dVBiSzdMS1cwT1Z0bjhYbkd1cTZnMDN1UXN0SWhvS2lrd1BnUE9ET0FjZ3RrczRlTmNBamhSYjlPSjhsdGJvNzhpU2VMMFpOOE5QMGNOcEVPemE3a0ktei05eld3Y2ZfRlBpZTF5dEJvelpQd3g3UkgxdXNveUVLUWRfS2Q5eFpxeFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-10-007",
+    "date": "2026-12-10",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "PLD Space signs Mitsubishi Electric as first commercial launch customer for MIURA 5 - VoxelMatters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXhCbExpYm5uZXJKTzg2TVdpaXZsR3JrZ2JEblFwajVoeUdodVVScWlKd3JZY2FJRzJzQkxscWdFRXl2RDQ1b2t6Z3p5b0YxSkQzb3Jtb2pqM1gxS3BCb3E0NXY5XzBtaHJDWUN4OH",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXhCbExpYm5uZXJKTzg2TVdpaXZsR3JrZ2JEblFwajVoeUdodVVScWlKd3JZY2FJRzJzQkxscWdFRXl2RDQ1b2t6Z3p5b0YxSkQzb3Jtb2pqM1gxS3BCb3E0NXY5XzBtaHJDWUN4OHVMQTFiYUZoQVJWRXlSRVpJWWVpSzdaTjhhSXpQaV9PUzR6QmVjaVJvOE55Y0xuUVg5MndwSTZvaGt2cnJHU3Q4TlAzQdIBuAFBVV95cUxPeERmS3pUQnpYaGp3Wm9DMmo2aFBELUE4cHVvaGRlT3VPZEI1X2RFckljUEZSSVlWSFFWc1RpWXhGUDBPazNRMW5waVVIeHFRZldMOG8zZkRQV0pnSkExLW9Ed3pzRVI1cU14UjJsbHNJcFEtWTByOWlsUEFFNkJCZE9nZTVCMHQxZVhLcEg0S0FtQW9IeGp6cmZmZlRNUHFlTkpwWHdleUxfN1hVSk9Vc3FNc1B5aGwx?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-10-008",
+    "date": "2026-12-10",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Trane HVAC US Brings Established e-Chiller Technology to the U.S. Market - The Joplin Globe",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxNUW1jNkktNVJENGpTWXM4ZUp0Tnk3RnBHR2QzTUJSTFlQdUhHMzBSN3hrYlFlSFNOMzZFemVHNzN6TVh2NXk3T1A5RnF1NlJrQzc4S3ZuMEk0TFl2TkNwejA0cXF2S2pYeTBPNmdKUV",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNUW1jNkktNVJENGpTWXM4ZUp0Tnk3RnBHR2QzTUJSTFlQdUhHMzBSN3hrYlFlSFNOMzZFemVHNzN6TVh2NXk3T1A5RnF1NlJrQzc4S3ZuMEk0TFl2TkNwejA0cXF2S2pYeTBPNmdKUVM3TVpxeEs3Y1BobEtrc1o5T2t0aW1HQThZb0tqSGt0dG95VHc3cHR2SHowSWtNS2dPNHNJN1E0QUx1Z2NHMld0MHlMMTdFT005VHkzd01iRndfbVBKRjRmZ280VG5CRHFzNktWYzEyUV81Vk91M0w4VDVRNDR0RERWYVA4ZVpRdnQ3NjJ2TW1qYV9HZHZEcjdIbEY2WGZzdWRkaU9WS2NFNVZlWThuYzl1X3N4dWxURQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-12-10-009",
+    "date": "2026-12-10",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Illinois Tool Works Inc. (ITW) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1pNSGk0Q3NWb2lfNF9mTVUxR3lRZDVIdzJ3dVJPelp6QURFa2VFalozSFZUODdPWnoxT1J4ZnJrd3RQOS1CU2phMm5kTWxsZVVYS1Z1X29rNmJvcTRmcmtJd2FDR0hieWloczNzTT",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1pNSGk0Q3NWb2lfNF9mTVUxR3lRZDVIdzJ3dVJPelp6QURFa2VFalozSFZUODdPWnoxT1J4ZnJrd3RQOS1CU2phMm5kTWxsZVVYS1Z1X29rNmJvcTRmcmtJd2FDR0hieWloczNzTTdNd1lubFdULU9VaHB2Zk5KdmYyc1JoODhYTnBvQVl6bV8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-10-010",
+    "date": "2026-12-10",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin stock drops more than 3% after breach of short-term support levels - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlllMkRWR0Z3WlJVemFNUy1GMm0ydlMwSDhkOHJmOUU1YlA4djhCOUc5Z1BXVFJFTmF5bk5sM0VrYno5a2tYT04wY2Znb1UwODVqaXRVbWVWWnRWREsxOEpBbHdKUGtRbUNYYXBGWD",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlllMkRWR0Z3WlJVemFNUy1GMm0ydlMwSDhkOHJmOUU1YlA4djhCOUc5Z1BXVFJFTmF5bk5sM0VrYno5a2tYT04wY2Znb1UwODVqaXRVbWVWWnRWREsxOEpBbHdKUGtRbUNYYXBGWDI4cDNNc2ZiNTJYbGk4V1FUUEJYcnZuUXdScDlOWkpieFE5U3lWdFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-011",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar (CAT) Pulled back Amid AI Infrastructure Pacing Scrutiny - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQWXZnajRvWVgxdmhELUF3WDdBdFZxRHdOUTBaZ3ZkcDdxdWdDM1N2SFBod0g1VTFtYXVqNkF2cnNpdURCajczMkhDVlpieVZfc1dZeGhFNm44WEcxY01mdmJydXhUNGVwNXFEd3F6eD",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXZnajRvWVgxdmhELUF3WDdBdFZxRHdOUTBaZ3ZkcDdxdWdDM1N2SFBod0g1VTFtYXVqNkF2cnNpdURCajczMkhDVlpieVZfc1dZeGhFNm44WEcxY01mdmJydXhUNGVwNXFEd3F6eDNmZ19pX3BHVTZRYXdZZFZROFpQMjlWVXNVSWxRa3EtVEdrSHVrWG9wbWxjZGtzQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears - Bloomberg",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUl",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUlFKR1QySWxfNkxldm9OeHhTMF9wTWlGRWpyanFsc0d3by1zSkgyR0xSeGIzb2s1alI0NFV5alJhcFh0amszcndTZkZn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-013",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar falls as data center construction halt raises AI spending concerns (CAT:NYSE) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTNxTVBscTAtRjVsR2xXTzVPWElVYVY3Zzhfc2M3c25JbjMzZE5HQzQ1VUdnRkNobWU3ZlVtM2ZwZnl4d08tSFhEb1I1VDc3Vmk3clJyWXBHZ0llaVZzOEllYzVudTJwelZmdGREZH",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTNxTVBscTAtRjVsR2xXTzVPWElVYVY3Zzhfc2M3c25JbjMzZE5HQzQ1VUdnRkNobWU3ZlVtM2ZwZnl4d08tSFhEb1I1VDc3Vmk3clJyWXBHZ0llaVZzOEllYzVudTJwelZmdGREZHJqTzdGN0RZSkZPQzc3WVU0TTd5SFBBMDAxN3BURW9fS0MtUGJWVWRGQzEyOGpFMUxmeWZPa24zZEFjbWZWS2RNZ2g2aHF0VlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-014",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar shares slide nearly 6% as Nscale data center pause raises AI spending concerns - Proactive financial news",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOC1HYUZudjUtM014NVQtdV9TYUJrSlZfSFBlcmxld3hpMTBFNzUxOVZuVFRpNk56ZnFZR2pxWmdYaG9GdERtTkF2OUFIZ25wdDhnMUlITVVyOW96akJJbk1NUk1oWTVHS2h1ZngtOE",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOC1HYUZudjUtM014NVQtdV9TYUJrSlZfSFBlcmxld3hpMTBFNzUxOVZuVFRpNk56ZnFZR2pxWmdYaG9GdERtTkF2OUFIZ25wdDhnMUlITVVyOW96akJJbk1NUk1oWTVHS2h1ZngtOEZZbW50T215UlZhamp6dkp0NTVfbkwyNElLcU85U0c3RGc2VUhnRDZfTkdCV1JiX29tbnRPRm5uQm1CbXU1S2w2dUQycnAyb054RzdFWmVoancwbDJNYjVXbk55ZUNzbWMwNXRNUWFScGpuNGFwTDk2WnhOX1pINUlpMlBTMkYzWU00Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-015",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb21DOS0teWZXYlBjakktMG5EcHVtV0ZNQVdLcnhCR3B0dEZpY2swR1h2SHlqUVprVjd6cVpXS1JNcGZMZzNwZEx2VnpLdzl3TmZPdHBDTkd6ZDRyT29rUmdBSEFzSzZHS2JZNlhKSz",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb21DOS0teWZXYlBjakktMG5EcHVtV0ZNQVdLcnhCR3B0dEZpY2swR1h2SHlqUVprVjd6cVpXS1JNcGZMZzNwZEx2VnpLdzl3TmZPdHBDTkd6ZDRyT29rUmdBSEFzSzZHS2JZNlhKSzBiZ0c0VWhLSkx4c0Rtb3pZZHR2bEFHSmk1emFBRHRpY1ZLSC1VOGs0Snd2YVhOUG1GVG13UDl5UThON2VLMlJKOVQ1VFhiMjg0NE40VEluenlHbko0dmVrNnJKcFg0d3JMbmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-016",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Stock Tumbles as Cracks Begin to Appear in the AI Spending Boom - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjN6Wi1OMXhKTWtORV9WYXVTWkRNc1pZQWg0VW1ERmIzaEFYQmotQS1CeFI5QllOV1RvdGp2Yy1xY1lnTzdNR21lVUtkU2FlN2NxLXBua2tZeHZHaXRhalBNWGZwZzN0dWU5ZTNySl",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjN6Wi1OMXhKTWtORV9WYXVTWkRNc1pZQWg0VW1ERmIzaEFYQmotQS1CeFI5QllOV1RvdGp2Yy1xY1lnTzdNR21lVUtkU2FlN2NxLXBua2tZeHZHaXRhalBNWGZwZzN0dWU5ZTNySlp2TWhRUENUdUREckJZWnpFTnNHZ1dwTGRFdzZERWxWcjFEZnUtaDVocElLM3JmMzNWNzdxcTlOdmg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-017",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal: “A Managed Ramp-Down” - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNQndZWjZfWURkaGdaUl82bUl4b004WEplWDhwa0NFZ2NoUGs3VnNjWEZEQTJGNzlQWjQ1RWk4TkVtRC1YSzZldnllOE15TUdSdXExajhsY2VyR0phQzNNZlRyNHRKQWFuaUhZX0tzM2",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQndZWjZfWURkaGdaUl82bUl4b004WEplWDhwa0NFZ2NoUGs3VnNjWEZEQTJGNzlQWjQ1RWk4TkVtRC1YSzZldnllOE15TUdSdXExajhsY2VyR0phQzNNZlRyNHRKQWFuaUhZX0tzM2V3dEhXbHNCajFNNlRlQnE4c3U0Y19hSldseVVTS0FqS3o0aGRrWVBLZmR3M3FKclRSLVVkaG1pRWp3VV90bWFzQ1lwT2JZSERjVHlyYkN6N29vWkFGNkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-018",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "negative",
+    "title": "Dartmouth study links caterpillar decline to rainfall rise from warming climate - Valley News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2czM3pHaEJpNmVpaFNVSFhWVHVFam11aFdheFNJY2ZiZnRjTS0wOU1oMEM4M0Z1d2JLUVgtSk5YVVJoR3lIMEJvbnlSYjgyYVhLX1U1WXpZMzMwNHFVWFBMZnU4YVNmYVBDeHIyT3",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2czM3pHaEJpNmVpaFNVSFhWVHVFam11aFdheFNJY2ZiZnRjTS0wOU1oMEM4M0Z1d2JLUVgtSk5YVVJoR3lIMEJvbnlSYjgyYVhLX1U1WXpZMzMwNHFVWFBMZnU4YVNmYVBDeHIyT3lwM3JtZTNpLXdrLWtVcDJBMk5BZUxDNW8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-019",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar stock slides after data center developer halted construction on financing woes - Quartz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5OczI5cjNXSU52Sk9DZDlmelRiVjdYazhaSVIweUk3NVhyX3o0TkNhTndtSl9hakVhOHBhME5lZC12UXlsekRBdWNZNkVLY3o2SFhnUGNzRXNJa1owZG82WV90YXJ3MllrY2FPVWE4aG",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OczI5cjNXSU52Sk9DZDlmelRiVjdYazhaSVIweUk3NVhyX3o0TkNhTndtSl9hakVhOHBhME5lZC12UXlsekRBdWNZNkVLY3o2SFhnUGNzRXNJa1owZG82WV90YXJ3MllrY2FPVWE4aG1pWHJVcHBHNFpUa2NocnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-020",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Stock Falls As Nscale Pauses Construction at AI Data Center Project - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzFtclZRODllV1ladzFpR2MzcVMwZy1LY1FZNU10TGViMC03TFVxclEzQk5vemtxM081aXFLSFhiQ19wV0d3dmtRdkZobFc5Yi1FZ3dRWHM4S3d2Q2tWOHhiQ3NKU0dUaW5lN0N6T0",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzFtclZRODllV1ladzFpR2MzcVMwZy1LY1FZNU10TGViMC03TFVxclEzQk5vemtxM081aXFLSFhiQ19wV0d3dmtRdkZobFc5Yi1FZ3dRWHM4S3d2Q2tWOHhiQ3NKU0dUaW5lN0N6T0kzeVc5bW1KbzhJS0ZLcGkweXhld2w1LTNlNzFNQi1MR2dUOENlZklGRGhibEpUYTJna2p5MXRobVJFZy1qcWRuWk1QMDVuMUh3Q0Z2NzhvT3ZfN2ZLV1NFaWdaSmhYTHpiUENtczgwUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-021",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6% - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMi1MMmlLdEl4ZkJEeDRRMWJLeTJnTm1NaDZHMk4tSExUNFVGc09OUGhBdzlDRFR4MExWOTNxcmNaeFR4b1dHYkowTTlNdXhMakd5bkozbnFVSEVyNWZzNmhhalBvWmVtemxJYzEyZj",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMi1MMmlLdEl4ZkJEeDRRMWJLeTJnTm1NaDZHMk4tSExUNFVGc09OUGhBdzlDRFR4MExWOTNxcmNaeFR4b1dHYkowTTlNdXhMakd5bkozbnFVSEVyNWZzNmhhalBvWmVtemxJYzEyZjdmSFpFMGU1Z25TR0RobENYYnp4TUNSTGRhQWlPeHVjWEg4dWE1MjRKS19pZFIyMVQwWUNpeFN0bS1MbXFDVUZaSGxUcENvUFNYbzRjV3hzMUlQLWVrWVY5bUlNXzdCRkxDWWg3S1BMZk5QWFk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-022",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Dow Jones Decliners in Today's Session: Caterpillar Leads - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzN1d1dUQ19hSkJBY1ZJU3Fna1Y5VEwwaFFZejV5bm5zV2JpbVNDOHdFX29naDJJbnRKRWFndE82LUNTR0hkT3lUREFMaVFWWnNQbDhhejlDX2g4a09fTnhRdmVYTG5NWWJiTUVINi",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzN1d1dUQ19hSkJBY1ZJU3Fna1Y5VEwwaFFZejV5bm5zV2JpbVNDOHdFX29naDJJbnRKRWFndE82LUNTR0hkT3lUREFMaVFWWnNQbDhhejlDX2g4a09fTnhRdmVYTG5NWWJiTUVINi0zR2tRaTdqbE9vNnpyUWFDMjVzVFFMNTJDNXJiamppUnVVamQyaXRuYW5va2x4Skx1eGg2aVpsVnFHUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-023",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar, NVIDIA Corp. Share Losses Contribute To Dow's 1,332-Point Fall - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVQ2T3VwVXBpOC0weHBHdGU1Z0hiRE53SllQcmhhMkNhVThWaHRFZkJzU0pkTFJLY3ZTQy1taS0zUU0zUmwtWlRrREJTc0djSmFGS2NVN2dZWUxXdkFjQUhWeGYzTTlhZ25leG4xST",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVQ2T3VwVXBpOC0weHBHdGU1Z0hiRE53SllQcmhhMkNhVThWaHRFZkJzU0pkTFJLY3ZTQy1taS0zUU0zUmwtWlRrREJTc0djSmFGS2NVN2dZWUxXdkFjQUhWeGYzTTlhZ25leG4xSThxVzBkNHBrTUtnSFVwWTRzM0MxSmdCYWJiUm1BNmVyc2ttejJNY002X3ZCa1RTTmhSWVZvZFBMMVk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-024",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar stock falls 7% as Nscale financing delays cloud AI data centre outlook - Invezz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2g4ZVRvMXNGdHJMV1lrWTdnbzAyaHhMa1k0Tmk3dkJRNjFqeF9wUV84U1FRakRPTEI5c1Z1Ni1LVlE2MlppU1hKLW41TVY0X0NzZTlmNUNDcGtIVnNTYzNYSXVwVkZDaklTV1U2Tj",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2g4ZVRvMXNGdHJMV1lrWTdnbzAyaHhMa1k0Tmk3dkJRNjFqeF9wUV84U1FRakRPTEI5c1Z1Ni1LVlE2MlppU1hKLW41TVY0X0NzZTlmNUNDcGtIVnNTYzNYSXVwVkZDaklTV1U2TjZNNEdWelpwRGhrdW1tZWtzeFlyLTduU09wZlZzbV9sU0dSajlpdHdEN0RjOV9HemZ0Ni0tUWhlUzZSMUtOandKSjU3X3EycGR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-025",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Caterpillar shares drop as data center halt raises AI spending concerns - Crypto Briefing",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUNacDF3Ql9CWDlrMW5JWGVnUWZ6TEdIRmVnLUozbUZsVTZyQXI1bFRpcTZ5aFFSN25VOXJDTnJaMF9RSE9MdldrbXVETjZabWZWMXQ3ZzY5WUtPZmJFUUNoSTVjQjNKeHhQTDFjX3",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUNacDF3Ql9CWDlrMW5JWGVnUWZ6TEdIRmVnLUozbUZsVTZyQXI1bFRpcTZ5aFFSN25VOXJDTnJaMF9RSE9MdldrbXVETjZabWZWMXQ3ZzY5WUtPZmJFUUNoSTVjQjNKeHhQTDFjX3MwZzZ4RkFuemlWd3hyQzVWbFRoT2RFV0tXNWpOclRNQVRtWW11cDR3SHYyYWtUUENk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-10-026",
+    "date": "2026-12-10",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar stock falls after Nscale halts a West Virginia AI data center - Startup Fortune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEZwV1FkUTFvTFY3ZHZvNHp4djZQdFV6dUZSMmZVQmlEdVQzZ2dCdDlUcmcxLWg3RkZiOVJ5Q0pHUGZXU1pSN1FDVlJnQVdGRmViMWJVd1lsRERGWjZkQl9EMFBZRVNjTk15UlVYaW",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEZwV1FkUTFvTFY3ZHZvNHp4djZQdFV6dUZSMmZVQmlEdVQzZ2dCdDlUcmcxLWg3RkZiOVJ5Q0pHUGZXU1pSN1FDVlJnQVdGRmViMWJVd1lsRERGWjZkQl9EMFBZRVNjTk15UlVYaW03Q0Y5bS1KX3NjVlhlWEk1LTJkRXdxc1dWV0c1cUxHUzdSMU5XQzVZcExsTmd2bTA0SjBN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-027",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Maximize automation ROI with ownership: 3 ways to succeed",
+    "summary": "<p>The greatest automation return on investment (ROI) isn’t created at startup but built throughout the system life cycle. Learn how relationships, engineering standards and owner involvement create t",
+    "sources": [
+      {
+        "name": "plant_engineering",
+        "url": "https://www.plantengineering.com/maximize-automation-roi-with-ownership-3-ways-to-succeed/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "airtac-2026-12-09-001",
     "date": "2026-12-09",
     "companies": [
@@ -423,6 +979,26 @@
       {
         "name": "plant_engineering",
         "url": "https://www.plantengineering.com/where-is-the-center-of-the-industrial-automation-universe/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-12-09-022",
+    "date": "2026-12-09",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Illinois Tool Works Inc. (0J8W.IL) Seasonal returns chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vRHlwQ19pVE4yT0liX1FwUW9jMDM5QmhONUJudzJpbXVuTGp2a2tWdHVaSXpBZjI2ek5haVRYSTUzVjVLOFVhRG40U2REbkszWmtfTEZseW56VnJ3aFExbGJ4NUM0QQ?oc=5\" targe",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vRHlwQ19pVE4yT0liX1FwUW9jMDM5QmhONUJudzJpbXVuTGp2a2tWdHVaSXpBZjI2ek5haVRYSTUzVjVLOFVhRG40U2REbkszWmtfTEZseW56VnJ3aFExbGJ4NUM0QQ?oc=5",
         "type": "rss"
       }
     ]
@@ -1952,6 +2528,47 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1l6QWRhVG1xU1NWV21iZHRLb0IzQ0gtZVE5RUp4X2JjSHVRbHc1emlpLURUWUtBY0g5LWtNX0tTYkJJcHk5RHNYRGJwQmxVZjQtR2pJVmttSGszVnAtS3p0YlpaWkdOa0NNekNjQkJCS0NGNF9QSXdWTkxfakxaM2ZzQ3FwYU1hdjNKQ2ZYbWZuRlNLSnJXcy1HQ2NSZE5SVmtN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-12-05-012",
+    "date": "2026-12-05",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Is Illinois Tool Works Stock Outperforming the Dow? - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKb0U1RFNVbmN4V0FQaE5nUzg1QnFxd09MZnMtdkdQUDNzanA3Ny0wSmstLWhYelY4Z2s2cWc3cmdEVGd2RmJrdWtYQlBkcF94TlFqTVhBU2s?oc=5\" target=\"_blank\">Is Illin",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKb0U1RFNVbmN4V0FQaE5nUzg1QnFxd09MZnMtdkdQUDNzanA3Ny0wSmstLWhYelY4Z2s2cWc3cmdEVGd2RmJrdWtYQlBkcF94TlFqTVhBU2s?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-05-013",
+    "date": "2026-12-05",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Parker-Hannifin Sees Industrial Recovery Fueling 9% Organic Sales Growth in Fiscal 2027 - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0JVaGJCM0Jaem9kcElVSGNHTDY2MW9HSDdhR21oVkNYdExjVVh6LVItTDRvMm96bGVHMmxOWlRGbThsME1iX1M2NkxJdHZQMThBTHVoMGxEQ1dDTWROY2dhdDVMMWo0STdMczdPZU",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0JVaGJCM0Jaem9kcElVSGNHTDY2MW9HSDdhR21oVkNYdExjVVh6LVItTDRvMm96bGVHMmxOWlRGbThsME1iX1M2NkxJdHZQMThBTHVoMGxEQ1dDTWROY2dhdDVMMWo0STdMczdPZU4wRkttbEZJM3RKVy04OXEyNGswOXRXemFpREFSREFhaVJQa0RHdGlUVHF2V1FPeXZXTTNGclBFeThFUm0xNkJrWnZUdHpmUQ?oc=5",
         "type": "rss"
       }
     ]

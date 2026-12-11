@@ -1,0 +1,16 @@
+{
+  "total_raw": 398,
+  "dup_title": 228,
+  "no_date": 0,
+  "too_old": 132,
+  "gate1_fail": 1,
+  "gate2_fail": 7,
+  "passed": 30,
+  "gate2_samples": [
+    "ABB and ANDRITZ collaborate on quality control and vision systems for the pulp, paper and nonwovens ",
+    "The People Who Shape Your Career: Connections from SWE and SHPE",
+    "Mitsubishi Electric US Expands Commitment to United States-Japan Collaboration with Washington, D.C.",
+    "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill",
+    "Wolfe Research upgrades Parker Hannifin to Outperform from Peer Perform - TradingView"
+  ]
+}
