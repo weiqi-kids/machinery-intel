@@ -1,11 +1,11 @@
 {
-  "total_raw": 395,
-  "dup_title": 228,
+  "total_raw": 698,
+  "dup_title": 416,
   "no_date": 0,
-  "too_old": 128,
+  "too_old": 237,
   "gate1_fail": 1,
-  "gate2_fail": 9,
-  "passed": 29,
+  "gate2_fail": 13,
+  "passed": 31,
   "gate2_samples": [
     "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
     "ABB and ANDRITZ collaborate on quality control and vision systems for the pulp, paper and nonwovens ",

@@ -1,29 +1,118 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T00:59:57.402401Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:32:03.044335Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "dmg_mori-2026-12-12-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "DMG MORI (XTRA:GIL) Stock Could Be 47% Undervalued On Cash Flow - Yahoo Finance",
+      "companies": [
+        "dmg_mori"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1l3TldqT2dTX3YwazZ2XzlxTWRoSTNJZm9Qb1owclN1MWFSM29kZHRYSG1TWUJlWURoREFRVWgtdjVVVFkxbjFJbVplRjhkWnB5NVlXa2dCMVYwYkphUXVGazRVa3kxalR5VUk5dFBpbWo3VllJRGRUb2hZa0dEaWpCcGx1NmdTQ2hNMHJMUGJ2dw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "parker_hannifin-2026-12-12-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Parker-Hannifin Corp (PH) Share Price Today, Live Chart and News - TechGraph",
+      "companies": [
+        "parker_hannifin"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDVm1yWUQ4VU80anZZc1JWUkRMbU0wRGJ5LUhicVZMcTNXcnNSMUxzMThTbjUyZ3NVd0ZTMlh2bTY0NmtKOGF4U2tmRDdOYVI0UGxlTnlR?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 2,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
+      "neutral": 2,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "dmg_mori",
+        "count": 1
+      },
+      {
+        "id": "parker_hannifin",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 395,
-    "dup_title": 228,
-    "too_old": 128,
+    "total_raw": 698,
+    "dup_title": 416,
+    "too_old": 237,
     "gate1_blocked": 1,
-    "gate2_blocked": 9,
-    "passed": 29,
-    "pass_rate": "17.4%",
-    "gate2_block_rate": "5.4%",
+    "gate2_blocked": 13,
+    "passed": 31,
+    "pass_rate": "11.0%",
+    "gate2_block_rate": "4.6%",
     "gate2_samples": [
       "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
       "ABB and ANDRITZ collaborate on quality control and vision systems for the pulp, paper and nonwovens ",
@@ -34,15 +123,15 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無工具機產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 2 則事件，焦點為DMG Mori、Parker相關動態：「DMG MORI (XTRA:GIL) Stock Could Be 47% Undervalued On Cas...」。主要關注主題為財報、產業通用，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "DMG MORI (XTRA:GIL) Stock Could Be 47% Undervalued On Cash Flow - Yahoo Finance（財報、產業通用）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "Parker-Hannifin Corp (PH) Share Price Today, Live Chart and News - TechGraph（財報）",
+        "level": "yellow"
       }
     ]
   },
