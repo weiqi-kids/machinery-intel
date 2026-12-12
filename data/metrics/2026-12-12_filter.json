@@ -1,0 +1,16 @@
+{
+  "total_raw": 395,
+  "dup_title": 228,
+  "no_date": 0,
+  "too_old": 128,
+  "gate1_fail": 1,
+  "gate2_fail": 9,
+  "passed": 29,
+  "gate2_samples": [
+    "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
+    "ABB and ANDRITZ collaborate on quality control and vision systems for the pulp, paper and nonwovens ",
+    "Mitsubishi Electric US Expands Commitment to United States-Japan Collaboration with Washington, D.C.",
+    "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill",
+    "Wolfe Research upgrades Parker Hannifin to Outperform from Peer Perform - TradingView"
+  ]
+}
