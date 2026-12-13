@@ -1,0 +1,16 @@
+{
+  "total_raw": 373,
+  "dup_title": 241,
+  "no_date": 0,
+  "too_old": 115,
+  "gate1_fail": 0,
+  "gate2_fail": 7,
+  "passed": 10,
+  "gate2_samples": [
+    "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
+    "Illinois Tool Works (NYSE:ITW) Sets Up for Breakout With Top-Tier Technical Strength - ChartMill",
+    "Wolfe Research upgrades Parker Hannifin to Outperform from Peer Perform - TradingView",
+    "Stifel Maintains Parker Hannifin(PH.US) With Hold Rating, Raises Target Price to $1,009 - Moomoo",
+    "Parker Hannifin Corp (PAR.HA) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
