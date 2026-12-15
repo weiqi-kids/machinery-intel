@@ -1,0 +1,16 @@
+{
+  "total_raw": 381,
+  "dup_title": 226,
+  "no_date": 0,
+  "too_old": 132,
+  "gate1_fail": 0,
+  "gate2_fail": 5,
+  "passed": 18,
+  "gate2_samples": [
+    "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
+    "Citigroup Adjusts Illinois Tool Works Price Target to $299 From $310 - marketscreener.com",
+    "Wolfe Research upgrades Parker Hannifin to Outperform from Peer Perform - TradingView",
+    "Caterpillar's 35% Drop Over 3 Months: Why One Wall Street Pro Predicts 67% Gains From Here - 24/7 Wa",
+    "Truist Securities maintains Caterpillar at Buy, lowers price target to $781 from $1027 - TradingView"
+  ]
+}
