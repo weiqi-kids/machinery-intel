@@ -1,11 +1,11 @@
 {
-  "total_raw": 396,
-  "dup_title": 219,
+  "total_raw": 773,
+  "dup_title": 449,
   "no_date": 0,
-  "too_old": 140,
+  "too_old": 263,
   "gate1_fail": 0,
-  "gate2_fail": 6,
-  "passed": 31,
+  "gate2_fail": 13,
+  "passed": 48,
   "gate2_samples": [
     "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
     "Testing tomorrow before building it",

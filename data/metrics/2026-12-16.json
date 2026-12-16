@@ -1,8 +1,38 @@
 {
   "date": "2026-12-16",
-  "total_events": 0,
-  "by_company": {},
-  "by_topic": {},
+  "total_events": 14,
+  "by_company": {
+    "abb": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "amada": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "parker_hannifin": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "caterpillar": {
+      "count": 8,
+      "sentiment_avg": 0.12
+    }
+  },
+  "by_topic": {
+    "automation_capex": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 9,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 6,
+      "sentiment_avg": 0.0
+    }
+  },
   "baselines_used": {
     "companies": {},
     "topics": {}
