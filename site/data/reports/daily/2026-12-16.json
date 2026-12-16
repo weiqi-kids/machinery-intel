@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:22:04.885784Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 396,
+    "dup_title": 219,
+    "too_old": 140,
+    "gate1_blocked": 0,
+    "gate2_blocked": 6,
+    "passed": 31,
+    "pass_rate": "17.5%",
+    "gate2_block_rate": "3.4%",
+    "gate2_samples": [
+      "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
+      "Testing tomorrow before building it",
+      "Sustainable performance starts with the assets you already have",
+      "The new pricing equation: From protecting margin to unlocking growth",
+      "Citigroup Adjusts Illinois Tool Works Price Target to $299 From $310 - marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-16 無工具機產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
