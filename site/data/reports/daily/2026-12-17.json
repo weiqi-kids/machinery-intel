@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:47:04.029688Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mitsubishi_electric-2026-12-17-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric Trane HVAC US (METUS) Launches ComfortFLEXTM to Bring Mini-split Heat Pumps to Utility Flexibility Programs Nationwide Through a Strategic Collaboration with EnergyHub - Finviz",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPQWJfd25BblBkWFM4MXU0SVB2aFRhUXhlYXpTREdLRWYwRDJqTlRnVHlxdWJjc3BwUGR2Qm84aU1xMUZIZXlqYUFWRkJZcU93bWpzblhiekRrazJvQ0pLTHRnWkhaNDgtb0o4dVZ6NXFtSEtkVkhScTlBVWl6MDI4S0ZEZkNkZzNtbFd5R3M5c0tFQzFVXzJrbkx2YTI5VldneFloRXA3dTdhWGtUQ0RGLVl1QWd4LW5oMERSaVhibmc0WWF5ZnlLOWRxWE1sbVgxdktwdE9Qenc4bDRiNkp5QUV0S3JOMmhsTFBrb0ZUTFE0VkEyVm9wVkFlaHR4LUM3S0FiU2tnQ3Z0V0g2a2M2aUc5dUVrc2xzWnlwaTJabkVpcEpWMDRwNGhPTzdNNU9IYVE1UmRCVTFnY0JO?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "caterpillar-2026-12-17-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Why Caterpillar won the Illinois manufacturing award - The Pantagraph",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUpiUUFMVkNxZEo1U3JISzNab1V1TjlPR2lNWlpVS1NqLVZ4LURzMEh4RW40eU4tNUowTTJwbnd5elZVQnJncWd0cnZFSkkwdmlGanNncGtsZjZRZVV3Y1ZOZ3cxYjYzYXVxbmcyemxldkQ3cE1BNXl3QXp6alQ2ZElIQjBFWC13RUNCZEI1bnFOaGJBWjVRVGpON0VxRVB1WlZr?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-17-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mitsubishi heat pump owners can now get paid to help the grid - Electrek",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTXJwR0ZyYXhwU19rY1BSaGpzdi1HSDVVX3NvdDNaVHp1eVd5SWdpdnlPaUZyVW5BZmhZdmZ3Wk1SY0x5dklGZDRtVTFKaGhUM3AxaHVsUThNYU1pMXNzV2tvS3ljSGJ2SU9JWG5qYWRaTjlTeTRPZmt3TmRjYmdNdGlScV8zbTluTG1iTDBSaW5KUUlGbTYyMA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "automation_capex": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "mitsubishi_electric",
+        "count": 1
+      },
+      {
+        "id": "caterpillar",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 2
+      },
+      {
+        "id": "automation_capex",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 342,
+    "dup_title": 210,
+    "too_old": 110,
+    "gate1_blocked": 1,
+    "gate2_blocked": 9,
+    "passed": 12,
+    "pass_rate": "9.1%",
+    "gate2_block_rate": "6.8%",
+    "gate2_samples": [
+      "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+      "Delta Electronics (Thailand) Public Company Limited (TDED.SI) Seasonal returns chart - Yahoo Finance",
+      "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
+      "800 VDC standards, components, and safety: a specifier’s guide",
+      "Testing tomorrow before building it"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為Mitsubishi Electric、CAT相關動態：「Mitsubishi Electric Trane HVAC US (METUS) Launches Comfor...」。主要關注主題為財報、產業通用、自動化資本支出，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Mitsubishi Electric Trane HVAC US (METUS) Launches ComfortFLEXTM to Bring Min...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Why Caterpillar won the Illinois manufacturing award - The Pantagraph（自動化資本支出、財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

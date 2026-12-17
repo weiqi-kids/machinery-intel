@@ -1,5 +1,65 @@
 [
   {
+    "id": "mitsubishi_electric-2026-12-17-001",
+    "date": "2026-12-17",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Trane HVAC US (METUS) Launches ComfortFLEXTM to Bring Mini-split Heat Pumps to Utility Flexibility Programs Nationwide Through a Strategic Collaboration with EnergyHub - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAJBVV95cUxPQWJfd25BblBkWFM4MXU0SVB2aFRhUXhlYXpTREdLRWYwRDJqTlRnVHlxdWJjc3BwUGR2Qm84aU1xMUZIZXlqYUFWRkJZcU93bWpzblhiekRrazJvQ0pLTHRnWkhaNDgtb0o4dVZ6NX",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPQWJfd25BblBkWFM4MXU0SVB2aFRhUXhlYXpTREdLRWYwRDJqTlRnVHlxdWJjc3BwUGR2Qm84aU1xMUZIZXlqYUFWRkJZcU93bWpzblhiekRrazJvQ0pLTHRnWkhaNDgtb0o4dVZ6NXFtSEtkVkhScTlBVWl6MDI4S0ZEZkNkZzNtbFd5R3M5c0tFQzFVXzJrbkx2YTI5VldneFloRXA3dTdhWGtUQ0RGLVl1QWd4LW5oMERSaVhibmc0WWF5ZnlLOWRxWE1sbVgxdktwdE9Qenc4bDRiNkp5QUV0S3JOMmhsTFBrb0ZUTFE0VkEyVm9wVkFlaHR4LUM3S0FiU2tnQ3Z0V0g2a2M2aUc5dUVrc2xzWnlwaTJabkVpcEpWMDRwNGhPTzdNNU9IYVE1UmRCVTFnY0JO?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-17-002",
+    "date": "2026-12-17",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi heat pump owners can now get paid to help the grid - Electrek",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNTXJwR0ZyYXhwU19rY1BSaGpzdi1HSDVVX3NvdDNaVHp1eVd5SWdpdnlPaUZyVW5BZmhZdmZ3Wk1SY0x5dklGZDRtVTFKaGhUM3AxaHVsUThNYU1pMXNzV2tvS3ljSGJ2SU9JWG5qYW",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTXJwR0ZyYXhwU19rY1BSaGpzdi1HSDVVX3NvdDNaVHp1eVd5SWdpdnlPaUZyVW5BZmhZdmZ3Wk1SY0x5dklGZDRtVTFKaGhUM3AxaHVsUThNYU1pMXNzV2tvS3ljSGJ2SU9JWG5qYWRaTjlTeTRPZmt3TmRjYmdNdGlScV8zbTluTG1iTDBSaW5KUUlGbTYyMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-17-003",
+    "date": "2026-12-17",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why Caterpillar won the Illinois manufacturing award - The Pantagraph",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUpiUUFMVkNxZEo1U3JISzNab1V1TjlPR2lNWlpVS1NqLVZ4LURzMEh4RW40eU4tNUowTTJwbnd5elZVQnJncWd0cnZFSkkwdmlGanNncGtsZjZRZVV3Y1ZOZ3cxYjYzYXVxbmcyem",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUpiUUFMVkNxZEo1U3JISzNab1V1TjlPR2lNWlpVS1NqLVZ4LURzMEh4RW40eU4tNUowTTJwbnd5elZVQnJncWd0cnZFSkkwdmlGanNncGtsZjZRZVV3Y1ZOZ3cxYjYzYXVxbmcyemxldkQ3cE1BNXl3QXp6alQ2ZElIQjBFWC13RUNCZEI1bnFOaGJBWjVRVGpON0VxRVB1WlZr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "abb-2026-12-16-001",
     "date": "2026-12-16",
     "companies": [
@@ -277,6 +337,106 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc2h1NkFneVJyQ0E4aUFMOG9LM0RmY1pUa1VlQUEtcFZHcUhjcENtMGJqS056Ym5SVzRVLVZqVFV6TGMwWTdTQUNFZ3ptZXd6dGxNOXdRTXd2R3NmU3Vra0VFeGpwOVZEYW5NZEdSTUZpYXo0MldJWEZ4V0RJODh0Q0picWRGRVpZbHgwUHRTakc3M2RDcmVWMUtFZkFMUEhmNzZ0M0pTQ3d1aFJacm1lNVNFekp5aFlhLU1aQWJOUVhTcmh2OVVOanF4TXhBYkJ5ZTFuaGRfNUpsdjQw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "schneider-2026-12-16-015",
+    "date": "2026-12-16",
+    "companies": [
+      "schneider"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Climate Risk Software Is Moving From Exposure to Action",
+    "summary": "<p>Schneider Electric was named in Forrester&#8217;s Climate Risk Analytics Software Landscape, Q4 2026, featuring Resource Advisor+ for Climate Risk from SE Advisory Services, Schneider Electric’s gl",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/sustainability/2026/12/16/climate-risk-software-is-moving-from-exposure-to-action/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dmg_mori-2026-12-16-016",
+    "date": "2026-12-16",
+    "companies": [
+      "dmg_mori"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "neutral",
+    "title": "DMG Mori Aktiengesellschaft (GIL.MU) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE16R2d4LTlYOGhFeUNqSDhSaHJpRk85UkFxU3J5aTdsb2t0QmxHaHFlcUVzZjVvc3lpVFowTktRQndwbHdtRHliZS1PUVpJVDlrODB6YW8zeHZKUEplamJfaDNkNjI?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "dmg_mori",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16R2d4LTlYOGhFeUNqSDhSaHJpRk85UkFxU3J5aTdsb2t0QmxHaHFlcUVzZjVvc3lpVFowTktRQndwbHdtRHliZS1PUVpJVDlrODB6YW8zeHZKUEplamJfaDNkNjI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amada-2026-12-16-017",
+    "date": "2026-12-16",
+    "companies": [
+      "amada"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taeyoung Machinery - Used AMADA RG-80 ZII Press Brake - 다아라",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5pa1RJSVdqYWZIVGZrWXprR1JZeDN3eGd1NzFfQWw1c0J4cXYxc2ZmaTJLcWRCT2ZnVGVYcVBQeVhWZEFrakR4ckprQUU2QzNwOTh6aW1TeUgzRjlNcGpRNzRvNkVRZC03bWc?oc=5\" ",
+    "sources": [
+      {
+        "name": "amada",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pa1RJSVdqYWZIVGZrWXprR1JZeDN3eGd1NzFfQWw1c0J4cXYxc2ZmaTJLcWRCT2ZnVGVYcVBQeVhWZEFrakR4ckprQUU2QzNwOTh6aW1TeUgzRjlNcGpRNzRvNkVRZC03bWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "amada-2026-12-16-018",
+    "date": "2026-12-16",
+    "companies": [
+      "amada"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dongsung General Machinery - [Used] Amada SSR5 Horizontal Rotary Grinder - 다아라",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWFTU1hPajF3aF9zSE5DQTNscDV1dW5qYWd6aHVkcnBwZlJSYUt2cjlOUEl0aWE1RXpRRUpNS0tKdkNSbFZxUmdSd2pVNFgtUzU1UXdwOXU0TXpyNll3ZldMUUwyWWV5RmdBM184TG",
+    "sources": [
+      {
+        "name": "amada",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWFTU1hPajF3aF9zSE5DQTNscDV1dW5qYWd6aHVkcnBwZlJSYUt2cjlOUEl0aWE1RXpRRUpNS0tKdkNSbFZxUmdSd2pVNFgtUzU1UXdwOXU0TXpyNll3ZldMUUwyWWV5RmdBM184TGRGOUlrMnNya01SV3I5enJqaUFKb0JyMklDR3AtX2YyZG8tX2xMNnA2dHJvR1ZNSEE0bnU4RDZjNzk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-16-019",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "automation_capex",
+      "cnc_technology",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taewon Machine Tool - [Used] CNC Deburring Machine 3500CNC - 다아라",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWpKM0haSFAyYXA3MWJWMFJiakV0akpIUl9LMGdXakVOS0pRd0o3eFE1ajhYa245MG9aNXhmbUl2WnQtSWYySllHdTlOeG5xSGkyT29XMXNKOEtNSjVfZEpKLUR3VGZpMElSRFpseV",
+    "sources": [
+      {
+        "name": "makino",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWpKM0haSFAyYXA3MWJWMFJiakV0akpIUl9LMGdXakVOS0pRd0o3eFE1ajhYa245MG9aNXhmbUl2WnQtSWYySllHdTlOeG5xSGkyT29XMXNKOEtNSjVfZEpKLUR3VGZpMElSRFpseVZ1WjBScjNSeFdiR21JOG9YUHVkX3BVTmd5Z2FYOFJuT1hEVEJZYjBaV0lYWWh1empCQUhXd3Zxb1lOZw?oc=5",
         "type": "rss"
       }
     ]
@@ -744,6 +904,44 @@
     ]
   },
   {
+    "id": "unknown-2026-12-15-024",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Managed Services: A Smarter Way to Scale Pipeline Operations",
+    "summary": "<p>When a pipeline pump stops, the solution may require expertise in the controller, the communications network, and the process itself. Yet, even the best automation engineer can’t be seven specialis",
+    "sources": [
+      {
+        "name": "schneider",
+        "url": "https://blog.se.com/industry/2026/12/15/managed-services-a-smarter-way-to-scale-pipeline-operations/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-15-025",
+    "date": "2026-12-15",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar vs. Komatsu: Which Heavy Equipment Stock is the Better Buy? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEJIYnlaa2pwc205RVZ6N2hYenB2U3F1djZfNzBLWDVDSDlUZmhwVE1CNU5GenZSYXZ5eXhMc1dsZVZBVzVhLUZzRkhWN3hJV0ljM1FsRXFGYTZZZ0syYm1rdDc3VExnZ2N5SXVLaz",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEJIYnlaa2pwc205RVZ6N2hYenB2U3F1djZfNzBLWDVDSDlUZmhwVE1CNU5GenZSYXZ5eXhMc1dsZVZBVzVhLUZzRkhWN3hJV0ljM1FsRXFGYTZZZ0syYm1rdDc3VExnZ2N5SXVLazRtcVhvMmQxMlQwVWRSYnEtX1FZSFJnOHBtZW1DZDF0Tk53czJoQlBYbHNlcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "delta-2026-12-14-001",
     "date": "2026-12-14",
     "companies": [
@@ -1127,6 +1325,47 @@
       {
         "name": "schneider",
         "url": "https://blog.se.com/buildings/2026/12/14/from-local-expertise-to-national-standard-how-channel-partners-deliver-consistency/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-14-020",
+    "date": "2026-12-14",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar’s 35% Drop Over 3 Months: Why One Wall Street Pro Predicts 67% Gains From Here - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEpCeVlQMmNuOTF2WURWMkVuMERDS29uZkxDWlROeWVOQTBSVjN5YktLYWxVVjFGaVZscDdZcmhtRFFCejdzZGxVSS1uMUlDRVZoeEg1V1Uwc1pLT1JIVGx3N3FJQUVHOUxSWG9udU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEpCeVlQMmNuOTF2WURWMkVuMERDS29uZkxDWlROeWVOQTBSVjN5YktLYWxVVjFGaVZscDdZcmhtRFFCejdzZGxVSS1uMUlDRVZoeEg1V1Uwc1pLT1JIVGx3N3FJQUVHOUxSWG9udUNMZmRxNkVIaDNPMkxCVWp3UURtYzFFR1VENGpwNVAySl9OaTdyRFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-14-021",
+    "date": "2026-12-14",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar named Illinois’ Manufacturer of the Year - WEEK | 25 News Now",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0wycHdjbm9QZ0FOQ0RRTXZxY24zRGh3VUcxLUkySWV4NVZ1aGJFd0ViMlN2ZW5WZERDdnk0MXdHSkMyazNpSnBYSi1EcG1PNjVuLUFHUVByYWN6Nmt6WWgtbnM0bUdiOEswM0hDVE",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0wycHdjbm9QZ0FOQ0RRTXZxY24zRGh3VUcxLUkySWV4NVZ1aGJFd0ViMlN2ZW5WZERDdnk0MXdHSkMyazNpSnBYSi1EcG1PNjVuLUFHUVByYWN6Nmt6WWgtbnM0bUdiOEswM0hDVEFhamVuc1N6MmJyYV9kWjhZNFZIT3k4OXF6dHdhVmZFSU5HVHd2b25xTXp1S1E2VVJHenN4VFpOSElrUXJ60gHAAUFVX3lxTFBmbVYzYkpoclU1ZmxtdllaN01tZ0ZVTkppbk9PNmtTVFBmN2ZFN2ZTMmkyQVNDS1NiWU1zRXlJV3hyQU15bWZ3c1hMQlpNakhnQW9RdFVkY3JnVVVSV0x4TWFpc0Z3QklVbE8xSXVHRTZaYWRuS0tVcURzLWQ4YnVlVXVyQ1lnOXpjN0JITERVSk1nNHVueGxQcFljZUNMam1RcF9nZG1VUWRQUHhWS0txTDE1dkhLbFNHMVN2ZUZ5Sw?oc=5",
         "type": "rss"
       }
     ]

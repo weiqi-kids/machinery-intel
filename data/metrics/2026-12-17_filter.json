@@ -1,0 +1,16 @@
+{
+  "total_raw": 342,
+  "dup_title": 210,
+  "no_date": 0,
+  "too_old": 110,
+  "gate1_fail": 1,
+  "gate2_fail": 9,
+  "passed": 12,
+  "gate2_samples": [
+    "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+    "Delta Electronics (Thailand) Public Company Limited (TDED.SI) Seasonal returns chart - Yahoo Finance",
+    "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy - Caspian Post",
+    "800 VDC standards, components, and safety: a specifier’s guide",
+    "Testing tomorrow before building it"
+  ]
+}
