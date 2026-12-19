@@ -1,0 +1,16 @@
+{
+  "total_raw": 403,
+  "dup_title": 226,
+  "no_date": 0,
+  "too_old": 138,
+  "gate1_fail": 1,
+  "gate2_fail": 10,
+  "passed": 28,
+  "gate2_samples": [
+    "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+    "Delta Electronics (Thailand) Public Company Limited (TDED.SI) Seasonal returns chart - Yahoo Finance",
+    "800 VDC standards, components, and safety: a specifier’s guide",
+    "Testing tomorrow before building it",
+    "2027 Mitsubishi Electric Championship at Hualalai Leaderboad, Tee Times and Schedule - Golf - FOX Sp"
+  ]
+}
