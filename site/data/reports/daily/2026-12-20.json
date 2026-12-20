@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:58:29.385575Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "parker_hannifin-2026-12-20-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form 144 Parker-Hannifin Corp For: 20 December By Investing.com - Investing.com Nigeria",
+      "companies": [
+        "parker_hannifin"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWJ0TnpQSFV0Y0pEcTJYSHNJeVItcElrNmdrMWpjZ05OSWdRNXQwd1hEYUQtcUhyLVlhVEIyYjJXd053TFA2NEhCdFlWX29xblJ2bUZuZUNzM0JzSWJOZGdWZW9uRHFxWWxlQ3lEcVRxYW1NYzlnUjBvaVMyRVlrdV9SZDZHQWwzSnRYTmJwbDFoeEFpQkVldFNZSVJhVUtaVjJpVUhXQjI?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "caterpillar-2026-12-20-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "2014 Caterpillar 305E CR For Sale in Womelsdorf, PA - Construction Equipment Guide",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzBKaWI3UlJMVUpNT3hMbEhIeVk5ZVVfSHZBQ3o0MDZMOHZTQ0tFZnlsRXItb1ZuaUNWVXRYamxTcGVmTVNqR256bHZjNHAyam1QdFpmZGFjOFNneVhvWmIzOTR1QUtxUTJDcThYdmZEako3TGlyM2ZyLVd1RTA1TV9janU0V0xxSHhTQ0xHdzRkVTMyY1IzcHk5OThiVFRwX0dCeWRtYUI?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "caterpillar-2026-12-20-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains - Electrek",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnpVd1dkel9rNXNnQnhjM0xTVXRUU25XMDVvT3laU3NUcXNkS0JPdlhKSGVQOUZBMl9lZVdxdEdEdUFYZm1FUVNEZDlaUHB2WS1xek1SYmp6cjdQMGZNeThLM2doNmNwOW9BU3Z1V21aSUVNdUFKZVlxT0MyaTR1azBhSXU1U1ZoQkQ3MTJfYzN6b0pVZ1U5MHQ1TjdpOV9hMk1ENzl4QQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "automation_capex": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "caterpillar",
+        "count": 2
+      },
+      {
+        "id": "parker_hannifin",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "automation_capex",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 403,
+    "dup_title": 240,
+    "too_old": 144,
+    "gate1_blocked": 1,
+    "gate2_blocked": 8,
+    "passed": 10,
+    "pass_rate": "6.1%",
+    "gate2_block_rate": "4.9%",
+    "gate2_samples": [
+      "Causeway Emerging Markets Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus",
+      "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+      "800 VDC standards, components, and safety: a specifier’s guide",
+      "Testing tomorrow before building it",
+      "2027 Mitsubishi Electric Championship at Hualalai Leaderboad, Tee Times and Schedule - Golf - FOX Sp"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為CAT、Parker相關動態：「Form 144 Parker-Hannifin Corp For: 20 December By Investi...」。主要關注主題為財報、產業通用、自動化資本支出，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Form 144 Parker-Hannifin Corp For: 20 December By Investing.com - Investing.c...（自動化資本支出、財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "2014 Caterpillar 305E CR For Sale in Womelsdorf, PA - Construction Equipment ...（財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

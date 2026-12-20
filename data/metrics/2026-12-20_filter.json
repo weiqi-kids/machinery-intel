@@ -1,0 +1,16 @@
+{
+  "total_raw": 403,
+  "dup_title": 240,
+  "no_date": 0,
+  "too_old": 144,
+  "gate1_fail": 1,
+  "gate2_fail": 8,
+  "passed": 10,
+  "gate2_samples": [
+    "Causeway Emerging Markets Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus",
+    "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+    "800 VDC standards, components, and safety: a specifier’s guide",
+    "Testing tomorrow before building it",
+    "2027 Mitsubishi Electric Championship at Hualalai Leaderboad, Tee Times and Schedule - Golf - FOX Sp"
+  ]
+}
