@@ -1,0 +1,16 @@
+{
+  "total_raw": 399,
+  "dup_title": 236,
+  "no_date": 0,
+  "too_old": 135,
+  "gate1_fail": 2,
+  "gate2_fail": 12,
+  "passed": 14,
+  "gate2_samples": [
+    "Causeway Emerging Markets Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus",
+    "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+    "800 VDC standards, components, and safety: a specifier’s guide",
+    "Testing tomorrow before building it",
+    "Mitsubishi Electric nears first data center reference case in Brazil - BNamericas"
+  ]
+}

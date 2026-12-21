@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-21",
+  "date_range": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "generated_at": "2026-12-21T17:26:54.785383Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "tongtai-2026-12-18-016",
+      "date": "2026-12-18",
+      "title": "[Tongtai Machine & Tool FY2026 Q3 Earnings Call] Backlog Hits Record NT$6.7 Billion, Up 191% YoY; Semiconductor Orders Jump 17 Percentage Points; Kaohsiung Plant to Expand Capacity 50% in 2027 - finance.biggo.com",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "automation_capex": {
+      "this_week": 13,
+      "last_week": 21,
+      "week_over_week_change": "-38%",
+      "sentiment_this_week": 0.0
+    },
+    "industry_general": {
+      "this_week": 29,
+      "last_week": 36,
+      "week_over_week_change": "-19%",
+      "sentiment_this_week": 0.0
+    },
+    "earnings": {
+      "this_week": 29,
+      "last_week": 30,
+      "week_over_week_change": "-3%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "abb": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "amada": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "parker_hannifin": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "caterpillar": {
+      "event_count": 20,
+      "sentiment_avg": 0.05,
+      "rank": 1
+    },
+    "mitsubishi_electric": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "delta": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "dmg_mori": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 111,
+        "last": 155,
+        "change_pct": -28.4
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-15",
+      "event_count": 29,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 20,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 12,
+      "sentiment_avg": -0.04
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 24,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 11,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 5,
+      "sentiment_avg": -0.2
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 10,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-15 ~ 2026-12-21）共 111 則事件，重點為「[Tongtai Machine & Tool FY2026 Q3 Earnings Call...」。產業通用、財報、自動化資本支出為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "ABB",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Parker",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "CAT",
+        "reason": "本週出現 20 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
