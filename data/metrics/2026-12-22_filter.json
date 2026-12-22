@@ -1,0 +1,16 @@
+{
+  "total_raw": 401,
+  "dup_title": 227,
+  "no_date": 0,
+  "too_old": 142,
+  "gate1_fail": 2,
+  "gate2_fail": 8,
+  "passed": 22,
+  "gate2_samples": [
+    "Delta Honored as One of Taiwan's Best Global Brands for 16th Consecutive Year, Reaching Record High ",
+    "Causeway Emerging Markets Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus",
+    "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+    "800 VDC standards, components, and safety: a specifier’s guide",
+    "Mitsubishi Electric nears first data center reference case in Brazil - BNamericas"
+  ]
+}
