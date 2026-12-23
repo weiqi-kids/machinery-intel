@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:22:51.224517Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "airtac-2026-12-23-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "1590 | Airtac International Group Stock Overview (Taiwan) - Barron's",
+      "companies": [
+        "airtac"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NbXZrWnVDVzVxWThXS25zaXAyMVZRVHNYNXlmV1lMVThlbkFiN1g3UXhQY2pQV05nQ2x6ZEZ3ZThhWUl4S190b1pES1dMeU9ZaHRTQ0dXQnEtSjNiV2NzOEtZX0FkT3lFMmMwNlp3TFgwbWhZZDBYNG5jdF8?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "mitsubishi_electric-2026-12-23-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric takes stake in Starlab Space’s commercial station venture - International Business Times",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2JzR01CdV9Vd0stRXZtc3hxZkxXZUNRdjZrZ2gzNGpHdVlnWm1mb09JWFBrVEcwMHhVczhVYWhuQjlJVjRia2ozbzA5Z1VhM0o1RF9fenZ6N3Q4Z3VxLWtweklPUHpzWEsxOWJVNW1fR09pZFNnTU5pX3dGS1VIUkNfWnF6cTgxZ0Z5UmZUc3NCUzlpWDFnTktVRElNOGtUVEdkLTZR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "mitsubishi_electric-2026-12-23-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "AI attacks expected to heighten risks to UK infrastructure, Mitsubishi Electric warns - New Civil Engineer",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVlUUXZ2Z0xyMlNxb2Jfd3dlRDA3YmJXeEphT29LX1QwSnJXQXl3OTRVVy05akV4X1RnTFhPUGN5cXpKZ25rcUpzbjZ3bjVVZkZlcVpCa0d1ZzBMXzc2LUQtS3RyYnZOcWJ5WGpIQUUwT3llVjBiX3EtSjBsYnIyRkRuSzlFLXZSUUFORnpqelo0bm5Oa19NTE1jaUJ0TlF6cTB2d2VqLVQ5MW1uSzZfczlmdXg2Y2JFU1Q4NXQ3SDJLTFhWQzdpN0oybVR4blJ1REE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-23-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "METUS Launches ComfortFLEX for Utility Heat Pump Programs - Contracting Business",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbUQxLS1WaDB1UkNHZWZhYjBOYWl5WXZzRW1xejN6aGNBZENwdFNDdUVMR1ZiSXpYVEd1MFAtajJ5S0lOcDZVSzRhSlg4NVFpTmc4ZFRVLU1fOVliVXk1ckZPR3hhRm9paEF4T0dLM0x3WHpmOTFVMTFZOVJ5cGt4VVN5aXMzSDlmYTVIQkJPSk54WFQzQ1ZlUlMyVU9lZ0pXVTlBeFNmNDR2bWhMWk9oa0FXSTFUbmtCdWVXYmpB?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "mitsubishi_electric-2026-12-23-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric Corporation Invests in Commercial Space Station Venture - TradingView",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQkxJOVFLQnE0TGdWSkxTYXpvdlBmdU1XcnhoOVlHb1Z5NUgxTUlNemNvc1JHS0JSV3RNSHcxRWVOUDhrODJ3cHotMzQ2ejJRZWQ5VWVwVjR6X1RrSmpZWVFPSnplcGlJN0lmYUwzV1U0bVRRS1p1NGx5UE1DNDlPLWE1eDJhRGtzOVFEZVJOLUFOQ3NocnN0bGM4dUlKX3YwdFQ3UXhvRGN6WS1jeE0zMGtQb1dnWU1heWUzSUNuQVdhQlpOc3k2LXpjMERIbXk0V0lF?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "automation_capex": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "mitsubishi_electric",
+        "count": 6
+      },
+      {
+        "id": "caterpillar",
+        "count": 2
+      },
+      {
+        "id": "airtac",
+        "count": 1
+      },
+      {
+        "id": "dmg_mori",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "automation_capex",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 400,
+    "dup_title": 216,
+    "too_old": 137,
+    "gate1_blocked": 1,
+    "gate2_blocked": 13,
+    "passed": 33,
+    "pass_rate": "17.9%",
+    "gate2_block_rate": "7.1%",
+    "gate2_samples": [
+      "Delta Electronics (Thailand) Public Co. Ltd. Market Cap – SET:DELTA - TradingView",
+      "Causeway Emerging Markets Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus",
+      "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+      "Energy access is about opportunity",
+      "Mitsubishi Electric invests in Starlab Space to target post-ISS commercial resupply - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為Mitsubishi Electric、CAT、AirTAC International相關動態：「1590 | Airtac International Group Stock Overview (Taiwan)...」。主要關注主題為財報、產業通用、自動化資本支出，市場情緒中性。",
+    "signals": [
+      {
+        "text": "1590 | Airtac International Group Stock Overview (Taiwan) - Barron's（財報、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Mitsubishi Electric takes stake in Starlab Space’s commercial station venture...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

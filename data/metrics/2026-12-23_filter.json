@@ -1,0 +1,16 @@
+{
+  "total_raw": 400,
+  "dup_title": 216,
+  "no_date": 0,
+  "too_old": 137,
+  "gate1_fail": 1,
+  "gate2_fail": 13,
+  "passed": 33,
+  "gate2_samples": [
+    "Delta Electronics (Thailand) Public Co. Ltd. Market Cap – SET:DELTA - TradingView",
+    "Causeway Emerging Markets Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus",
+    "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+    "Energy access is about opportunity",
+    "Mitsubishi Electric invests in Starlab Space to target post-ISS commercial resupply - TradingView"
+  ]
+}
