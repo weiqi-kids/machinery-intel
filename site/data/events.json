@@ -1,5 +1,130 @@
 [
   {
+    "id": "delta-2026-12-24-001",
+    "date": "2026-12-24",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics, Inc. Market Cap – TWSE:2308 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBfT090UDkwaUk4OEVCY2F2QUpJbEZWVGRfQXNONm44UFo5QlltTm9PRE5FNGFueE0yU1BoU24xMnNIdGgzOE1wSTJSMVZwTWt4RGtLOEl0OU9tZjJCc3d2bHJYbnN5SHJENDdDV1N4eH",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfT090UDkwaUk4OEVCY2F2QUpJbEZWVGRfQXNONm44UFo5QlltTm9PRE5FNGFueE0yU1BoU24xMnNIdGgzOE1wSTJSMVZwTWt4RGtLOEl0OU9tZjJCc3d2bHJYbnN5SHJENDdDV1N4eHBhTnNDdzAw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dmg_mori-2026-12-24-002",
+    "date": "2026-12-24",
+    "companies": [
+      "dmg_mori"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DMG Mori prepares for two major February events - Machinery Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzlONGRkSmlVNElqdW42a3ZjQ0dkSGRMZ0tIREdCY2JSSDNsNVF6Yng0aXpKNE5vQmpTWl9RTGJfZk1RODhZQjJsdWVlRC1LOG5GazgzYUpYcXlwNnVTd3E3ZzVVVHRkdC10eU1yLX",
+    "sources": [
+      {
+        "name": "dmg_mori",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzlONGRkSmlVNElqdW42a3ZjQ0dkSGRMZ0tIREdCY2JSSDNsNVF6Yng0aXpKNE5vQmpTWl9RTGJfZk1RODhZQjJsdWVlRC1LOG5GazgzYUpYcXlwNnVTd3E3ZzVVVHRkdC10eU1yLXU4WU9EdFBFZE9UWXliZV9sczBCcThyM3hwT1JJVjFkY2ZJNHNrME9NMQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tongtai-2026-12-24-003",
+    "date": "2026-12-24",
+    "companies": [
+      "tongtai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tongtai Machine & Tool Co., Ltd Market Cap – TWSE:4526 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1HaGFqOFFkdmpZWHQwaDgxMFVYTkNNeFVOYTBPV19XN2EySHJsc3dkbVFOWFhSMU1VVGxBa3dnSWlqZ1htM0pfemV1bDdlcTJJdmh3TUE1TF82T1U5N2RoT19qaFh6NVpvQ2s4a0dabF",
+    "sources": [
+      {
+        "name": "tongtai",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HaGFqOFFkdmpZWHQwaDgxMFVYTkNNeFVOYTBPV19XN2EySHJsc3dkbVFOWFhSMU1VVGxBa3dnSWlqZ1htM0pfemV1bDdlcTJJdmh3TUE1TF82T1U5N2RoT19qaFh6NVpvQ2s4a0dabFZGNjVfeUNz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-24-004",
+    "date": "2026-12-24",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CIRCOR Completes $2.55 Billion Sale of Aerospace Division to Parker Hannifin - Machine Maker",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0tTdEtoU3V6UGZtLXJwTHRUbXRnZjdSUG80NDVxT1RkUEt0cWxTNXZQVEZKelVwaWhWV0FNOHVETUQ3RGJfNW5vWjZqTHlmUjdJWWF2UjFLZFRRWFlLSXRQQ2owU3U4eXpjM1JNVE",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0tTdEtoU3V6UGZtLXJwTHRUbXRnZjdSUG80NDVxT1RkUEt0cWxTNXZQVEZKelVwaWhWV0FNOHVETUQ3RGJfNW5vWjZqTHlmUjdJWWF2UjFLZFRRWFlLSXRQQ2owU3U4eXpjM1JNVE1HQjgwY0p4N19RWl9pR1BiQnFxV0JYSG9COUpjdGRPdXR1OGNySXpFc042OGFHUDBMQlVxNXNCbHdIWGZ3YlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-24-005",
+    "date": "2026-12-24",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rep. Buys Shares of Parker-Hannifin Corporation (NYSE:PH) - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUNHRTNqdnl0R1lzOHFnZVIta0J4LWl4VTZJNTliUy1WQnh6U3FOVUlUajZfQTVWdUlBaXZWczM0VkxTSXpPdjBPd3cxelBNSnFVYmEySzhULVROMXFDd2Q3LVpIQU5fU3hfaVYtQl",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUNHRTNqdnl0R1lzOHFnZVIta0J4LWl4VTZJNTliUy1WQnh6U3FOVUlUajZfQTVWdUlBaXZWczM0VkxTSXpPdjBPd3cxelBNSnFVYmEySzhULVROMXFDd2Q3LVpIQU5fU3hfaVYtQlAtM2Z5TGNhM1R6OTVlQXpDbVRYWGpSSWdoaW51c1RydHRacGZrNGxnSXc1MDFvbGREbENxeUIyR0VENFBLQlhnTGhQVmwyTTEw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-24-006",
+    "date": "2026-12-24",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cohen the caterpillar, kosher Balabaya and other December kosher and Jew-ish bites - The Jewish Chronicle",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0hKQ19CUmRaaWVDZktGVEtzTGUydTAxbmdOeHpBWklseVk5aHVaQThMWUdpbWJWWFV6OEFLTFVDX2hrckwyYWlKd293ZkRTOThZZ2xSVk9QbmJUWENQbDBGMTdfWVQtaTNaZmNqaU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0hKQ19CUmRaaWVDZktGVEtzTGUydTAxbmdOeHpBWklseVk5aHVaQThMWUdpbWJWWFV6OEFLTFVDX2hrckwyYWlKd293ZkRTOThZZ2xSVk9QbmJUWENQbDBGMTdfWVQtaTNaZmNqaUx4YlJmUlZGUzA1WGlIdHF0RnE0SFVLMllrX1FheEs1NWJhaGNjblBPdTNreXo5MHRoTDNrdjFPa2ZCQ0RCaFJCdzVTWjNMM1VodzljdDFVUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "airtac-2026-12-23-001",
     "date": "2026-12-23",
     "companies": [
@@ -214,6 +339,149 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1NSZzFicGg3VDg0WkE3R28xUDhYMVg1UW11ZnExN0NNOExUTkhTSDZ1VTFVZS1PS2d5UzVaZGFsRDdDRFdJS3JIMmNNcWFOSDI1dDJLckkzWTlDdUN2bk9rd0JGMkYxcDRFNUNZWXpkOHd4YnZKeXloS0p3UWxSZmptd1hTLUlqZEdtWVRBVmU4Vkp1c2RjY1liRVkyT1NvaUFaZktzX2dFbG5pR3BCQ0dOVmkybERfXzFmOEFVNEF5ejR1?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "delta-2026-12-23-012",
+    "date": "2026-12-23",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics (Thailand) Announces Holidays for 2027 - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTJPdUpaU2p0dlFtZXhBZ2prc2lPRGxrSnpKaV9WWDFTb25BNEVrSEk2N1NmX0lhZ3dIeUlEVG8xaUo3Z2lBX3RBeWs1ZENWMFhad3JiQmc4OFdqVXltWDJqN0V5VjlTNWRqX1Badn",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTJPdUpaU2p0dlFtZXhBZ2prc2lPRGxrSnpKaV9WWDFTb25BNEVrSEk2N1NmX0lhZ3dIeUlEVG8xaUo3Z2lBX3RBeWs1ZENWMFhad3JiQmc4OFdqVXltWDJqN0V5VjlTNWRqX1BadnZKcUlMNG1VUncxUEZSWm0zcDNwWlVXUGUyVEVIYlFDU3JNNVNNbUlzYmVQdUpWMmx3R3BXSGFmZ2F0dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-23-013",
+    "date": "2026-12-23",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric invests in Starlab, targeting cargo and orbital services - www.razonysaber.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTURpaUdtekZ6dWdETTVja1U2SGlENVgtTHMxa0JLSVcxYURDTGNvR1VGdXBJUVE1cUVsUjk5Z3JhVmhPSXYyUGpIVUN1WWpGak5zZ1dHTktGblM0emxJcFd4NkVSVnZjMmVJVjRkZT",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTURpaUdtekZ6dWdETTVja1U2SGlENVgtTHMxa0JLSVcxYURDTGNvR1VGdXBJUVE1cUVsUjk5Z3JhVmhPSXYyUGpIVUN1WWpGak5zZ1dHTktGblM0emxJcFd4NkVSVnZjMmVJVjRkZTNTUERUOGlHTkk3dFZrYWtId0N0NHZTV1JxNmZ5N2lJeG5HTll2Y1Q2WUx3cnVFYTZJZlFzOGJqRE5oQl9pQWQ0bjFjanJNUHRyam9F?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-23-014",
+    "date": "2026-12-23",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "neutral",
+    "title": "WOMT and Parker Hannifin Renew Morning Brew - Seehafer News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOdGdKZ1JZa0J3RWdxc1c2NGZfazV3WVU2aG04SS1zZzNZVEtFVE5OMUNSYmxuTmJwcjNnWHN3TDJibU9RZm1veXluV054NzB5R3p6Z3JGdHVvZGRoU3Y5N1Z5ZWJVMU9Xa3F2UzZ5Rl",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdGdKZ1JZa0J3RWdxc1c2NGZfazV3WVU2aG04SS1zZzNZVEtFVE5OMUNSYmxuTmJwcjNnWHN3TDJibU9RZm1veXluV054NzB5R3p6Z3JGdHVvZGRoU3Y5N1Z5ZWJVMU9Xa3F2UzZ5RllWdWpKZGk5LVpZbGplYnN6RXVncjFfUjk5c3RzYg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-23-015",
+    "date": "2026-12-23",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Corporation (PH.VI) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OOGViS3JQZWRmVEFZX0Z1ZWhaN2IwSGxmeVBuNnlsRmZqUUpwSkNKOUkwMXltMzhlY1B3dUJ1UWpMYWZsSGZKa2xNRmdTRVNDaU0wN0NVd1c2emNPRzY4d0FKNA?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OOGViS3JQZWRmVEFZX0Z1ZWhaN2IwSGxmeVBuNnlsRmZqUUpwSkNKOUkwMXltMzhlY1B3dUJ1UWpMYWZsSGZKa2xNRmdTRVNDaU0wN0NVd1c2emNPRzY4d0FKNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-23-016",
+    "date": "2026-12-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027? - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1hFc25VSGpvXzgxOU0xVXpoMHlQWHJ5V3hFczdfLXNWZUlBc1B5MGNOWG1oc240SDNObmlIek9oZm9oQXRNSnlzREZ0LWFjSDRXZmRnX0FvQ05JeTV1VXF0Ni1CRzUyc2prclE4am",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1hFc25VSGpvXzgxOU0xVXpoMHlQWHJ5V3hFczdfLXNWZUlBc1B5MGNOWG1oc240SDNObmlIek9oZm9oQXRNSnlzREZ0LWFjSDRXZmRnX0FvQ05JeTV1VXF0Ni1CRzUyc2prclE4ampDY1JnbFJLOFU3SDkwa2dOMU44VVg0M1Q4Y2lCd0czaGJmeXgwd1FwdlAyR25ZUmhtbUF6em84RWR3ZHdiQkxkSXNkaUdjZDVSZ3BlWHNLYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-23-017",
+    "date": "2026-12-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is Too Much Of Your Money In Caterpillar Stock? - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDZ2T0tIS1BEaXdRMXZTT0RBTlh3Wmc5R1dhbzNFSHp6MmpyQ3o5RnJYX0JkWG1qazcyVkdmeXpSQXFPcGM2dEQyQXJQR2pYUDloMWpOUGlrUmZhT2EzU3NKTkN0anlidEU1XzhUMV",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDZ2T0tIS1BEaXdRMXZTT0RBTlh3Wmc5R1dhbzNFSHp6MmpyQ3o5RnJYX0JkWG1qazcyVkdmeXpSQXFPcGM2dEQyQXJQR2pYUDloMWpOUGlrUmZhT2EzU3NKTkN0anlidEU1XzhUMVFBUU8tLVpjSkZtRDZJVk90aE5QUVBqb3gyeVVIMkVQTlNRT2d4Wm0zNXZtWDRZdEc3VEZyeWpOcXBvQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-23-018",
+    "date": "2026-12-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027? - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS3FfTC10MWc0UmIzOHgybWdsSkswcjBKZkRPUi1VRkNIcEpiM2tUM2pwNGlXb0xyZU9tanVQVzhhNnZ4UENQY2JYT0I3dWJHbGtTRkZ4RURMbXBYTnhwOEs4TlR4VTN1dENDTWg2ej",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS3FfTC10MWc0UmIzOHgybWdsSkswcjBKZkRPUi1VRkNIcEpiM2tUM2pwNGlXb0xyZU9tanVQVzhhNnZ4UENQY2JYT0I3dWJHbGtTRkZ4RURMbXBYTnhwOEs4TlR4VTN1dENDTWg2ejZsbHBnQ1JzWGxoeEV1UnhaNTcwM3MxclByRTVyckNUcTNYRjhwT1pSaTBmUzdjZV9KRmpOazJzaFY4eV9lUFZydmk1N1lESEFLNHQ3N2laWFMwbW5nTGxfRnloRnVqWC1NU29GVWJhalZwc2JVM2FoX0FCWEJGZEpkVzNV?oc=5",
         "type": "rss"
       }
     ]
@@ -838,6 +1106,47 @@
       {
         "name": "google_news_industrial_automation",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDSU5fMnFsQ19zV2RSblNuZ0otdHVSVU82U2I5M1FJUDdBYUVkOWNLSFk0SUVtdldQLXY5MG1ueEszbHluOVY4YjBHOVpGN25oUGtzMzBQY1pBVGcxZklEVTFIRXllY1dvX0Z0RWJHcjNMUdIBckFVX3lxTFBDSU5fMnFsQ19zV2RSblNuZ0otdHVSVU82U2I5M1FJUDdBYUVkOWNLSFk0SUVtdldQLXY5MG1ueEszbHluOVY4YjBHOVpGN25oUGtzMzBQY1pBVGcxZklEVTFIRXllY1dvX0Z0RWJHcjNMUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "delta-2026-12-22-032",
+    "date": "2026-12-22",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics (Thailand) (DELTA-R TB) — Stock Analysis, Research, Financials & Analyst Views - Smartkarma",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWxuYXg0bHR1bGMxOTJfazY1amhFeDBQUkcwVThfRy1FRjZ6bndtaGpfMjAwc0IxZS10cE1JYVNNMFpQaFFFUVk5ME10MURnWnp3WVJKZnhoNHZGUzNkS2d3YmJxWHk3X0k2VkVqV1",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWxuYXg0bHR1bGMxOTJfazY1amhFeDBQUkcwVThfRy1FRjZ6bndtaGpfMjAwc0IxZS10cE1JYVNNMFpQaFFFUVk5ME10MURnWnp3WVJKZnhoNHZGUzNkS2d3YmJxWHk3X0k2VkVqV1BKN0U4cDhiNGloYUFBNmhKZ3EtVkhVd3NO?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-22-033",
+    "date": "2026-12-22",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "neutral",
+    "title": "Here's Why Caterpillar (CAT) Fell More Than Broader Market - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1huVUFfalkwUzltX2xmLVBKd3M4QWx6WnJwVXhVUWFFZ1JHSVdFNW1NVWliYXBpb2thb05kbGVZaVQyLWRPUUtHWWpHbTB2cHZ2UFNEbjRKLTlKT20zQkVISURNVlljWG4zVmxtM0",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1huVUFfalkwUzltX2xmLVBKd3M4QWx6WnJwVXhVUWFFZ1JHSVdFNW1NVWliYXBpb2thb05kbGVZaVQyLWRPUUtHWWpHbTB2cHZ2UFNEbjRKLTlKT20zQkVISURNVlljWG4zVmxtM0luU3h6X09kbl9JNmo3aDlCVnFmWHVjSmR0TkE?oc=5",
         "type": "rss"
       }
     ]

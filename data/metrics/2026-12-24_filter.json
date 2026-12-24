@@ -1,0 +1,16 @@
+{
+  "total_raw": 366,
+  "dup_title": 221,
+  "no_date": 0,
+  "too_old": 120,
+  "gate1_fail": 0,
+  "gate2_fail": 10,
+  "passed": 15,
+  "gate2_samples": [
+    "Delta Electronics (Thailand) Public Co. Ltd. Market Cap – SET:DELTA - TradingView",
+    "Delta Electronics Makes VORTEX and Searchlight Cloud Integration Available Across Asia - TradingView",
+    "Energy access is about opportunity",
+    "Mitsubishi Electric nears first data center reference case in Brazil - BNamericas",
+    "Mitsubishi Electric invests in Starlab Space station venture - StreetInsider"
+  ]
+}
