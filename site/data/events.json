@@ -1,5 +1,64 @@
 [
   {
+    "id": "mitsubishi_electric-2026-12-25-001",
+    "date": "2026-12-25",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric (ADR)(MIELY) Stock Price Today | Quotes & News - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxNNkpDQUtJaFU3STlUamk2aHUzNVFDTDQxY0lvNlFMeU9iZDNFUWNGek5Gb0g0bDdaTjlTWjVzQzYyakhENm1Sd3QzZFFlQlE3SHhKZlU1amo0Z2ZUdTV1RkRnLU9TOHJnZnhPeklLbn",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNNkpDQUtJaFU3STlUamk2aHUzNVFDTDQxY0lvNlFMeU9iZDNFUWNGek5Gb0g0bDdaTjlTWjVzQzYyakhENm1Sd3QzZFFlQlE3SHhKZlU1amo0Z2ZUdTV1RkRnLU9TOHJnZnhPeklLbnBTWHdHQVN1SzNWenliOGpZX1poQ200cDR0bXdRSjkyZkFPSjZvTXprMlctY1MtVk5TYmdJWkFGcHVHNjRhUlJtQjczRjlaNzRaUzhFT1lnY20xSDZlaFh1TElYQUtfc29Fd0FkMDJnbWdITWFRVmNzVVV3ZlVUYnp0cXJpbFVjeXUtRE5wYlJfUTBVT0U5Z3d5SUVaTVRjNlBvODZpQ0dJNUliVzl1bmpQTWlTVC1nQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-25-002",
+    "date": "2026-12-25",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Parker Hannifin (PH) Up 0.2%: GF Value $830.76 vs $955.70 - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdlQzdnVEZnZnX0pIZWV6S3g3Z1pWTzhKdnNEdW5LS1Q4STA2N2lWUGlmdFZ4eXB2RllQQXRiQlRLdlNmTW5Oc3Jmc3RlWUJrSW1Oa0I4Q3FnSnQ5VlpxdXY0ZXdpS0pJcE00ZjNPOT",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdlQzdnVEZnZnX0pIZWV6S3g3Z1pWTzhKdnNEdW5LS1Q4STA2N2lWUGlmdFZ4eXB2RllQQXRiQlRLdlNmTW5Oc3Jmc3RlWUJrSW1Oa0I4Q3FnSnQ5VlpxdXY0ZXdpS0pJcE00ZjNPOTNLMk9rLUYtV0c0d2hEbnMzQmFGVmJ3aUE2VjhhSWxMVF8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-25-003",
+    "date": "2026-12-25",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Caterpillar (CAT) Could Be a Hidden AI Winner as Data Center Demand Surges - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTdXWjdRUUprNXpDckRyR0VBd2hDV2ttaG1pWXFkNC0zWlIzTElyNXJRdUNKelIwZFJwbjlrVkcxNnBmZGlnTU1JcExSOUVQZVA3YzJhWm90aTgwOEI3YVpxVmNzTXd3QVJZcVIxUz",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTdXWjdRUUprNXpDckRyR0VBd2hDV2ttaG1pWXFkNC0zWlIzTElyNXJRdUNKelIwZFJwbjlrVkcxNnBmZGlnTU1JcExSOUVQZVA3YzJhWm90aTgwOEI3YVpxVmNzTXd3QVJZcVIxUzYyWjNOVmxuUjBFUkNzd0pGM2p6TE44el9PTXZHMWgwRnlkaUE3U1ViYUFTQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "delta-2026-12-24-001",
     "date": "2026-12-24",
     "companies": [
@@ -120,6 +179,113 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0hKQ19CUmRaaWVDZktGVEtzTGUydTAxbmdOeHpBWklseVk5aHVaQThMWUdpbWJWWFV6OEFLTFVDX2hrckwyYWlKd293ZkRTOThZZ2xSVk9QbmJUWENQbDBGMTdfWVQtaTNaZmNqaUx4YlJmUlZGUzA1WGlIdHF0RnE0SFVLMllrX1FheEs1NWJhaGNjblBPdTNreXo5MHRoTDNrdjFPa2ZCQ0RCaFJCdzVTWjNMM1VodzljdDFVUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hiwin-2026-12-24-007",
+    "date": "2026-12-24",
+    "companies": [
+      "hiwin"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chip-Control Concerns Loom, but Hiwin and Taichung Machinery Say Orders Stretch to Q3 Next Year and Demand Has Not Slowed - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBDbFNzeXhLYmlaUlM3c05naGNuNG83RFNySUZnMjZpbFE5OW5uT2Z0Y3NNTnZLeFR2U0JFcm9SQmt3RmFoTUcwWjlaQXM5VG80ZUxrMkhENVdFbUtuay1XRmcxSXZDaDd6M0xCdmpBYl",
+    "sources": [
+      {
+        "name": "hiwin",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDbFNzeXhLYmlaUlM3c05naGNuNG83RFNySUZnMjZpbFE5OW5uT2Z0Y3NNTnZLeFR2U0JFcm9SQmt3RmFoTUcwWjlaQXM5VG80ZUxrMkhENVdFbUtuay1XRmcxSXZDaDd6M0xCdmpBYldKbURfUGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-24-008",
+    "date": "2026-12-24",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker Hannifin Stock Leads Industrial Picks Tied To US China Trade Truce - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMUFEckZXdElHY0tRRktEVzFNSFo0T2NzWWhTTXFUcGZoRGZnOElTM0hCOWdCektvUHBwX0dQU0l6cHZpR1ZyekJtY2xJOWREblBxOTFKSDBVcDRPblNnYm5vdFh2cXRWeTFqSmh4Wl",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMUFEckZXdElHY0tRRktEVzFNSFo0T2NzWWhTTXFUcGZoRGZnOElTM0hCOWdCektvUHBwX0dQU0l6cHZpR1ZyekJtY2xJOWREblBxOTFKSDBVcDRPblNnYm5vdFh2cXRWeTFqSmh4WlhrUlpvNE00aE1QWV90NGY2LUJXMFV5bmQ0SkxXTzFwQklPd2JBRzBINTgyeDFINTFwTTlsTTVnel9Cbm1mZ1RTNjhQbWREY25HYUt3VC02RVhoVldlWjJUNTNIMFhFRWQx0gHWAUFVX3lxTFBvcjQ4OU5qaTNCYkF5ZkdmUERDblBfSTNrOUNEc3h0T09mWGRhaGx4d3VuOHEyX1BZUXlVa0tjU29XREZ1NHk3Yk1ENjE3dTFaSU5Wck10U05LYmo1ajg2WTc1ZXBYZF9XWENSQmtzajRDaTN4Zm5xWml0T3B0Q1JyY3RINEJiSkcwbVRPXy0tUEtzSFlBVDBHekhOSlFicVZsd1hEckxSbkk0YXVGdVQ1RExwVXVDRTNfLUlrZnhvWmNkNldEdHZMZGN3OGlzX2xzWk1VZVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-24-009",
+    "date": "2026-12-24",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "earnings",
+      "guidance",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Corporation (PH) Stock Forecasts - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHQ3Y081NUVFM0Z6cW9GRF9HR29KSlhzamFjRjllTUdybFdsbC01OHFTcDZFeGVCZVR6RFk4V3NtSURXMVNNN3ljV1NBaGptVThTamJMSnZvbTZhZDFQMUlIR1lSLWxHbjlSRjdvYU",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHQ3Y081NUVFM0Z6cW9GRF9HR29KSlhzamFjRjllTUdybFdsbC01OHFTcDZFeGVCZVR6RFk4V3NtSURXMVNNN3ljV1NBaGptVThTamJMSnZvbTZhZDFQMUlIR1lSLWxHbjlSRjdvYUllSXBzQ0hsX0hpekExM2hjZ2dLMG1rX28xZ0pFY2VB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-24-010",
+    "date": "2026-12-24",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Zacks Analyst Blog Highlights Caterpillar, Komatsu and Deere & Co - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPckJWb1MzUkhuelppNk1EVHZ1SXFLQkxNdURHaEVMY1RfQ2NoX2Fyb09ELWJtOThGRzg0Qmg2Qzg0RUFBYllyVFV2Q2pSUmRnRTlPUExLWmdNVjJ0X0NabUEwMkhPeWo2SFpsREdLT0",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPckJWb1MzUkhuelppNk1EVHZ1SXFLQkxNdURHaEVMY1RfQ2NoX2Fyb09ELWJtOThGRzg0Qmg2Qzg0RUFBYllyVFV2Q2pSUmRnRTlPUExLWmdNVjJ0X0NabUEwMkhPeWo2SFpsREdLT0xNekNpbnZKeW9LaFBSM3h1amhjZk1ycTBrRnZpV1JnSC0yNlVrcDV1OWdxbnZiWi05YUNuaXpNYzM1QUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-24-011",
+    "date": "2026-12-24",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Is Caterpillar (CAT) Overvalued After 0.4% Rally? - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYURPZGowSl9ycFJka2JzWjBKRXB5VXZFaDlaTTJOXzJmOEE1aHBkYkJzLUhzRlNnWFVpODVHd1pNM1hhQ2h4NVJBY1lIYkREYS1wMzdjTU9PSWJjdldvSGNVSWlYd2dfMkpySW9CQj",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYURPZGowSl9ycFJka2JzWjBKRXB5VXZFaDlaTTJOXzJmOEE1aHBkYkJzLUhzRlNnWFVpODVHd1pNM1hhQ2h4NVJBY1lIYkREYS1wMzdjTU9PSWJjdldvSGNVSWlYd2dfMkpySW9CQjJfTV9VQXkyVlRTYVI2UnY2WGQzNm1ZcmlvVjVj?oc=5",
         "type": "rss"
       }
     ]
@@ -482,6 +648,110 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS3FfTC10MWc0UmIzOHgybWdsSkswcjBKZkRPUi1VRkNIcEpiM2tUM2pwNGlXb0xyZU9tanVQVzhhNnZ4UENQY2JYT0I3dWJHbGtTRkZ4RURMbXBYTnhwOEs4TlR4VTN1dENDTWg2ejZsbHBnQ1JzWGxoeEV1UnhaNTcwM3MxclByRTVyckNUcTNYRjhwT1pSaTBmUzdjZV9KRmpOazJzaFY4eV9lUFZydmk1N1lESEFLNHQ3N2laWFMwbW5nTGxfRnloRnVqWC1NU29GVWJhalZwc2JVM2FoX0FCWEJGZEpkVzNV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-23-019",
+    "date": "2026-12-23",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric invests in Starlab Space to target post-ISS commercial resupply - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1E0S3NlVW1wMTNyQm5qWVptT3ZlZ0p4czlreWljZDNveV9wODFBZjBjTnpxa0tyanlRWVFNSWYwUTZiYV82aHNIRXBTSkJsTUxUOVMxWUFnSTN0aFg4NWVHYjRHNGdocWlQa0tLQ0",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1E0S3NlVW1wMTNyQm5qWVptT3ZlZ0p4czlreWljZDNveV9wODFBZjBjTnpxa0tyanlRWVFNSWYwUTZiYV82aHNIRXBTSkJsTUxUOVMxWUFnSTN0aFg4NWVHYjRHNGdocWlQa0tLQ0tmQlkzbkFBdV8xeXNSQ1hCWW1iNl9SVEtPS19xTFNzbl8wVnM0Q0tadXN2eXJoY0NuWVZQSmk5QTlNLUNpNS1yWW0yQWwzX25PLUJEcDF3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2026-12-23-020",
+    "date": "2026-12-23",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "neutral",
+    "title": "Parker-Hannifin Corporation (PH.VI) Seasonal returns chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mSF94VnpxMDhESzdfZzVHSmNVa3EwbFgwZDR1OTd1VzIxODVxOW00MjA1SVhTNWxUdEtyLTI3dzlTMFJfaTZjUDBXc21NWnhWNF9JMThKcmhlYWU4Vm5wZ1FjMA?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mSF94VnpxMDhESzdfZzVHSmNVa3EwbFgwZDR1OTd1VzIxODVxOW00MjA1SVhTNWxUdEtyLTI3dzlTMFJfaTZjUDBXc21NWnhWNF9JMThKcmhlYWU4Vm5wZ1FjMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-23-021",
+    "date": "2026-12-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3ZYQ2IyV1pwYzYtMERuLU5rWEpXLTNXNU1Rcm85LUFuSTYtdjFBWkQ1ckJCNTVMU1pQc3N1ekpoN0pVRjVTMWFkRUlQVTJ0NXJOcWdsb29oall6bWxZMENhZ0U4dWszVWZQQTI5cG",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3ZYQ2IyV1pwYzYtMERuLU5rWEpXLTNXNU1Rcm85LUFuSTYtdjFBWkQ1ckJCNTVMU1pQc3N1ekpoN0pVRjVTMWFkRUlQVTJ0NXJOcWdsb29oall6bWxZMENhZ0U4dWszVWZQQTI5cGtfWFB2RVdmcXVqYjFRVU84VDFJbEJuTWxJeERhY2ItNUxERHhpV1JPSmlPTktqeEtDWVhoSHBB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-23-022",
+    "date": "2026-12-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Stock And 2 Industrial Equipment Picks For The US Investment Boom - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2VBSURPY0VrUW1qSDVRYlJzTlJrYzRVTnVnOFpCTTc4RkxUbS1vZXdHX0lKbWZkVEtfdS1TMm81cHRxYXkxUkhJU2dhMDAyYUpoQ1AxTk9GWEszUzlEQUpNVWlMZms5dFlzaDU3eX",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2VBSURPY0VrUW1qSDVRYlJzTlJrYzRVTnVnOFpCTTc4RkxUbS1vZXdHX0lKbWZkVEtfdS1TMm81cHRxYXkxUkhJU2dhMDAyYUpoQ1AxTk9GWEszUzlEQUpNVWlMZms5dFlzaDU3eXlxcGFuOVhwdlBSQUgtUktSTHBGZDZndmd6ZFJPZGZrNjllRzg2ejczZUkwS3RkTG4wZ2NpaXlhVGQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-23-023",
+    "date": "2026-12-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUFIdWFXN0RIcjJ3ZmwtNzVCcnZ0RW55TjVrYnRSUzNHVlI4M2R0UmpDalBlcG0zVUE5Mll0Y2EzOW95VlI4djhSeVZ1MUJTUTd2MG1ISHRmUFVraFRkT2o5dmdDdkJWblF6cEZJOU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUFIdWFXN0RIcjJ3ZmwtNzVCcnZ0RW55TjVrYnRSUzNHVlI4M2R0UmpDalBlcG0zVUE5Mll0Y2EzOW95VlI4djhSeVZ1MUJTUTd2MG1ISHRmUFVraFRkT2o5dmdDdkJWblF6cEZJOUN5bklrTlZkVG1NU0hDNlM3SnhTVTVoMkJHNG12Q2JYN1ZKRldjVFBJ?oc=5",
         "type": "rss"
       }
     ]
@@ -1441,6 +1711,25 @@
     ]
   },
   {
+    "id": "unknown-2026-12-21-015",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taiwanese Machinery Firms See Limited Tariff Hit - SME & Entrepreneurship Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0yRGJVeWFvYUdTZWdlaTFoMm5zTFI0XzkxYmpnTWF4U2ZMdUFuQ3BpTWMxVXE5bW00UnJjMm9rblpqX080RTdWZjZXUXNBTDVfR1dkQXBubGJGejg5SXA5Ymp0NjFfRFBhbFhLYTdHT0",
+    "sources": [
+      {
+        "name": "goodway",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yRGJVeWFvYUdTZWdlaTFoMm5zTFI0XzkxYmpnTWF4U2ZMdUFuQ3BpTWMxVXE5bW00UnJjMm9rblpqX080RTdWZjZXUXNBTDVfR1dkQXBubGJGejg5SXA5Ymp0NjFfRFBhbFhLYTdHT0dVcDBw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "parker_hannifin-2026-12-20-001",
     "date": "2026-12-20",
     "companies": [
@@ -1543,6 +1832,27 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNVgteDdfNVJreVlJV3BPWnhSVDJlMTFZQzFXcV80QTZtTEo5VFNfWjhwVkRxZDJMU3o5U3cwbVQ0MzZyLXJnNDNreGduRmowdm9XTEo2OGNPNld6WUY2QnJrOU1DT2liYVVlUU53bHVSejNuNU1mY3A0Y0xDbThOUE1HTThoYjlvTWRBeFM5QnROQXBCUTNXOWFuUDlTMmRDRk9tY0lQU1dLaTVkQWR6c1BZSkVjeHJ5a3EwWXRGbFBnUXVlZl83Q3NjWG1CUXgyXzBjWHg1aU9jLUEydkJNYzBid3h6Xzk3RmQtU3BCQ1ViTC1mTjdRWE94c2IzdG8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-20-006",
+    "date": "2026-12-20",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "20261219 Mitsubishi Electric FIS Nordic Combined World Cup Ramsau - Reuters Connect",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZXN4MVVjbzZJVXdydGhkaEpuX2NFTF9aWG5RSVhqS0tRS3lvUnhOeV9XLVpIYlY0SE9fLWw2dk51TGQzX0phMDNmMGxBLVVoT2dHejB2cDdfNW12eUp0WkxqbnJQNUFkMkd1STlKWG",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZXN4MVVjbzZJVXdydGhkaEpuX2NFTF9aWG5RSVhqS0tRS3lvUnhOeV9XLVpIYlY0SE9fLWw2dk51TGQzX0phMDNmMGxBLVVoT2dHejB2cDdfNW12eUp0WkxqbnJQNUFkMkd1STlKWGVWY296WFl0Z2twTnZuQzJQQzg1emRTaWhYZ0U5Vm05dUdhelFiNk1Jcl9UdDZFblpyaEZFclk3YVAtWlNsckowbWhDSWRKckdWTXZITEw3UE9TRnZIMFhxMVVBUUFaWTgwWEZGMy1qXzJ2RGVwbVE4b0xzRXJJYVA4SEoyZlMxdTk3UjR6SFFJ?oc=5",
         "type": "rss"
       }
     ]
@@ -1768,6 +2078,27 @@
       {
         "name": "itw",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFdHYkdrd3hGX1ozZFZsdmZYSjRFQ1NvTmI3OUc3RkliY1o0UnlRTVBrbDdlSFpfNkxfdmVMSEtDSTRKWjB0YnhyNG5SbEVidEZqalNCY3lLamVMbi1vUGVXVTdPbkZKbkNrak1LV3NlQXktMDF6MFhDSDFzcUE0SjkzbWdiOGoz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-19-012",
+    "date": "2026-12-19",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Licensable picture: Mitsubishi Electric Corp's President and CEO Sakuyama attends a news conference at the company's headquarters in Tokyo - Reuters Connect",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwNBVV95cUxQNzhHa3hnNmJKZUgxYkpxQWtzcklwOGZoSVJTVXJuNzZPQm1WYjlkaGhqdjZsY3ljcEVkaFl6NWprY3BhT09sZUUtOWo1b2U1VzlZN0JzX1FXUDFPbkxOZGxwOExFNU9lZE5lWFRaYl",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNzhHa3hnNmJKZUgxYkpxQWtzcklwOGZoSVJTVXJuNzZPQm1WYjlkaGhqdjZsY3ljcEVkaFl6NWprY3BhT09sZUUtOWo1b2U1VzlZN0JzX1FXUDFPbkxOZGxwOExFNU9lZE5lWFRaYld5T2dZRnR5ZnkweVRSX1dhYzFraW52QUVPdl9MQmpRUVptbERCN0xQdTVCckJyMlZlN2pES0ZvM0JROUZCa01vbkNUaWZMYUxIMzdtUTlkUGdkM25KQy1RdHZtUWVKQ2xhT1Z5N3pQWGlpZFJtQmFlZGFNemNPSU9qNVZxa3g5OUpBUDdfOTFPSTZ2b2VJYVNBWUJwMHh3aGJ3MW5rTS1iak9KaDJuRU5yMm9YYTZOV3ZNWThBcU44cWFGMkRsd3pMb210c0RZdHpBR2FyT1ltdVNfczNTdE1Wc3R0c2lzZEZLeC1jRW9YVXZfamt0VjRKcFFjUFpvdTdwc1VFa1p4SWtOYjZ6c3ZYZDB1a2xIcHdhMXNHc3J6M09QVWljLWh5VGFGSTlybw?oc=5",
         "type": "rss"
       }
     ]

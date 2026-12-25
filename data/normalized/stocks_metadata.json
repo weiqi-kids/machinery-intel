@@ -7,8 +7,8 @@
   },
   "thk": {
     "earliest": "2001-01-04",
-    "latest": "2026-12-24",
-    "count": 6467,
+    "latest": "2026-12-25",
+    "count": 6468,
     "history_complete": true
   },
   "airtac": {
@@ -19,8 +19,8 @@
   },
   "keyence": {
     "earliest": "2001-01-01",
-    "latest": "2026-12-24",
-    "count": 6470,
+    "latest": "2026-12-25",
+    "count": 6471,
     "history_complete": true
   },
   "delta": {
@@ -31,8 +31,8 @@
   },
   "fanuc": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "siemens": {
@@ -61,38 +61,38 @@
   },
   "mitsubishi_electric": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "dmg_mori": {
     "earliest": "2001-01-04",
-    "latest": "2026-12-24",
-    "count": 6467,
+    "latest": "2026-12-25",
+    "count": 6468,
     "history_complete": true
   },
   "okuma": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "amada": {
     "earliest": "2001-01-01",
-    "latest": "2026-12-24",
-    "count": 6470,
+    "latest": "2026-12-25",
+    "count": 6471,
     "history_complete": true
   },
   "makino": {
     "earliest": "2001-01-01",
-    "latest": "2026-12-24",
-    "count": 6470,
+    "latest": "2026-12-25",
+    "count": 6471,
     "history_complete": true
   },
   "jtekt": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "tongtai": {
