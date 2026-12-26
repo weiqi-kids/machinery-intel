@@ -1,5 +1,108 @@
 [
   {
+    "id": "unknown-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Stock Exchange of Thailand - The Stock Exchange of Thailand - SET",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUndDSDJrNG9yUVBUZ01od3N2ZUFMdTBwa003ZnU5ZENnX3JjdDBKbHBiaVpxLXRzcm9RZU0zZEVUV082TzFRdE5MaktmcmlFa0hIODQxQ2JvWDhVN3lsS0Y0dVRxWUlwUENRcnhkWU",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUndDSDJrNG9yUVBUZ01od3N2ZUFMdTBwa003ZnU5ZENnX3JjdDBKbHBiaVpxLXRzcm9RZU0zZEVUV082TzFRdE5MaktmcmlFa0hIODQxQ2JvWDhVN3lsS0Y0dVRxWUlwUENRcnhkWUtzbUlrUjZ0bWU3M3BfekotU1NMbkYteDZIN2hkRFRBQXBhNTYyeFVhTUFXOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi_electric-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric Invests in US Starlab Space, to Enter Post-ISS Resupply and On-Orbit Services Business - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE0tVS1nUFNnaVVXOFVTYU9ESmVvb2kxQjNWd05GdUt1ck1mSm1FLVY2eXRZOVpPZ2xnQTNaeVVSZDJlOW5CMHM2M3JzLUR6cS1mRFVEZGRUNVd0Z3dkT0gwNFF6UlNnM2ZycHZ0RGxMWk",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tVS1nUFNnaVVXOFVTYU9ESmVvb2kxQjNWd05GdUt1ck1mSm1FLVY2eXRZOVpPZ2xnQTNaeVVSZDJlOW5CMHM2M3JzLUR6cS1mRFVEZGRUNVd0Z3dkT0gwNFF6UlNnM2ZycHZ0RGxMWk9HRnEyd2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-26-003",
+    "date": "2026-12-26",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar: I'm Downgrading, Though Gas Compression Has My Attention (NYSE:CAT) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3NxV1ZiamhYN3VKcDlDcnA1TXF2cFRKMjJyMHRpcEJZRVd2VWoxRzFhWDNDUmNlMUdqeXlCcHVBS2xpa2IxQ2tpdUZ4ZkpBV21YbTBQTmM3Y2Z5aGotOTRSZm9IYmdxMGtmRlVyRF",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3NxV1ZiamhYN3VKcDlDcnA1TXF2cFRKMjJyMHRpcEJZRVd2VWoxRzFhWDNDUmNlMUdqeXlCcHVBS2xpa2IxQ2tpdUZ4ZkpBV21YbTBQTmM3Y2Z5aGotOTRSZm9IYmdxMGtmRlVyRFpTZV8wLW5GSjZsczdPU0dSQ2JRQVBCOUl3NF85T2F2ajRSdVU1eDZKUzFYeFlla2hyMFA3SFVxVG50ckk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-26-004",
+    "date": "2026-12-26",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar (CAT) Deepens Its AI Machinery Push - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0hSTkExdjg2MkVPV1A3ZEgzak1KRXNPNFhjeW5hck9RbUZrUmR4UVhQc1pGeU10Ym04dVVjSmctYkdoNW5JWk1fR01nV3Q3RFhMWEliOEpqM25TRDNiNlZnY0YtbVNaUE5BeThEaE",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0hSTkExdjg2MkVPV1A3ZEgzak1KRXNPNFhjeW5hck9RbUZrUmR4UVhQc1pGeU10Ym04dVVjSmctYkdoNW5JWk1fR01nV3Q3RFhMWEliOEpqM25TRDNiNlZnY0YtbVNaUE5BeThEaEtHSUJfYUt3OE1nNnpoWmpyNlpjV2dvNFVkbzJhOEVYbHdGeU1QcU1HWW9wZUZXZzNLY3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-26-005",
+    "date": "2026-12-26",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Should Record Q3 Results Require Action From Caterpillar (CAT) Investors? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQUThnNmlmSzA5SzBOZURxOVNBR2lKSDRBc0lEY181TW5YX1k4UG9uT2NZdUpvZUM3ODJETFpFa0NMMzROcFAtU3hNM3F1YXh3d3lYUVNPYm5jOHJvYl8xNzN3SzRLdTRFUmVFT1dDZ0",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUThnNmlmSzA5SzBOZURxOVNBR2lKSDRBc0lEY181TW5YX1k4UG9uT2NZdUpvZUM3ODJETFpFa0NMMzROcFAtU3hNM3F1YXh3d3lYUVNPYm5jOHJvYl8xNzN3SzRLdTRFUmVFT1dDZ0dDQ2tLenJWZDZvTUxQXzNTS1htdE9JWHV5eGVNT0pGVS15bi1RUERYT3dyT1B4QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "mitsubishi_electric-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [
@@ -54,6 +157,26 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTdXWjdRUUprNXpDckRyR0VBd2hDV2ttaG1pWXFkNC0zWlIzTElyNXJRdUNKelIwZFJwbjlrVkcxNnBmZGlnTU1JcExSOUVQZVA3YzJhWm90aTgwOEI3YVpxVmNzTXd3QVJZcVIxUzYyWjNOVmxuUjBFUkNzd0pGM2p6TE44el9PTXZHMWgwRnlkaUE3U1ViYUFTQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hiwin-2026-12-25-004",
+    "date": "2026-12-25",
+    "companies": [
+      "hiwin"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "HIWIN Technologies Corp. Market Cap – TWSE:2049 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE42dUt1NWp5b0l6ODY5eTVZSi1BVlkzUUdOVjd5SHk2REFhTTZmRW9nVVRJd1R6Q3ZsYzUzQXhiN25qRmt2RjA3UkdKY2NrQmFXdjkyeTRLNTVfMjNEbWJXUlNUdldyMUI4eGVSdXluT1",
+    "sources": [
+      {
+        "name": "hiwin",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42dUt1NWp5b0l6ODY5eTVZSi1BVlkzUUdOVjd5SHk2REFhTTZmRW9nVVRJd1R6Q3ZsYzUzQXhiN25qRmt2RjA3UkdKY2NrQmFXdjkyeTRLNTVfMjNEbWJXUlNUdldyMUI4eGVSdXluT1hDc0FUN0pR?oc=5",
         "type": "rss"
       }
     ]
@@ -286,6 +409,27 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYURPZGowSl9ycFJka2JzWjBKRXB5VXZFaDlaTTJOXzJmOEE1aHBkYkJzLUhzRlNnWFVpODVHd1pNM1hhQ2h4NVJBY1lIYkREYS1wMzdjTU9PSWJjdldvSGNVSWlYd2dfMkpySW9CQjJfTV9VQXkyVlRTYVI2UnY2WGQzNm1ZcmlvVjVj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-24-012",
+    "date": "2026-12-24",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "The Zacks Analyst Blog Highlights Caterpillar, Komatsu and Deere & Co - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnF4SUd4YnlmemZIZWRHTmlGZHlOdEhLcm9PczdVejhzeWVJSnp6aDFMNU9wTkpoQ3ZTU0p5US1SUTZpZFBkRnZKREhjdG04djk0OElmbVlIem9wdERrcDhrUWZRS2RUa05VYjZpZm",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnF4SUd4YnlmemZIZWRHTmlGZHlOdEhLcm9PczdVejhzeWVJSnp6aDFMNU9wTkpoQ3ZTU0p5US1SUTZpZFBkRnZKREhjdG04djk0OElmbVlIem9wdERrcDhrUWZRS2RUa05VYjZpZmdZaXVoWHh6MUFabjlxX05wNFZ5MVd3a3cwd2xNYXFRTkFZNVZtcVNGay13?oc=5",
         "type": "rss"
       }
     ]
@@ -1725,6 +1869,26 @@
       {
         "name": "goodway",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yRGJVeWFvYUdTZWdlaTFoMm5zTFI0XzkxYmpnTWF4U2ZMdUFuQ3BpTWMxVXE5bW00UnJjMm9rblpqX080RTdWZjZXUXNBTDVfR1dkQXBubGJGejg5SXA5Ymp0NjFfRFBhbFhLYTdHT0dVcDBw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "delta-2026-12-21-016",
+    "date": "2026-12-21",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics Launches DeltaCare360° Customer Experience and After-Sales Services Platform Across Southeast Asia and Oceania - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yOVk4b2Q1MWZuX3drUTlzWnQtVGZ2TF9tYndlUl8yakJqb2pXNlZra3lvVHRLbjA4VmFSdzc1Nlp3VmdLaUFVeTJJQnFNbkdoOEY4aXZZNjY?oc=5\" target=\"_blank\">Delta El",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yOVk4b2Q1MWZuX3drUTlzWnQtVGZ2TF9tYndlUl8yakJqb2pXNlZra3lvVHRLbjA4VmFSdzc1Nlp3VmdLaUFVeTJJQnFNbkdoOEY4aXZZNjY?oc=5",
         "type": "rss"
       }
     ]

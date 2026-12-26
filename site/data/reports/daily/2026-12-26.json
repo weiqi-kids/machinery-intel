@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:35:54.905778Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "caterpillar-2026-12-26-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Should Record Q3 Results Require Action From Caterpillar (CAT) Investors? - Yahoo Finance",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUThnNmlmSzA5SzBOZURxOVNBR2lKSDRBc0lEY181TW5YX1k4UG9uT2NZdUpvZUM3ODJETFpFa0NMMzROcFAtU3hNM3F1YXh3d3lYUVNPYm5jOHJvYl8xNzN3SzRLdTRFUmVFT1dDZ0dDQ2tLenJWZDZvTUxQXzNTS1htdE9JWHV5eGVNT0pGVS15bi1RUERYT3dyT1B4QQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-26-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "The Stock Exchange of Thailand - The Stock Exchange of Thailand - SET",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUndDSDJrNG9yUVBUZ01od3N2ZUFMdTBwa003ZnU5ZENnX3JjdDBKbHBiaVpxLXRzcm9RZU0zZEVUV082TzFRdE5MaktmcmlFa0hIODQxQ2JvWDhVN3lsS0Y0dVRxWUlwUENRcnhkWUtzbUlrUjZ0bWU3M3BfekotU1NMbkYteDZIN2hkRFRBQXBhNTYyeFVhTUFXOA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "caterpillar-2026-12-26-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar: I'm Downgrading, Though Gas Compression Has My Attention (NYSE:CAT) - Seeking Alpha",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3NxV1ZiamhYN3VKcDlDcnA1TXF2cFRKMjJyMHRpcEJZRVd2VWoxRzFhWDNDUmNlMUdqeXlCcHVBS2xpa2IxQ2tpdUZ4ZkpBV21YbTBQTmM3Y2Z5aGotOTRSZm9IYmdxMGtmRlVyRFpTZV8wLW5GSjZsczdPU0dSQ2JRQVBCOUl3NF85T2F2ajRSdVU1eDZKUzFYeFlla2hyMFA3SFVxVG50ckk?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "caterpillar-2026-12-26-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar (CAT) Deepens Its AI Machinery Push - Yahoo Finance",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0hSTkExdjg2MkVPV1A3ZEgzak1KRXNPNFhjeW5hck9RbUZrUmR4UVhQc1pGeU10Ym04dVVjSmctYkdoNW5JWk1fR01nV3Q3RFhMWEliOEpqM25TRDNiNlZnY0YtbVNaUE5BeThEaEtHSUJfYUt3OE1nNnpoWmpyNlpjV2dvNFVkbzJhOEVYbHdGeU1QcU1HWW9wZUZXZzNLY3c?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "mitsubishi_electric-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mitsubishi Electric Invests in US Starlab Space, to Enter Post-ISS Resupply and On-Orbit Services Business - BigGo Finance",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tVS1nUFNnaVVXOFVTYU9ESmVvb2kxQjNWd05GdUt1ck1mSm1FLVY2eXRZOVpPZ2xnQTNaeVVSZDJlOW5CMHM2M3JzLUR6cS1mRFVEZGRUNVd0Z3dkT0gwNFF6UlNnM2ZycHZ0RGxMWk9HRnEyd2c?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "automation_capex": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "caterpillar",
+        "count": 3
+      },
+      {
+        "id": "mitsubishi_electric",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "automation_capex",
+        "count": 3
+      },
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 405,
+    "dup_title": 241,
+    "too_old": 146,
+    "gate1_blocked": 1,
+    "gate2_blocked": 9,
+    "passed": 8,
+    "pass_rate": "4.9%",
+    "gate2_block_rate": "5.5%",
+    "gate2_samples": [
+      "AirTAC China Subsidiary Disposes of CN¥100 Million Certificates of Deposit at Maturity - TipRanks",
+      "Delta Electronics (Thailand) Public Co. Ltd. Market Cap – SET:DELTA - TradingView",
+      "Energy access is about opportunity",
+      "2027 Mitsubishi Electric Classic Leaderboard - ESPN",
+      "Mitsubishi Electric nears first data center reference case in Brazil - BNamericas"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為CAT、Mitsubishi Electric相關動態：「Should Record Q3 Results Require Action From Caterpillar ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Should Record Q3 Results Require Action From Caterpillar (CAT) Investors? - Y...（自動化資本支出、財報）",
+        "level": "red"
+      },
+      {
+        "text": "The Stock Exchange of Thailand - The Stock Exchange of Thailand - SET（自動化資本支出、財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

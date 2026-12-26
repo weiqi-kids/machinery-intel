@@ -1,0 +1,16 @@
+{
+  "total_raw": 405,
+  "dup_title": 241,
+  "no_date": 0,
+  "too_old": 146,
+  "gate1_fail": 1,
+  "gate2_fail": 9,
+  "passed": 8,
+  "gate2_samples": [
+    "AirTAC China Subsidiary Disposes of CN¥100 Million Certificates of Deposit at Maturity - TipRanks",
+    "Delta Electronics (Thailand) Public Co. Ltd. Market Cap – SET:DELTA - TradingView",
+    "Energy access is about opportunity",
+    "2027 Mitsubishi Electric Classic Leaderboard - ESPN",
+    "Mitsubishi Electric nears first data center reference case in Brazil - BNamericas"
+  ]
+}
