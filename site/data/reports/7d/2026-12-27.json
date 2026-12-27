@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-27",
+  "date_range": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "generated_at": "2026-12-27T14:59:07.227759Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "delta-2026-12-22-002",
+      "date": "2026-12-22",
+      "title": "Delta Electronics Brand Value Tops $1 Billion for First Time, Up 37% to Record High - BigGo Finance",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 33,
+      "last_week": 21,
+      "week_over_week_change": "+57%",
+      "sentiment_this_week": 0.06
+    },
+    "automation_capex": {
+      "this_week": 18,
+      "last_week": 9,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.1
+    },
+    "industry_general": {
+      "this_week": 29,
+      "last_week": 23,
+      "week_over_week_change": "+26%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "delta": {
+      "event_count": 7,
+      "sentiment_avg": 0.25,
+      "rank": 3
+    },
+    "abb": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "dmg_mori": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "caterpillar": {
+      "event_count": 18,
+      "sentiment_avg": 0.03,
+      "rank": 1
+    },
+    "hiwin": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 7
+    },
+    "mitsubishi_electric": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "parker_hannifin": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "airtac": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "tongtai": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "goodway": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 97,
+        "last": 134,
+        "change_pct": -27.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-21",
+      "event_count": 16,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 34,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 24,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-24",
+      "event_count": 12,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "event_count": 5,
+      "sentiment_avg": 0.2
+    },
+    {
+      "date": "2026-12-27",
+      "event_count": 2,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-21 ~ 2026-12-27）共 97 則事件，重點為「Delta Electronics Brand Value Tops $1 Billion f...」。Delta Electronics、Hiwin Technologies表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "Delta Electronics",
+        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "DMG Mori",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "CAT",
+        "reason": "本週出現 18 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,5 +1,47 @@
 [
   {
+    "id": "mitsubishi_electric-2026-12-27-001",
+    "date": "2026-12-27",
+    "companies": [
+      "mitsubishi_electric"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mitsubishi Electric mines rare earths from air conditioners - Recycling International",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnBKdkpfal9UbDdEV3BsOTgxenFlOTZFUVM5eWJEMFlTdElENFZEWC1Hc0w2eUJJRl9fNmhGLXlqZ25makk3dE5vYUVNZnE5UXpWREtJWV9pamlFUmFaZno4ekpUQVE4eEkyeHI0Wm",
+    "sources": [
+      {
+        "name": "mitsubishi_electric",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnBKdkpfal9UbDdEV3BsOTgxenFlOTZFUVM5eWJEMFlTdElENFZEWC1Hc0w2eUJJRl9fNmhGLXlqZ25makk3dE5vYUVNZnE5UXpWREtJWV9pamlFUmFaZno4ekpUQVE4eEkyeHI0WmZmblp5VlFWNkJ2NGFRNHJLdDlsQWRCbHA5S3VhZExJYVNyZzBzbTZ3REh1LTZMem0wQlBqUHhoRG9pT0xxOGhLTWNrY1ZuOHFHeTgybHUyTUhZSjY0WGRWWDdkdnhHNHMy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "goodway-2026-12-27-002",
+    "date": "2026-12-27",
+    "companies": [
+      "goodway"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Goodway Machine Corp. Market Cap – TWSE:1583 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBxbXZRd296aF9ndFZFTElHLVNVeU1jVWd6NkxJWWt4dURuQ0R3RGJVX2QyQXIwenVxOG9TMVVPUE11eVBQQTNUTWdfUG1BZVZZdzh1RmFrakV2MVY0SjFaNnNERTlmM1NCMTl2VUVkN1",
+    "sources": [
+      {
+        "name": "goodway",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxbXZRd296aF9ndFZFTElHLVNVeU1jVWd6NkxJWWt4dURuQ0R3RGJVX2QyQXIwenVxOG9TMVVPUE11eVBQQTNUTWdfUG1BZVZZdzh1RmFrakV2MVY0SjFaNnNERTlmM1NCMTl2VUVkN1BXZEl1R3B3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-26-001",
     "date": "2026-12-26",
     "companies": [],
@@ -901,6 +943,26 @@
     ]
   },
   {
+    "id": "caterpillar-2026-12-23-024",
+    "date": "2026-12-23",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Can Caterpillar's Construction Segment Drive Long-Term Growth? - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNa19hUmVyMXNDMlZzdFEzZjBiNFYta3l3ZGpoWE9BaXcwcWZlbGtLYXVFYVFHX3dpNGZaX19KVzBkTmdreFd4UjhNQXVpc25mZmZuU01FSzZSeTFqenI5WVY4MjhMX1lXMXBTOVdzQW",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa19hUmVyMXNDMlZzdFEzZjBiNFYta3l3ZGpoWE9BaXcwcWZlbGtLYXVFYVFHX3dpNGZaX19KVzBkTmdreFd4UjhNQXVpc25mZmZuU01FSzZSeTFqenI5WVY4MjhMX1lXMXBTOVdzQW1RTVliWkVwd2pNdXdiZ1ozc1EwMnlCY1h5TjRuRUtIMUszSzZGdEdB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "hiwin-2026-12-22-001",
     "date": "2026-12-22",
     "companies": [
@@ -1561,6 +1623,27 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1huVUFfalkwUzltX2xmLVBKd3M4QWx6WnJwVXhVUWFFZ1JHSVdFNW1NVWliYXBpb2thb05kbGVZaVQyLWRPUUtHWWpHbTB2cHZ2UFNEbjRKLTlKT20zQkVISURNVlljWG4zVmxtM0luU3h6X09kbl9JNmo3aDlCVnFmWHVjSmR0TkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dmg_mori-2026-12-22-034",
+    "date": "2026-12-22",
+    "companies": [
+      "dmg_mori"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "DMG MORI CO., LTD. Market Cap – TSE:6141 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBuOEktVDZnZnJwZVU5VndFWnN3LUltQ0tFazB0VE4yZXZZUm43MXpxd2pUb1QyVndNY2k3ZFpLZWpESmpPZ0c1Q09oUml3YmpVLUxNZW9pcXJRNDcySnVFd1h6ZUpuQ1hZUlp2OV9PWT",
+    "sources": [
+      {
+        "name": "dmg_mori",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuOEktVDZnZnJwZVU5VndFWnN3LUltQ0tFazB0VE4yZXZZUm43MXpxd2pUb1QyVndNY2k3ZFpLZWpESmpPZ0c1Q09oUml3YmpVLUxNZW9pcXJRNDcySnVFd1h6ZUpuQ1hZUlp2OV9PWTBTZDRSaEE?oc=5",
         "type": "rss"
       }
     ]

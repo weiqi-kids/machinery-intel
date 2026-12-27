@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:59:07.092670Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mitsubishi_electric-2026-12-27-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mitsubishi Electric mines rare earths from air conditioners - Recycling International",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnBKdkpfal9UbDdEV3BsOTgxenFlOTZFUVM5eWJEMFlTdElENFZEWC1Hc0w2eUJJRl9fNmhGLXlqZ25makk3dE5vYUVNZnE5UXpWREtJWV9pamlFUmFaZno4ekpUQVE4eEkyeHI0WmZmblp5VlFWNkJ2NGFRNHJLdDlsQWRCbHA5S3VhZExJYVNyZzBzbTZ3REh1LTZMem0wQlBqUHhoRG9pT0xxOGhLTWNrY1ZuOHFHeTgybHUyTUhZSjY0WGRWWDdkdnhHNHMy?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "goodway-2026-12-27-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Goodway Machine Corp. Market Cap – TWSE:1583 - TradingView",
+      "companies": [
+        "goodway"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxbXZRd296aF9ndFZFTElHLVNVeU1jVWd6NkxJWWt4dURuQ0R3RGJVX2QyQXIwenVxOG9TMVVPUE11eVBQQTNUTWdfUG1BZVZZdzh1RmFrakV2MVY0SjFaNnNERTlmM1NCMTl2VUVkN1BXZEl1R3B3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "automation_capex": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "mitsubishi_electric",
+        "count": 1
+      },
+      {
+        "id": "goodway",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "automation_capex",
+        "count": 2
+      },
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 408,
+    "dup_title": 249,
+    "too_old": 147,
+    "gate1_blocked": 1,
+    "gate2_blocked": 7,
+    "passed": 4,
+    "pass_rate": "2.5%",
+    "gate2_block_rate": "4.4%",
+    "gate2_samples": [
+      "AirTAC China Subsidiary Disposes of CN¥100 Million Certificates of Deposit at Maturity - TipRanks",
+      "Delta Electronics (Thailand) Public Co. Ltd. Market Cap – SET:DELTA - TradingView",
+      "Energy access is about opportunity",
+      "Mitsubishi Electric invests in Starlab Space station venture - StreetInsider",
+      "DMG MORI AKTIENGESELLSCHAFT (GILD.XC) Valuation Measures & Financial Statistics - Yahoo! Finance Can"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為Mitsubishi Electric、Goodway Machine相關動態：「Mitsubishi Electric mines rare earths from air conditione...」。主要關注主題為自動化資本支出、產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Mitsubishi Electric mines rare earths from air conditioners - Recycling Inter...（自動化資本支出、產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Goodway Machine Corp. Market Cap – TWSE:1583 - TradingView（自動化資本支出、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
