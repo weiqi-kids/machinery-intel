@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-29",
+  "total_events": 15,
+  "by_company": {
+    "delta": {
+      "count": 6,
+      "sentiment_avg": 0.0
+    },
+    "dmg_mori": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "goodway": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    },
+    "caterpillar": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "automation_capex": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 12,
+      "sentiment_avg": -0.08
+    },
+    "earnings": {
+      "count": 9,
+      "sentiment_avg": -0.11
+    },
+    "machine_tool_orders": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

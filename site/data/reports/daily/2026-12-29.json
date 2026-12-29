@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:07:20.473991Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "goodway-2026-12-29-010",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "【Goodway Machine FY2026 Q3 Earnings Call】Gross Margin Rebounds to 20.17%, Net Loss Per Share Narrows to NT$0.09; Awea's NT$1.8 Billion Order Backlog Gives Visibility Through Q2 2027 - finance.biggo.com",
+      "companies": [
+        "goodway"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "machine_tool_orders",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pNnczLTRlazR0YnowQUdVZUU4ejZHdFYxemQ5UXpfNm9pZFNTOUppbjZ4c2w5X29rak1UWTRHeWhUMU9tb2F0cElmeVJaMHNSY0t1RkpqM20zSjktSHh2bERR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "delta-2026-12-29-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Delta Electronics Thailand wins approval for US$400 million expansion - digitimes",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEE2N09VVjRaV2FVaVRxQ0VXZUx3dVlSS3RwaFRaaFJTRHdmb2dUdS1fVzhLVXg1OEFBb3M2c1Y4WUl2ck81akZpYzNNb3NoS3hHVnJ6R0hheFdrMXNnakpONUh6VmxQdnZiV0VPbkdFdWxNb3hWSjB6ZHZ0MDV1V0RiVExPcUNDWkotZERPWUM2SWZXSTBvT3NZaXQ3NkhT?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "delta-2026-12-29-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Delta Electronics Thailand Wins Thai Approval for THB 13.6 Billion Plant Expansion, Targeting 2027 Production to Capture AI Server Opportunities - BigGo Finance",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZ19ZYjR2ZndsM21pRURMN2djdlY3TmtaV21VU21MZDVMVHVDZTJnOTRldTJnZV9USHBRdVlLU21QaFQ4OFVJYWJSdHFxQW81Wk1UYnVzRG13OGNyd1JBLTJVRHVtei00Q05KOUhwTXlVbHo3a0E?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-29-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Open House Pfronten 2027 - Aerospace Manufacturing and Design",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUk1sMmdZN2ZjbXF4MTFyc3hHSHlzdVlrMmgydDlsWXpqOEQzcEt3cnFDOHhySHRQRVQwYTBCMDYzRUp3Z0QxN0ItQ3VNU3pncEpyTHV3QlozOEtFV1Z0WVM3N2p4RnlrUG1IVjFzX0VzSXpvNVk0N25wZHpZWEtpLWxXUDc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "caterpillar-2026-12-29-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Why Caterpillar Is More Than A Data-Center Power Stock - Trefis",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUjA1SnJGT3UzdGI4aU85S0RPMmZjcHZDQ1lPdG1PV29UWEZsZlFuNnpvZVlsU1NGWHViMkZIS21uYXlia0QzT3AwbHFlUFY0eXhPb2JPME5JT0ZFY0NDMjA2b19VTkdkVEpsS2RRcWNwaWxINGJXZmVrdW83dm95ekk0NDNSeTZ2NEZJTVBicDAwaUVRcFdfLXNKWWZXZl92TFotS25pLWRwREpmXzVDUENDWUk?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "automation_capex": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.11,
+      "sentiment_7d_avg": null
+    },
+    "machine_tool_orders": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 14,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "delta",
+        "count": 6
+      },
+      {
+        "id": "caterpillar",
+        "count": 5
+      },
+      {
+        "id": "dmg_mori",
+        "count": 1
+      },
+      {
+        "id": "goodway",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 12
+      },
+      {
+        "id": "earnings",
+        "count": 9
+      },
+      {
+        "id": "automation_capex",
+        "count": 5
+      },
+      {
+        "id": "machine_tool_orders",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 407,
+    "dup_title": 229,
+    "too_old": 148,
+    "gate1_blocked": 1,
+    "gate2_blocked": 8,
+    "passed": 21,
+    "pass_rate": "11.8%",
+    "gate2_block_rate": "4.5%",
+    "gate2_samples": [
+      "Energy access is about opportunity",
+      "Mitsubishi Electric invests in Starlab Space - SpaceNews",
+      "2027 Mitsubishi Electric Classic Leaderboard - ESPN",
+      "Mitsubishi Electric Air Conditioner Rare Earth Recycling - Rare Earth Exchanges",
+      "DMG MORI AKTIENGESELLSCHAFT (GILD.XC) Valuation Measures & Financial Statistics - Yahoo! Finance Can"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為Delta Electronics、CAT、DMG Mori相關動態：「【Goodway Machine FY2026 Q3 Earnings Call】Gross Margin Reb...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "【Goodway Machine FY2026 Q3 Earnings Call】Gross Margin Rebounds to 20.17%, Net...（工具機訂單、財報、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Delta Electronics Thailand wins approval for US$400 million expansion - digit...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
