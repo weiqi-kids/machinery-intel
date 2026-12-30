@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:42:17.457504Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-30-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Robot solves Rubik's Cube in record-breaking 0.081 seconds - Female First",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjhyajFWSlpzWGFCa2J0VXJwa3JUMHhzN1lsS2lHam9ZT3dpd1NjZkx6cWpBR05xOWtaS0pMZTUxd2EwcHA2YnNZNUlvLTk4QXZOa0tqTlBwekJRUl91bWlTZlI1RG5vQk9ZdnNWbHF5eWoyWHVOSTZYQ25BWTlZNEZNYlBtS09QWS1JbEZBMDdyZ3lIZFJlVG0xQkVfZFZ2eXQ3dGtlUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "delta-2026-12-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Delta Electronics To Invest USD 399 Million In Thailand To Make PCB Assemblies And Power Equipment - Electronics For You BUSINESS",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVmpYREVWWXNfeUdxaTRQVkQ3cGlvczF1RWlFeHAxYVVaTWt2cV90cVJiX1V2bDk5dFFLcGFCWUNYUjRPQmZlaE5rR0NBU1NCb2xTNVcxdzR5ZDhjVXdQQWNLRVVIOWZxbWZUM1NjUFJ3a19Kc2Rfa2tEV0ZPdkc1a2l3MjhXUnZtZHV2YUFrVWNZSi1lYW1INnNUcFZmNXFqdVoxUnNtYUU2UVY5bGFTWElwaFNBS0RpZVRNQ2J5V3pUWFFIdHNCZTQ0T0lHUERDalZ0UmM3T0RFWFpVbUtsTw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "delta-2026-12-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Thailand Approves Incentives for Delta Electronics Expansion - Bisinfotech",
+      "companies": [
+        "delta"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "automation_capex",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOak9mX0JTY2FEVkVXZWExeGJlYzZhVlJwb3U4QzV6aVI3SkpQZ0thOWZxVFlmSDNzM3llcC1iZXUwZ0xBc2Q2TDlYWGxrLTk1cGRFajlyWUFna056REU0R1hraklOMVQzOXFCYllxWmJlVHk2c1h5WHZTUUp4TkhmVVQ5UkhqaFNuQkk1amZRSDdXdlg2MWV2NWJTeXg4V1pQUmxONnNTY2cxTkloaWc0elRadmhmM2U3RXVHZDRUVVVzeThQUUNN?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "mitsubishi_electric-2026-12-30-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Mitsubishi Electric Invests in Starlab Commercial Space Station - Machine Maker",
+      "companies": [
+        "mitsubishi_electric"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGFTb3JaOGpHaGlFemt6cjVjUVZad0VlcmpFX1FvWVozU0pRc05vTG1TbGM5VHM4STBFNzR0WjNLZk1uSkExN1RTaXdaNW9IOFlVQWJGcUE0OFhpZ0xJSjZBQV9QR0hLNEVvZVkwcUcyM18tVHZmSy1iQ3ZoWVlZVWdlaEZFbktnSWU3emlHUzJKOUV2bWUzOUtfZEtKdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "dmg_mori-2026-12-30-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "DMG MORI announces Open House Pfronten 2027 - Canadian Metalworking",
+      "companies": [
+        "dmg_mori"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEdhWjdqV21xdUVCS1RFdm9Yc1V5dDlvSm5LNWd2Q1N2T203eXI0NjUzdnY2alh3N0plTXZ5cDU4TE9GZzNTQ20wZXVGS3ZZT0pYQ2xUQjRFS2dpM20zcWN3dkkyYkh2ZXEwYklhOGdHdThhX1JIU3MxYlNUdThJQ1MxaHdwNG9QbG9MXzBUUE1lazY0eF9NVjhLelVCNDJialVMcHFxeHZPdjRQR0kyN1RSemd2Uy1SMVc4?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "automation_capex": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 10,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "caterpillar",
+        "count": 4
+      },
+      {
+        "id": "delta",
+        "count": 2
+      },
+      {
+        "id": "itw",
+        "count": 2
+      },
+      {
+        "id": "mitsubishi_electric",
+        "count": 1
+      },
+      {
+        "id": "dmg_mori",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 8
+      },
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "automation_capex",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 408,
+    "dup_title": 238,
+    "too_old": 146,
+    "gate1_blocked": 2,
+    "gate2_blocked": 5,
+    "passed": 17,
+    "pass_rate": "10.0%",
+    "gate2_block_rate": "2.9%",
+    "gate2_samples": [
+      "Mitsubishi Electric invests in Starlab Space - SpaceNews",
+      "2027 Mitsubishi Electric Classic Leaderboard - ESPN",
+      "Mitsubishi Electric Air Conditioner Rare Earth Recycling - Rare Earth Exchanges",
+      "Parker-Hannifin Corporation (PH.VI) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Caterpillar Just Got a Painful Reminder of the Risks of the AI Boom - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為CAT、Delta Electronics、ITW相關動態：「Robot solves Rubik's Cube in record-breaking 0.081 second...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Robot solves Rubik's Cube in record-breaking 0.081 seconds - Female First（財報、產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Delta Electronics To Invest USD 399 Million In Thailand To Make PCB Assemblie...（自動化資本支出、財報、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
