@@ -1,0 +1,16 @@
+{
+  "total_raw": 409,
+  "dup_title": 224,
+  "no_date": 0,
+  "too_old": 153,
+  "gate1_fail": 0,
+  "gate2_fail": 9,
+  "passed": 23,
+  "gate2_samples": [
+    "Bruce Cheng, who built Delta Electronics into the world's top power supply maker, dies at 92 - digit",
+    "Delta Electronics founder Cheng Wen-tsan dies at 92, leaving a 50-year energy-efficiency legacy - In",
+    "Mitsubishi Electric invests in Starlab Space - SpaceNews",
+    "2027 Mitsubishi Electric Classic Leaderboard - ESPN",
+    "Mitsubishi Electric Air Conditioner Rare Earth Recycling - Rare Earth Exchanges"
+  ]
+}
