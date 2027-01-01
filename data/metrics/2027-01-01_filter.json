@@ -1,0 +1,16 @@
+{
+  "total_raw": 406,
+  "dup_title": 228,
+  "no_date": 0,
+  "too_old": 159,
+  "gate1_fail": 1,
+  "gate2_fail": 8,
+  "passed": 10,
+  "gate2_samples": [
+    "Delta Electronics Founder Bruce Cheng Dies, Leaving a Legacy of Energy Efficiency｜Industry｜2027-01-0",
+    "Bruce Cheng, founder of Delta Electronics, dies - Taipei Times",
+    "Bruce Cheng, who built Delta Electronics into the world's top power supply maker, dies at 92 - digit",
+    "Mitsubishi Electric invests in Starlab Space - SpaceNews",
+    "mitsubishi-electric-corporation-melipc-series-mi5122-vw (Vendor products) vulnerabilities | OX.Radar"
+  ]
+}

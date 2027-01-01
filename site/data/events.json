@@ -1,5 +1,108 @@
 [
   {
+    "id": "delta-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "automation_capex",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Delta Electronics founder Bruce Cheng passes away at 92 - Taiwan News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE45eVhWUHZfck9IMEJlZTBvOGMtU29GZ3FaZVIxQ01EXzRDbmhIaVNuLUswbGxZMEt1OEhOaXNkTG04UWxNS2NRRzZ3UzR1eWJvRDlyNQ?oc=5\" target=\"_blank\">Delta Electro",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45eVhWUHZfck9IMEJlZTBvOGMtU29GZ3FaZVIxQ01EXzRDbmhIaVNuLUswbGxZMEt1OEhOaXNkTG04UWxNS2NRRzZ3UzR1eWJvRDlyNQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Illinois Tool Works (NYSE:ITW): A Dividend-Quality Pick for Income Investors - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzdhZzlJdzVNSDh2UHJfY0NnbXBtZ1M4MEhON2dFVU5fVDVQU29lR2Myam9Xa2lmYVNMRU9hMzYxN2ozd3RiWURod20zenZzczhhaGN1QnN4ZzJ3aGZJRVdraDdaamxfUlJVcWl6Zl",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzdhZzlJdzVNSDh2UHJfY0NnbXBtZ1M4MEhON2dFVU5fVDVQU29lR2Myam9Xa2lmYVNMRU9hMzYxN2ozd3RiWURod20zenZzczhhaGN1QnN4ZzJ3aGZJRVdraDdaamxfUlJVcWl6ZlBMalprTUNyRkVTR245dFlpVndoUGxzenpoTE5Lb1hrQlNJT1JIRUhoZjFLUWY4SXBXVzhGN3hodnh5MUtFeEJmbkRKQ1V3aFRPY1k2LVNGdGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "parker_hannifin-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [
+      "parker_hannifin"
+    ],
+    "topics": [
+      "automation_capex"
+    ],
+    "impact": "neutral",
+    "title": "Parker Hannifin (PH) Falls 2.1%, GF Score 92/100 - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQllxQVZTSWZfWGJlYnNfN2NKRTlVUG5LUk12NGlQZzRqQUhkTVNaUEk2LTFLYXNlUnU2aF9pQ0lKeEF6X1Z1UDNwWXpCUnF5LVN4NG5qMUdiZ05CUjBHVk1DU2Z5YXMyVG1UeGNHeX",
+    "sources": [
+      {
+        "name": "parker_hannifin",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQllxQVZTSWZfWGJlYnNfN2NKRTlVUG5LUk12NGlQZzRqQUhkTVNaUEk2LTFLYXNlUnU2aF9pQ0lKeEF6X1Z1UDNwWXpCUnF5LVN4NG5qMUdiZ05CUjBHVk1DU2Z5YXMyVG1UeGNHeXpqbWo4OWd4bnJSOXBXeHBzVzJscmxvdU9i?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1R5d0FMc0V6QWVodDEwckhKVU8tMjdTdXE4V1dqMlUwSHhKU09qcFdYRldTS2hTb2dNWUk5ZW0tOTRfNUpUYjljUloxNDFuX2Nrc0RuUkxVODQ1WUFNMlljUXNFOXh4Ul9CVDJHaz",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1R5d0FMc0V6QWVodDEwckhKVU8tMjdTdXE4V1dqMlUwSHhKU09qcFdYRldTS2hTb2dNWUk5ZW0tOTRfNUpUYjljUloxNDFuX2Nrc0RuUkxVODQ1WUFNMlljUXNFOXh4Ul9CVDJHazFwSi1nUVBCT0U3TzRtellIbjBRTVQ4bnVTRzZzQnVIbFpEdllJeUdBTW51SDd0aHVPalE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2027-01-01-005",
+    "date": "2027-01-01",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar's Drop Made The Stock Fair, Not Cheap - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmdIdjdpQU5nQy1XQzQ2UkZBdExsTE5HMHZrcFlEdy1GNWcxeGRSMGVwLXVXYTM4d3pkSWNWLWF0NzJjUnZFMlZrRWcwSTN6dVZmemh6RnBSQjNvaFZYOXRFLWhvNGttd2ZwTThNb0",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmdIdjdpQU5nQy1XQzQ2UkZBdExsTE5HMHZrcFlEdy1GNWcxeGRSMGVwLXVXYTM4d3pkSWNWLWF0NzJjUnZFMlZrRWcwSTN6dVZmemh6RnBSQjNvaFZYOXRFLWhvNGttd2ZwTThNb0JscWh5WW05Sk93SEl3cTg4dFZqS25TOWdabDdkbDBWVU1TYjF3TEFRRVlfRU11em8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "delta-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -280,6 +383,88 @@
       {
         "name": "caterpillar",
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZk5PdjhFdHd0QmZOaDlSZEJEek9Lb0N4Y3NncXBzeHU1dVZ0d2ZvNC1GdHU2UG9tYTc3WnZoRnBqY3NlUlIzQ2ZmUlZONWM1bDZNekU4Mnl3azBCVXJZZGdIam56d2JMNzdPQ0VHOW1sYU9UZ3o1QktRekFRbUlYVEtqMS1TRWlNNWtrQU5LUnF1NzdUZ1lHdXY4cU1KdTlBamQyZklUU1dLUG1ub1NaQmM0UHVpU2daTzVLdEh5aUVFMWhBbmhGYlo5T29HLWZ0SmpmTzNvVXo0eDhOaU9pLTlDbDc0RnJOdm9Lc1ZuZW5IOGZURUMxUmRsbEVtNGZQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "delta-2026-12-31-015",
+    "date": "2026-12-31",
+    "companies": [
+      "delta"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEJoLUNnTnh5RUhLbmNmellsRHI4LXFEanFteDZNU3lQOHY3bUQ3U01rdnhHWWs0dE5ZUkdMME9JVVF4Y0JEQko4T0VTYzRfYlhpUWRGaHJlQkpmeEo1Z1F0QjRfMUJLZ2djUXhIbk",
+    "sources": [
+      {
+        "name": "delta",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEJoLUNnTnh5RUhLbmNmellsRHI4LXFEanFteDZNU3lQOHY3bUQ3U01rdnhHWWs0dE5ZUkdMME9JVVF4Y0JEQko4T0VTYzRfYlhpUWRGaHJlQkpmeEo1Z1F0QjRfMUJLZ2djUXhIbk41Ni1mNjJrYjVnQ2xjUDhDYlFnYjZVNzhxd08zSWJIZ0JvLUZwWVRDMnhsbG1mMFMyMUdRUVFBWndidDN2TXlxNHpOMGZRUHVpemZMcHI2WmpPdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "itw-2026-12-31-016",
+    "date": "2026-12-31",
+    "companies": [
+      "itw"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Illinois Tool Works Now #162 Largest Company, Surpassing Monolithic Power Systems - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOQldtNFFWSzNjQzNyQ3dIMlJrUV9RTWxJbWxrRFF2ZGhacm1xRzFmQ2prTEhuQnFWanlmZGVSWGdwRUJwbmc3YTl3VDVLOEZhTmNTelM3VGtLaUlNSGtmN1RLdDMyVFZmMTV3UkxQTn",
+    "sources": [
+      {
+        "name": "itw",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQldtNFFWSzNjQzNyQ3dIMlJrUV9RTWxJbWxrRFF2ZGhacm1xRzFmQ2prTEhuQnFWanlmZGVSWGdwRUJwbmc3YTl3VDVLOEZhTmNTelM3VGtLaUlNSGtmN1RLdDMyVFZmMTV3UkxQTnlmUkszZm85eUQ4LTg3YWVGaWZRV3NuVGlUZFgtR1lxN0F0NXVWcnVuWk1vT2xYLXJRWXI0cmNBMWNEaXJxREhTTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-31-017",
+    "date": "2026-12-31",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "3 New Caterpillar Mini Excavators Expected To Come Out In 2027 - SlashGear",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1oQVlLMHczU1I4TDhmYTdIUlJld3FXU20tUmNNTVRSQkpUSzl1S255X05UMlA0bXFKSkFYc3U3WkhjSVhrZ2lTQlhtZmppN1pEZTQxR2JKNl9obVp4U25SUllwREVnYmRGZFg2T3NxST",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oQVlLMHczU1I4TDhmYTdIUlJld3FXU20tUmNNTVRSQkpUSzl1S255X05UMlA0bXFKSkFYc3U3WkhjSVhrZ2lTQlhtZmppN1pEZTQxR2JKNl9obVp4U25SUllwREVnYmRGZFg2T3NxSTc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-31-018",
+    "date": "2026-12-31",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "automation_capex",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar Stock Is Down About 45% From Its High. Here's the Price Where I'd Start Buying. - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU2RvZTdGc3RfUzRZR1dtcUFId1V5dVpQaEo5a1hjU1pwVjZwV3JfakczdmZhVlQ5SWNLdVo0UVpwbUktMU55VUZ5VTVnb0NibGp5eHdKQ2k4UHNPWmw2dFBudTd2d1VsRVRlVmFmWG",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU2RvZTdGc3RfUzRZR1dtcUFId1V5dVpQaEo5a1hjU1pwVjZwV3JfakczdmZhVlQ5SWNLdVo0UVpwbUktMU55VUZ5VTVnb0NibGp5eHdKQ2k4UHNPWmw2dFBudTd2d1VsRVRlVmFmWGM5alI5cXREVXpiRk1ZcFJOVmUzdmpweUVnS0Ztb0FzeTRPMlhHd1ZMN1ZiM1MxMC1wVy1SbGE1WldORElJWUJfX1JDQ2hkbExCVjJfVURWWk5JWDV1bHBUNw?oc=5",
         "type": "rss"
       }
     ]
@@ -617,6 +802,26 @@
       {
         "name": "google_news_industrial_automation",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFNwWWJsQ2ZJXzJUQ2xzbkZqRGw1TlZTLTdHVzhTcGk4SDZTY21CNkhpdGs1aGFBaHdGcU9uMjYzMWpEdVJ6QTRjYlRkdVlJMDA0WF9fNkhhMEUzS1ZrRjRBX0JMOGhsZUZXVUQwbFdiT1ZHNWQtT3RkZUkxSDkzWUI2UTFWeFExOHF4dnVmdGNKM0dCU3lB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-12-30-018",
+    "date": "2026-12-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar (CAT) Dips More Than Broader Market: What You Should Know - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXU5VFc4eVdxMTJLMUVQQU5iSk1ocW9Gd0dld1FBX3JfVHVIaXBSQXdGQXM5eWNCbmFicXFjaFZFckhkTUpIcldydGllMHNtYU5qMmU0N2VCeGQyZXBpQjQyX1RyVmcyeTVMbWNqZU",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXU5VFc4eVdxMTJLMUVQQU5iSk1ocW9Gd0dld1FBX3JfVHVIaXBSQXdGQXM5eWNCbmFicXFjaFZFckhkTUpIcldydGllMHNtYU5qMmU0N2VCeGQyZXBpQjQyX1RyVmcyeTVMbWNqZUx5VGlzT0RraWR5MjlIblVScEpacmVfTmhGNzhVcmV2dlVuLTFzNDdqM19iTGhIYUU?oc=5",
         "type": "rss"
       }
     ]
